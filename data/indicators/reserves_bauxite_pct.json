@@ -1,0 +1,66 @@
+{
+  "id": "reserves_bauxite_pct",
+  "unit": "% of world reserves",
+  "source": {
+    "name": "USGS Mineral Commodity Summaries 2026 (bauxite and alumina chapter), reserves table",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bauxite-alumina.pdf",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 0.07,
+      "y": 2025,
+      "note": "20,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "AUS": {
+      "v": 12.76,
+      "y": 2025,
+      "note": "3,700,000 kt bauxite of 29,000,000 kt world total (USGS footnote 7: JORC-compliant part 1.7 Gt)"
+    },
+    "BRA": {
+      "v": 5.86,
+      "y": 2025,
+      "note": "1,700,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "CHN": {
+      "v": 2.45,
+      "y": 2025,
+      "note": "710,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "IND": {
+      "v": 2.24,
+      "y": 2025,
+      "note": "650,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "IDN": {
+      "v": 10.0,
+      "y": 2025,
+      "note": "2,900,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "KAZ": {
+      "v": 0.55,
+      "y": 2025,
+      "note": "160,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "RUS": {
+      "v": 2.24,
+      "y": 2025,
+      "note": "650,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "SAU": {
+      "v": 0.62,
+      "y": 2025,
+      "note": "180,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "TUR": {
+      "v": 0.24,
+      "y": 2025,
+      "note": "69,000 kt bauxite of 29,000,000 kt world total"
+    },
+    "VNM": {
+      "v": 10.69,
+      "y": 2025,
+      "note": "3,100,000 kt bauxite of 29,000,000 kt world total"
+    }
+  }
+}

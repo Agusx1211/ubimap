@@ -1,0 +1,2 @@
+-r solar-requirements.txt
+numcodecs==0.15.1

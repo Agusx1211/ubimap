@@ -1,0 +1,321 @@
+{
+  "asOf": "2026-11-30",
+  "source": "MSCI index profiles · trailing price/earnings and dividend yield",
+  "world": {
+    "pe": 19.52,
+    "yieldPct": 1.66,
+    "url": "https://www.msci.com/indexes/index/892400/msci-acwi-index"
+  },
+  "country": {
+    "ARE": {
+      "pe": 10.36,
+      "yieldPct": 4.12,
+      "url": "https://www.msci.com/indexes/index/133717/msci-united-arab-emirates-index"
+    },
+    "ARG": {
+      "pe": 11.21,
+      "yieldPct": 2.31,
+      "url": "https://www.msci.com/indexes/index/903200/msci-argentina-index"
+    },
+    "AUS": {
+      "pe": 19.63,
+      "yieldPct": 3.53,
+      "url": "https://www.msci.com/indexes/index/903600/msci-australia-index"
+    },
+    "AUT": {
+      "pe": 11.32,
+      "yieldPct": 2.49,
+      "url": "https://www.msci.com/indexes/index/904000/msci-austria-index"
+    },
+    "BEL": {
+      "pe": 19.63,
+      "yieldPct": 1.69,
+      "url": "https://www.msci.com/indexes/index/905600/msci-belgium-index"
+    },
+    "BGD": {
+      "pe": 8.53,
+      "yieldPct": 5.36,
+      "url": "https://www.msci.com/indexes/index/700396/msci-bangladesh-index"
+    },
+    "BRA": {
+      "pe": 8.77,
+      "yieldPct": 5.56,
+      "url": "https://www.msci.com/indexes/index/907600/msci-brazil-index"
+    },
+    "CAN": {
+      "pe": 19.3,
+      "yieldPct": 2.23,
+      "url": "https://www.msci.com/indexes/index/912400/msci-canada-index"
+    },
+    "CHE": {
+      "pe": 21.55,
+      "yieldPct": 2.6,
+      "url": "https://www.msci.com/indexes/index/975600/msci-switzerland-index"
+    },
+    "CHL": {
+      "pe": 11.45,
+      "yieldPct": 3.24,
+      "url": "https://www.msci.com/indexes/index/915200/msci-chile-index"
+    },
+    "CHN": {
+      "pe": 11.71,
+      "yieldPct": 2.69,
+      "url": "https://www.msci.com/indexes/index/302400/msci-china-index"
+    },
+    "COL": {
+      "pe": 10.35,
+      "yieldPct": 4.82,
+      "url": "https://www.msci.com/indexes/index/917000/msci-colombia-index"
+    },
+    "CZE": {
+      "pe": 16.3,
+      "yieldPct": 5.29,
+      "url": "https://www.msci.com/indexes/index/920000/msci-czech-republic-index"
+    },
+    "DEU": {
+      "pe": 16.07,
+      "yieldPct": 2.58,
+      "url": "https://www.msci.com/indexes/index/928000/msci-germany-index"
+    },
+    "DNK": {
+      "pe": 13.93,
+      "yieldPct": 2.83,
+      "url": "https://www.msci.com/indexes/index/920800/msci-denmark-index"
+    },
+    "EGY": {
+      "pe": 6.12,
+      "yieldPct": 4.6,
+      "url": "https://www.msci.com/indexes/index/105766/msci-egypt-index"
+    },
+    "ESP": {
+      "pe": 14.48,
+      "yieldPct": 3.36,
+      "url": "https://www.msci.com/indexes/index/972400/msci-spain-index"
+    },
+    "EST": {
+      "pe": 9.89,
+      "yieldPct": 5.82,
+      "url": "https://www.msci.com/indexes/index/136636/msci-estonia-index"
+    },
+    "FIN": {
+      "pe": 16.49,
+      "yieldPct": 3.68,
+      "url": "https://www.msci.com/indexes/index/924600/msci-finland-index"
+    },
+    "FRA": {
+      "pe": 16.6,
+      "yieldPct": 3.13,
+      "url": "https://www.msci.com/indexes/index/925000/msci-france-index"
+    },
+    "GBR": {
+      "pe": 14.14,
+      "yieldPct": 3.17,
+      "url": "https://www.msci.com/indexes/index/982600/msci-united-kingdom-index"
+    },
+    "GRC": {
+      "pe": 11.47,
+      "yieldPct": 3.23,
+      "url": "https://www.msci.com/indexes/index/930000/msci-greece-index"
+    },
+    "HUN": {
+      "pe": 8.29,
+      "yieldPct": 3.73,
+      "url": "https://www.msci.com/indexes/index/934800/msci-hungary-index"
+    },
+    "IDN": {
+      "pe": 9.01,
+      "yieldPct": 8.46,
+      "url": "https://www.msci.com/indexes/index/105767/msci-indonesia-index"
+    },
+    "IND": {
+      "pe": 23.74,
+      "yieldPct": 1.21,
+      "url": "https://www.msci.com/indexes/index/935600/msci-india-index"
+    },
+    "IRL": {
+      "pe": 15.39,
+      "yieldPct": 3.25,
+      "url": "https://www.msci.com/indexes/index/937200/msci-ireland-index"
+    },
+    "ISL": {
+      "pe": 14.62,
+      "yieldPct": 3.44,
+      "url": "https://www.msci.com/indexes/index/726583/msci-iceland-index"
+    },
+    "ISR": {
+      "pe": 16.5,
+      "yieldPct": 1.99,
+      "url": "https://www.msci.com/indexes/index/300400/msci-israel-index"
+    },
+    "ITA": {
+      "pe": 15.46,
+      "yieldPct": 4.75,
+      "url": "https://www.msci.com/indexes/index/938000/msci-italy-index"
+    },
+    "JOR": {
+      "pe": 8.92,
+      "yieldPct": 5.97,
+      "url": "https://www.msci.com/indexes/index/940000/msci-jordan-index"
+    },
+    "JPN": {
+      "pe": 18,
+      "yieldPct": 2.03,
+      "url": "https://www.msci.com/indexes/index/939200/msci-japan-index"
+    },
+    "KAZ": {
+      "pe": 6.68,
+      "yieldPct": 9.46,
+      "url": "https://www.msci.com/indexes/index/136637/msci-kazakhstan-index"
+    },
+    "KEN": {
+      "pe": 6.62,
+      "yieldPct": 5.97,
+      "url": "https://www.msci.com/indexes/index/136643/msci-kenya-index"
+    },
+    "KOR": {
+      "pe": 6.14,
+      "yieldPct": 1.3,
+      "url": "https://www.msci.com/indexes/index/941000/msci-korea-index"
+    },
+    "KWT": {
+      "pe": 17.41,
+      "yieldPct": 3.42,
+      "url": "https://www.msci.com/indexes/index/133713/msci-kuwait-index"
+    },
+    "LKA": {
+      "pe": 7.31,
+      "yieldPct": 3.75,
+      "url": "https://www.msci.com/indexes/index/914400/msci-sri-lanka-index"
+    },
+    "MAR": {
+      "pe": 17.94,
+      "yieldPct": 3.01,
+      "url": "https://www.msci.com/indexes/index/105765/msci-morocco-index"
+    },
+    "MEX": {
+      "pe": 15.25,
+      "yieldPct": 3.69,
+      "url": "https://www.msci.com/indexes/index/848400/msci-mexico-index"
+    },
+    "MYS": {
+      "pe": 13.21,
+      "yieldPct": 4.3,
+      "url": "https://www.msci.com/indexes/index/105768/msci-malaysia-index"
+    },
+    "NGA": {
+      "pe": 7.63,
+      "yieldPct": 4.3,
+      "url": "https://www.msci.com/indexes/index/136645/msci-nigeria-index"
+    },
+    "NLD": {
+      "pe": 26.92,
+      "yieldPct": 1.73,
+      "url": "https://www.msci.com/indexes/index/952800/msci-netherlands-index"
+    },
+    "NOR": {
+      "pe": 11.94,
+      "yieldPct": 4.91,
+      "url": "https://www.msci.com/indexes/index/957800/msci-norway-index"
+    },
+    "NZL": {
+      "pe": 75.09,
+      "yieldPct": 2.01,
+      "url": "https://www.msci.com/indexes/index/955400/msci-new-zealand-index"
+    },
+    "PAK": {
+      "pe": 6.94,
+      "yieldPct": 6.36,
+      "url": "https://www.msci.com/indexes/index/958600/msci-pakistan-index"
+    },
+    "PAN": {
+      "pe": 9.18,
+      "yieldPct": 4.78,
+      "url": "https://www.msci.com/indexes/index/714033/msci-panama-index"
+    },
+    "PER": {
+      "pe": 13.23,
+      "yieldPct": 3.92,
+      "url": "https://www.msci.com/indexes/index/960400/msci-peru-index"
+    },
+    "PHL": {
+      "pe": 10.6,
+      "yieldPct": 3.53,
+      "url": "https://www.msci.com/indexes/index/860800/msci-philippines-index"
+    },
+    "POL": {
+      "pe": 13.85,
+      "yieldPct": 3.83,
+      "url": "https://www.msci.com/indexes/index/961600/msci-poland-index"
+    },
+    "PRT": {
+      "pe": 17.59,
+      "yieldPct": 3.38,
+      "url": "https://www.msci.com/indexes/index/962000/msci-portugal-index"
+    },
+    "QAT": {
+      "pe": 12.63,
+      "yieldPct": 4.26,
+      "url": "https://www.msci.com/indexes/index/133715/msci-qatar-index"
+    },
+    "ROU": {
+      "pe": 16.26,
+      "yieldPct": 2.81,
+      "url": "https://www.msci.com/documents/10199/255599/msci-romania-index-usd-net.pdf"
+    },
+    "SAU": {
+      "pe": 13.88,
+      "yieldPct": 4.26,
+      "url": "https://www.msci.com/indexes/index/705405/msci-saudi-arabia-index"
+    },
+    "SGP": {
+      "pe": 16.94,
+      "yieldPct": 3.55,
+      "url": "https://www.msci.com/indexes/index/998100/msci-singapore-index"
+    },
+    "SRB": {
+      "pe": 5.43,
+      "yieldPct": 6.93,
+      "url": "https://www.msci.com/indexes/index/141415/msci-serbia-index"
+    },
+    "SWE": {
+      "pe": 15.98,
+      "yieldPct": 2.27,
+      "url": "https://www.msci.com/indexes/index/975200/msci-sweden-index"
+    },
+    "THA": {
+      "pe": 15.46,
+      "yieldPct": 3.63,
+      "url": "https://www.msci.com/indexes/index/105769/msci-thailand-index"
+    },
+    "TUR": {
+      "pe": 8.4,
+      "yieldPct": 2.32,
+      "url": "https://www.msci.com/indexes/index/979200/msci-turkey-index"
+    },
+    "TWN": {
+      "pe": 22.35,
+      "yieldPct": 1.64,
+      "url": "https://www.msci.com/indexes/index/915800/msci-taiwan-index"
+    },
+    "UKR": {
+      "pe": 12.44,
+      "yieldPct": 0,
+      "url": "https://www.msci.com/indexes/index/136641/msci-ukraine-index"
+    },
+    "USA": {
+      "pe": 23.13,
+      "yieldPct": 1.16,
+      "url": "https://www.msci.com/indexes/index/984000/msci-usa-index"
+    },
+    "VNM": {
+      "pe": 16.28,
+      "yieldPct": 1.86,
+      "url": "https://www.msci.com/indexes/index/136647/msci-vietnam-index"
+    },
+    "ZAF": {
+      "pe": 10.89,
+      "yieldPct": 4.32,
+      "url": "https://www.msci.com/indexes/index/971000/msci-south-africa-index"
+    }
+  }
+}

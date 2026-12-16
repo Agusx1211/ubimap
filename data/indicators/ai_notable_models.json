@@ -1,0 +1,17 @@
+{
+  "id": "ai_notable_models",
+  "unit": "count, latest year",
+  "source": {
+    "name": "Stanford AI Index 2026 (USA, CHN; 2025 counts) and Epoch AI Notable AI Models dataset (other countries; 2025 publications, counted by country of organization)",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": { "v": 59, "y": 2025, "src": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development" },
+    "CHN": { "v": 35, "y": 2025, "src": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development" },
+    "KOR": { "v": 8, "y": 2025, "src": "https://epoch.ai/data/ai-models", "est": true, "note": "Epoch AI notable models dataset, counted from single-country 'Country (of organization)' entries with 2025 publication date; not the AI Index chart. Multi-country models excluded." },
+    "SGP": { "v": 1, "y": 2025, "src": "https://epoch.ai/data/ai-models", "est": true, "note": "Epoch AI notable models dataset, single-country entries, 2025; not the AI Index chart. Multi-country models excluded." },
+    "CAN": { "v": 1, "y": 2025, "src": "https://epoch.ai/data/ai-models", "est": true, "note": "Epoch AI notable models dataset, single-country entries, 2025; not the AI Index chart. Multi-country models excluded." },
+    "FRA": { "v": 1, "y": 2025, "src": "https://epoch.ai/data/ai-models", "est": true, "note": "Epoch AI notable models dataset, single-country entries, 2025; not the AI Index chart. Multi-country models excluded." }
+  }
+}

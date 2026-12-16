@@ -1,0 +1,61 @@
+{
+  "id": "reserves_rare_earths_pct",
+  "unit": "% of world reserves",
+  "source": {
+    "name": "USGS Mineral Commodity Summaries 2026 (rare earths chapter), reserves table",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 2.53,
+      "y": 2025,
+      "note": "1,900,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "AUS": {
+      "v": 8.4,
+      "y": 2025,
+      "note": "6,300,000 t REO of world total printed as >75,000,000 (lower bound) (USGS footnote 13: JORC-compliant part 3.3 Mt)"
+    },
+    "BRA": {
+      "v": 14.67,
+      "y": 2025,
+      "note": "11,000,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "CAN": {
+      "v": 1.11,
+      "y": 2025,
+      "note": "830,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "CHN": {
+      "v": 58.67,
+      "y": 2025,
+      "note": "44,000,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "MYS": {
+      "v": 0.95,
+      "y": 2025,
+      "note": "710,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "RUS": {
+      "v": 5.07,
+      "y": 2025,
+      "note": "3,800,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "ZAF": {
+      "v": 1.15,
+      "y": 2025,
+      "note": "860,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "TZA": {
+      "v": 1.19,
+      "y": 2025,
+      "note": "890,000 t REO of world total printed as >75,000,000 (lower bound)"
+    },
+    "VNM": {
+      "v": 4.67,
+      "y": 2025,
+      "note": "3,500,000 t REO of world total printed as >75,000,000 (lower bound)"
+    }
+  }
+}

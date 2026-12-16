@@ -1,0 +1,16 @@
+{
+  "id": "chip_capacity_pct",
+  "unit": "% of world capacity",
+  "source": {
+    "name": "Knometa Research global IC wafer capacity shares (end-2023), as reported by SemiMedia (article dated 17 May 2024)",
+    "url": "https://www.semimedia.cc/16784.html",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "KOR": { "v": 22.2, "y": 2023 },
+    "TWN": { "v": 22.0, "y": 2023 },
+    "CHN": { "v": 19.1, "y": 2023 },
+    "JPN": { "v": 13.4, "y": 2023 },
+    "USA": { "v": 11.2, "y": 2023 }
+  }
+}

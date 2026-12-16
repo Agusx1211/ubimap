@@ -1,0 +1,523 @@
+{
+ "id": "gdp_growth_trend_pct",
+ "unit": "% per year",
+ "source": {
+  "name": "World Bank World Development Indicators, NY.GDP.MKTP.KD.ZG",
+  "url": "https://data360.worldbank.org/en/indicator/WB_WDI_NY_GDP_MKTP_KD_ZG",
+  "retrieved": "2026-12-15"
+ },
+ "values": {
+  "AFG": {
+   "v": -1.3730511999999995,
+   "y": 2024,
+   "note": "mean of 10 years ending 2024"
+  },
+  "AGO": {
+   "v": 0.6821267,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ARE": {
+   "v": 2.6159532,
+   "y": 2024,
+   "note": "mean of 10 years ending 2024"
+  },
+  "ARG": {
+   "v": 0.3850604000000002,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "AUS": {
+   "v": 2.2551227000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "AUT": {
+   "v": 1.1734880999999997,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "BEL": {
+   "v": 1.6117038000000004,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "BGD": {
+   "v": 5.987986,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "BOL": {
+   "v": 1.3701564000000002,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "BRA": {
+   "v": 1.4500651999999998,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "BWA": {
+   "v": 2.6906955999999997,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "CAN": {
+   "v": 2.0073532999999997,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "CHE": {
+   "v": 1.8745938,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "CHL": {
+   "v": 2.0948017,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "CHN": {
+   "v": 5.586810999999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "CIV": {
+   "v": 5.942972499999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "COD": {
+   "v": 4.8173587,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "COL": {
+   "v": 2.5118625999999997,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "CRI": {
+   "v": 3.6895938999999998,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "CUB": {
+   "v": -0.20655700000000018,
+   "y": 2024,
+   "note": "mean of 10 years ending 2024"
+  },
+  "CZE": {
+   "v": 1.9601185,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "DEU": {
+   "v": 0.7594982,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "DNK": {
+   "v": 2.1875768,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "DOM": {
+   "v": 4.3229694,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "DZA": {
+   "v": 2.1715543999999998,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ECU": {
+   "v": 1.6152065,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "EGY": {
+   "v": 4.339118399999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ESP": {
+   "v": 2.1022244000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "EST": {
+   "v": 1.8048986,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ETH": {
+   "v": 7.517926699999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "FIN": {
+   "v": 0.8624649,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "FRA": {
+   "v": 1.2246089,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "GBR": {
+   "v": 1.442266,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "GHA": {
+   "v": 4.8547449,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "GRC": {
+   "v": 1.7058990000000005,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "GTM": {
+   "v": 3.5113420999999994,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "GUY": {
+   "v": 24.1160279,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "HTI": {
+   "v": -1.1280022000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "HUN": {
+   "v": 2.4684226,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "IDN": {
+   "v": 4.2430501,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "IND": {
+   "v": 5.8774375,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "IRL": {
+   "v": 6.7316828,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "IRN": {
+   "v": 2.4827564000000004,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "IRQ": {
+   "v": 1.4356413000000001,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ISL": {
+   "v": 2.7922976,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ISR": {
+   "v": 3.635729499999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ITA": {
+   "v": 1.1225169000000002,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "JOR": {
+   "v": 2.2187504,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "JPN": {
+   "v": 0.5140461999999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "KAZ": {
+   "v": 3.5400000000000005,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "KEN": {
+   "v": 4.6004083,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "KHM": {
+   "v": 5.373020200000001,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "KOR": {
+   "v": 2.3328572000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "KWT": {
+   "v": 0.6451412,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "LKA": {
+   "v": 1.3754594,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MAR": {
+   "v": 2.6369175999999994,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MDG": {
+   "v": 2.8738861,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MEX": {
+   "v": 1.1646873,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MLI": {
+   "v": 4.226342799999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MMR": {
+   "v": 0.5793883000000001,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MNG": {
+   "v": 4.1973585,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MOZ": {
+   "v": 2.5794449,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "MYS": {
+   "v": 4.0222811,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "NAM": {
+   "v": 0.9962164,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "NGA": {
+   "v": 1.3779721000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "NLD": {
+   "v": 1.9441159000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "NOR": {
+   "v": 1.6266018,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "NPL": {
+   "v": 4.1880823000000005,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "NZL": {
+   "v": 2.1516632,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "PAK": {
+   "v": 3.6038964,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "PAN": {
+   "v": 4.1286193,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "PER": {
+   "v": 2.4578815,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "PHL": {
+   "v": 4.5953973999999995,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "PNG": {
+   "v": 2.8590758999999997,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "POL": {
+   "v": 3.6007775000000004,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "PRT": {
+   "v": 2.2529853,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "PRY": {
+   "v": 3.162487,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "QAT": {
+   "v": 1.2942406,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ROU": {
+   "v": 3.0438829999999997,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "RUS": {
+   "v": 1.8791731000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "RWA": {
+   "v": 6.834154199999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "SAU": {
+   "v": 3.0174078,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "SDN": {
+   "v": -4.7471753,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "SEN": {
+   "v": 5.3724845000000006,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "SGP": {
+   "v": 3.4943317,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "SOM": {
+   "v": 4.130395099999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "SRB": {
+   "v": 3.416892,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "SWE": {
+   "v": 1.5296888,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "THA": {
+   "v": 1.9693536000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "TUR": {
+   "v": 4.695205199999999,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "TWN": {
+   "v": 3.9719313000000005,
+   "y": 2025,
+   "note": "IMF World Economic Outlook, NGDP_RPCH; mean of 10 years ending 2025",
+   "src": "https://data360.worldbank.org/en/indicator/IMF_WEO_NGDP_RPCH"
+  },
+  "TZA": {
+   "v": 5.2225123,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "UGA": {
+   "v": 4.9455349,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "UKR": {
+   "v": -0.6972584999999997,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "URY": {
+   "v": 1.3488698000000001,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "USA": {
+   "v": 2.4311195000000003,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "UZB": {
+   "v": 6.0532223,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "VEN": {
+   "v": -9.0079624,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "VNM": {
+   "v": 6.244815300000001,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "YEM": {
+   "v": 0.7245921999999998,
+   "y": 2025,
+   "note": "IMF World Economic Outlook, NGDP_RPCH; mean of 10 years ending 2025",
+   "src": "https://data360.worldbank.org/en/indicator/IMF_WEO_NGDP_RPCH"
+  },
+  "ZAF": {
+   "v": 0.6842662,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  },
+  "ZMB": {
+   "v": 3.4363573,
+   "y": 2025,
+   "note": "mean of 10 years ending 2025"
+  }
+ }
+}

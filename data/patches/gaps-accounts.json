@@ -1,0 +1,25 @@
+{
+  "author": "gaps-accounts",
+  "values": {
+    "gdp_ppp": {
+      "CUB": { "v": 137000000000, "y": 2017, "src": "https://raw.githubusercontent.com/iancoleman/cia_world_factbook_api/master/data/factbook.json", "est": true, "note": "CIA World Factbook (2020 archived edition) 'GDP purchasing power parity', 2017 figure, stated in 2016 US$ (not current international $; base-year mismatch of a few percent). World Bank and IMF WEO have no PPP series for Cuba" }
+    },
+    "gov_revenue_pct": {
+      "CUB": { "v": 58.1, "y": 2017, "src": "https://raw.githubusercontent.com/iancoleman/cia_world_factbook_api/master/data/factbook.json", "est": true, "note": "CIA World Factbook 'Taxes and other revenues (% of GDP)', 2017 (latest in archived edition). Taxes and other revenues, not strictly general government revenue; IMF WEO does not cover Cuba" }
+    },
+    "gross_savings_pct": {
+      "CUB": { "v": 11.4, "y": 2017, "src": "https://raw.githubusercontent.com/iancoleman/cia_world_factbook_api/master/data/factbook.json", "est": true, "note": "CIA World Factbook 'Gross national saving (% of GDP)', 2017 (latest in archived edition). World Bank NY.GNS.ICTR.ZS has no Cuba series" },
+      "SOM": { "v": 6.55, "y": 2024, "src": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD", "est": true, "note": "Derived: gross capital formation 26.75% of GDP (World Bank NE.GDI.TOTL.ZS, 2024, https://api.worldbank.org/v2/country/SOM/indicator/NE.GDI.TOTL.ZS?format=json) + current account balance -20.2% of GDP (IMF WEO BCA_NGDPD, 2024). No published gross saving figure for Somalia" },
+      "PNG": { "v": 36.8, "y": 2017, "src": "https://raw.githubusercontent.com/iancoleman/cia_world_factbook_api/master/data/factbook.json", "est": true, "note": "CIA World Factbook 'Gross national saving (% of GDP)', 2017 (latest in archived edition); replaces World Bank series that stops in 2004" }
+    },
+    "manuf_va_pct": {
+      "SOM": { "v": 2.48, "y": 2024, "src": "https://unstats.un.org/unsd/amaapi/api/file/22", "est": true, "note": "UN National Accounts Main Aggregates, 'Shares of breakdown of GDP/Value Added' (%), Manufacturing (ISIC D), 2024. The Somali series is almost flat 2019-2024 (2.48 each year), so likely carried forward by UN; no other recent figure found" },
+      "SDN": { "v": 12.17, "y": 2024, "src": "https://unstats.un.org/unsd/amaapi/api/file/22", "est": true, "note": "UN National Accounts Main Aggregates, 'Shares of breakdown of GDP/Value Added' (%), Manufacturing (ISIC D), 2024. Series is volatile (15.59 in 2022); definition is share of value added, not GDP" },
+      "VEN": { "v": 16.91, "y": 2024, "src": "https://unstats.un.org/unsd/amaapi/api/file/22", "est": true, "note": "UN National Accounts Main Aggregates, 'Shares of breakdown of GDP/Value Added' (%), Manufacturing (ISIC D), 2024. Replaces World Bank series that reads 0 for 2008-2011" },
+      "YEM": { "v": 11.65, "y": 2024, "src": "https://unstats.un.org/unsd/amaapi/api/file/22", "est": true, "note": "UN National Accounts Main Aggregates, 'Shares of breakdown of GDP/Value Added' (%), Manufacturing (ISIC D), 2024. World Bank has no Yemen manufacturing series; the UN basis is share of value added and can differ by ~2 points from World Bank for the same country (Cuba)" }
+    },
+    "oil_rents_pct": {
+      "VEN": { "v": 15.93, "y": 2025, "src": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_production", "est": true, "note": "Proxy: (805,000 bbl/day crude + condensate, EIA figure for January 2026 as listed by Wikipedia, x 365 x (Brent 2025 $69.04/bbl - $15 cost)) / GDP 2025 $99.66bn (World Bank NY.GDP.MKTP.CD, as in data/indicators/gdp_usd.json). Brent from World Bank Pink Sheet annual nominal prices (https://thedocs.worldbank.org/en/doc/18675f1d1639c7a34d463f59263ba0a2-0050012025/related/CMO-Historical-Data-Annual.xlsx). Production is a single-month rate, not a 2025 average; no published oil rent after 2014" }
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "id": "eez_area_km2",
+  "unit": "km²",
+  "source": {
+    "name": "Wikipedia 'Exclusive economic zone', Rankings by area table (EEZ km²; overseas territories included where the table counts them, e.g. France, USA; table gives no year)",
+    "url": "https://en.wikipedia.org/wiki/Exclusive_economic_zone",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 11351000,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "CAN": {
+      "v": 5599077,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "MEX": {
+      "v": 3269386,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "GTM": {
+      "v": 114170,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "CRI": {
+      "v": 574725,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "PAN": {
+      "v": 335646,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "CUB": {
+      "v": 350751,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "HTI": {
+      "v": 126760,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "DOM": {
+      "v": 255898,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "BRA": {
+      "v": 3830955,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ARG": {
+      "v": 1159063,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "CHL": {
+      "v": 3681989,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "COL": {
+      "v": 808158,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "PER": {
+      "v": 906454,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "VEN": {
+      "v": 471507,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "URY": {
+      "v": 142166,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "PRY": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "BOL": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "ECU": {
+      "v": 1077231,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "GUY": {
+      "v": 137765,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "DEU": {
+      "v": 57485,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "FRA": {
+      "v": 11691000,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "GBR": {
+      "v": 6805586,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ITA": {
+      "v": 541915,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ESP": {
+      "v": 1039233,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "NLD": {
+      "v": 154011,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "BEL": {
+      "v": 3447,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "CHE": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "AUT": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "SWE": {
+      "v": 160885,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "NOR": {
+      "v": 2385178,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "DNK": {
+      "v": 2551238,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "FIN": {
+      "v": 87171,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "IRL": {
+      "v": 410310,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "PRT": {
+      "v": 1727408,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "GRC": {
+      "v": 505572,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ISL": {
+      "v": 751345,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "POL": {
+      "v": 29797,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "CZE": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "HUN": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "ROU": {
+      "v": 23627,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "EST": {
+      "v": 36992,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "SRB": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "UKR": {
+      "v": 147318,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "RUS": {
+      "v": 7566673,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "TUR": {
+      "v": 261654,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "SAU": {
+      "v": 228633,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ARE": {
+      "v": 58218,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "QAT": {
+      "v": 31590,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "KWT": {
+      "v": 11026,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "IRN": {
+      "v": 168718,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "IRQ": {
+      "v": 771,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ISR": {
+      "v": 26352,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "JOR": {
+      "v": 166,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "YEM": {
+      "v": 552669,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "EGY": {
+      "v": 263451,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "MAR": {
+      "v": 575230,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "DZA": {
+      "v": 126353,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "NGA": {
+      "v": 217313,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ETH": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "COD": {
+      "v": 1606,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ZAF": {
+      "v": 1535538,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "KEN": {
+      "v": 116942,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "TZA": {
+      "v": 241888,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "UGA": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "RWA": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "GHA": {
+      "v": 235349,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "CIV": {
+      "v": 176254,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "SEN": {
+      "v": 158861,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "MLI": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "AGO": {
+      "v": 518433,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "MOZ": {
+      "v": 578986,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "ZMB": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "NAM": {
+      "v": 564748,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "BWA": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "MDG": {
+      "v": 1225259,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "SOM": {
+      "v": 825052,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "SDN": {
+      "v": 68148,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "KAZ": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "UZB": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "MNG": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "IND": {
+      "v": 2305143,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "PAK": {
+      "v": 290000,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "BGD": {
+      "v": 118813,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "LKA": {
+      "v": 532619,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "NPL": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "AFG": {
+      "v": 0,
+      "y": 2020,
+      "note": "landlocked"
+    },
+    "CHN": {
+      "v": 877019,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "JPN": {
+      "v": 4479388,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "KOR": {
+      "v": 475469,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "TWN": {
+      "v": 83231,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "IDN": {
+      "v": 6159032,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "VNM": {
+      "v": 417663,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "THA": {
+      "v": 299397,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "PHL": {
+      "v": 1590780,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "MYS": {
+      "v": 334671,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "SGP": {
+      "v": 1067,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "MMR": {
+      "v": 532775,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "KHM": {
+      "v": 62515,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "AUS": {
+      "v": 8505348,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "NZL": {
+      "v": 4420565,
+      "y": 2020,
+      "note": "source gives no year"
+    },
+    "PNG": {
+      "v": 2402288,
+      "y": 2020,
+      "note": "source gives no year"
+    }
+  }
+}

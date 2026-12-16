@@ -1,0 +1,522 @@
+{
+  "country": {
+    "AFG": {
+      "percent": 20.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "AGO": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "ARE": {
+      "percent": 9.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "ARG": {
+      "percent": 35.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "AUS": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "AUT": {
+      "percent": 23.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "BEL": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "BGD": {
+      "percent": 27.5,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "BOL": {
+      "percent": 25.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "BRA": {
+      "percent": 34.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "BWA": {
+      "percent": 22.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "CAN": {
+      "percent": 26.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "CHE": {
+      "percent": 19.471871,
+      "source": "OECD",
+      "year": 2026
+    },
+    "CHL": {
+      "percent": 27.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "CHN": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "CIV": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "COD": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "COL": {
+      "percent": 35.0,
+      "source": "OECD",
+      "year": 2025
+    },
+    "CRI": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "CUB": {
+      "percent": 35.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "CZE": {
+      "percent": 21.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "DEU": {
+      "percent": 30.133026,
+      "source": "OECD",
+      "year": 2026
+    },
+    "DNK": {
+      "percent": 22.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "DOM": {
+      "percent": 27.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "DZA": {
+      "percent": 26.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "ECU": {
+      "percent": 25.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "EGY": {
+      "percent": 22.5,
+      "source": "OECD",
+      "year": 2026
+    },
+    "ESP": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "EST": {
+      "percent": 22.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "ETH": {
+      "percent": 30.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "FIN": {
+      "percent": 20.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "FRA": {
+      "percent": 36.13,
+      "source": "OECD",
+      "year": 2026
+    },
+    "GBR": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "GHA": {
+      "percent": 25.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "GRC": {
+      "percent": 22.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "GTM": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "GUY": {
+      "percent": 25.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "HTI": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "HUN": {
+      "percent": 9.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "IDN": {
+      "percent": 22.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "IND": {
+      "percent": 25.17,
+      "source": "OECD",
+      "year": 2026
+    },
+    "IRL": {
+      "percent": 12.5,
+      "source": "OECD",
+      "year": 2026
+    },
+    "IRN": {
+      "percent": 25.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "IRQ": {
+      "percent": 15.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "ISL": {
+      "percent": 20.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "ISR": {
+      "percent": 23.0,
+      "source": "OECD",
+      "year": 2025
+    },
+    "ITA": {
+      "percent": 27.81,
+      "source": "OECD",
+      "year": 2026
+    },
+    "JOR": {
+      "percent": 20.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "JPN": {
+      "percent": 29.74,
+      "source": "OECD",
+      "year": 2026
+    },
+    "KAZ": {
+      "percent": 20.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "KEN": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "KHM": {
+      "percent": 20.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "KOR": {
+      "percent": 27.5,
+      "source": "OECD",
+      "year": 2026
+    },
+    "KWT": {
+      "percent": 15.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "LKA": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "MAR": {
+      "percent": 35.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "MDG": {
+      "percent": 20.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "MEX": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "MLI": {
+      "percent": 30.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "MMR": {
+      "percent": 22.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "MNG": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "MOZ": {
+      "percent": 32.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "MYS": {
+      "percent": 24.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "NAM": {
+      "percent": 32.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "NGA": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "NLD": {
+      "percent": 25.8,
+      "source": "OECD",
+      "year": 2026
+    },
+    "NOR": {
+      "percent": 22.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "NPL": {
+      "percent": 25.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "NZL": {
+      "percent": 28.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "PAK": {
+      "percent": 29.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "PAN": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "PER": {
+      "percent": 29.5,
+      "source": "OECD",
+      "year": 2026
+    },
+    "PHL": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "PNG": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "POL": {
+      "percent": 19.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "PRT": {
+      "percent": 29.5,
+      "source": "OECD",
+      "year": 2026
+    },
+    "PRY": {
+      "percent": 10.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "QAT": {
+      "percent": 10.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "ROU": {
+      "percent": 16.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "RUS": {
+      "percent": 25.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "RWA": {
+      "percent": 28.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "SAU": {
+      "percent": 20.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "SDN": {
+      "percent": 35.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "SEN": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "SGP": {
+      "percent": 17.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "SOM": {
+      "percent": 15.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "SRB": {
+      "percent": 15.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "SWE": {
+      "percent": 20.6,
+      "source": "OECD",
+      "year": 2026
+    },
+    "THA": {
+      "percent": 20.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "TUR": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2025
+    },
+    "TWN": {
+      "percent": 20.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "TZA": {
+      "percent": 30.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "UGA": {
+      "percent": 30.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "UKR": {
+      "percent": 18.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "URY": {
+      "percent": 25.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "USA": {
+      "percent": 25.5285,
+      "source": "OECD",
+      "year": 2026
+    },
+    "UZB": {
+      "percent": 15.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "VEN": {
+      "percent": 34.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "VNM": {
+      "percent": 20.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "YEM": {
+      "percent": 20.0,
+      "source": "Tax Foundation",
+      "year": 2025
+    },
+    "ZAF": {
+      "percent": 27.0,
+      "source": "OECD",
+      "year": 2026
+    },
+    "ZMB": {
+      "percent": 30.0,
+      "source": "OECD",
+      "year": 2026
+    }
+  },
+  "sha256": {
+    "OECD": "b3490944cbd26e45c0b59e8c5dd3ba1370149f20d3f8ef1724bdfe419a27e3ab",
+    "Tax Foundation": "d1bf4c4ff4f9341d890181b4a71fc9215dc2f1df374a80c95e778c50df1835f6"
+  },
+  "sources": {
+    "OECD": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_CIT@DF_CIT,2.0/?startPeriod=2025&format=csvfilewithlabels",
+    "Tax Foundation": "https://taxfoundation.org/wp-content/uploads/2026/12/rates_final-2.csv"
+  }
+}

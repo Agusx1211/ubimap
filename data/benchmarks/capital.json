@@ -1,0 +1,972 @@
+{
+  "AGO": {
+    "active": 0.938003934,
+    "first": 2021,
+    "formation": 0.09474426,
+    "last": 2023,
+    "serviceShare": 0.843781054,
+    "stockToGdp": 1.667453727,
+    "structureShare": 0.877450279,
+    "wear": 0.043825332
+  },
+  "ARE": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.204811662,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.708474618,
+    "structureShare": 0.893060203,
+    "wear": 0.035781808
+  },
+  "ARG": {
+    "active": 0.983581342,
+    "first": 2021,
+    "formation": 0.175709177,
+    "last": 2023,
+    "serviceShare": 0.787990332,
+    "stockToGdp": 3.052047358,
+    "structureShare": 0.865778678,
+    "wear": 0.037403494
+  },
+  "AUS": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.232933972,
+    "last": 2023,
+    "serviceShare": 0.762728393,
+    "stockToGdp": 4.225469872,
+    "structureShare": 0.907106316,
+    "wear": 0.03347642
+  },
+  "AUT": {
+    "active": 0.990450315,
+    "first": 2021,
+    "formation": 0.264181666,
+    "last": 2023,
+    "serviceShare": 0.612312138,
+    "stockToGdp": 4.380883157,
+    "structureShare": 0.839217112,
+    "wear": 0.044502832
+  },
+  "BEL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.239441393,
+    "last": 2023,
+    "serviceShare": 0.635377586,
+    "stockToGdp": 3.696788268,
+    "structureShare": 0.829563431,
+    "wear": 0.04444477
+  },
+  "BGD": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.3101874,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.521957256,
+    "structureShare": 0.852843701,
+    "wear": 0.039969087
+  },
+  "BOL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.168420541,
+    "last": 2023,
+    "serviceShare": 0.594306648,
+    "stockToGdp": 1.796665136,
+    "structureShare": 0.712728469,
+    "wear": 0.066820048
+  },
+  "BRA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.178004024,
+    "last": 2023,
+    "serviceShare": 0.695174575,
+    "stockToGdp": 2.542038938,
+    "structureShare": 0.819521166,
+    "wear": 0.048675764
+  },
+  "BWA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.256578527,
+    "last": 2023,
+    "serviceShare": 0.804129004,
+    "stockToGdp": 3.04631331,
+    "structureShare": 0.870728974,
+    "wear": 0.040728558
+  },
+  "CAN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.232900708,
+    "last": 2023,
+    "serviceShare": 0.75042814,
+    "stockToGdp": 4.202244966,
+    "structureShare": 0.909256066,
+    "wear": 0.034123715
+  },
+  "CHE": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.252069618,
+    "last": 2023,
+    "serviceShare": 0.513474464,
+    "stockToGdp": 3.568349581,
+    "structureShare": 0.775208327,
+    "wear": 0.053411871
+  },
+  "CHL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.238338639,
+    "last": 2023,
+    "serviceShare": 0.746446073,
+    "stockToGdp": 3.156640089,
+    "structureShare": 0.854415373,
+    "wear": 0.042550996
+  },
+  "CHN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.419045856,
+    "last": 2023,
+    "serviceShare": 0.654157281,
+    "stockToGdp": 3.548590046,
+    "structureShare": 0.820131893,
+    "wear": 0.049689814
+  },
+  "CIV": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.251923701,
+    "last": 2023,
+    "serviceShare": 0.670456529,
+    "stockToGdp": 1.73072261,
+    "structureShare": 0.74439525,
+    "wear": 0.056417175
+  },
+  "COD": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.214554067,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 1.236111853,
+    "structureShare": 0.897707211,
+    "wear": 0.032117747
+  },
+  "COL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.189919959,
+    "last": 2023,
+    "serviceShare": 0.789784133,
+    "stockToGdp": 2.91733477,
+    "structureShare": 0.876648353,
+    "wear": 0.0379018
+  },
+  "CRI": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.168662904,
+    "last": 2023,
+    "serviceShare": 0.711536467,
+    "stockToGdp": 2.069082667,
+    "structureShare": 0.809638071,
+    "wear": 0.049736705
+  },
+  "CZE": {
+    "active": 0.999146733,
+    "first": 2021,
+    "formation": 0.274210064,
+    "last": 2023,
+    "serviceShare": 0.625694036,
+    "stockToGdp": 4.109155843,
+    "structureShare": 0.820369893,
+    "wear": 0.051786434
+  },
+  "DEU": {
+    "active": 0.997335481,
+    "first": 2021,
+    "formation": 0.217645949,
+    "last": 2023,
+    "serviceShare": 0.658222556,
+    "stockToGdp": 4.509168311,
+    "structureShare": 0.868545854,
+    "wear": 0.036609899
+  },
+  "DNK": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.227165298,
+    "last": 2023,
+    "serviceShare": 0.665267348,
+    "stockToGdp": 3.373750625,
+    "structureShare": 0.842334009,
+    "wear": 0.044884212
+  },
+  "DOM": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.322169733,
+    "last": 2023,
+    "serviceShare": 0.763159633,
+    "stockToGdp": 3.709080278,
+    "structureShare": 0.861594436,
+    "wear": 0.034822647
+  },
+  "DZA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.33180862,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 3.721712048,
+    "structureShare": 0.831916947,
+    "wear": 0.044166252
+  },
+  "ECU": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.19652906,
+    "last": 2023,
+    "serviceShare": 0.797412574,
+    "stockToGdp": 3.387392454,
+    "structureShare": 0.894746619,
+    "wear": 0.038592193
+  },
+  "EGY": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.151716168,
+    "last": 2023,
+    "serviceShare": 0.732363582,
+    "stockToGdp": 1.658181598,
+    "structureShare": 0.791793527,
+    "wear": 0.050479297
+  },
+  "ESP": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.204266541,
+    "last": 2023,
+    "serviceShare": 0.698292613,
+    "stockToGdp": 4.132216229,
+    "structureShare": 0.874224723,
+    "wear": 0.037395295
+  },
+  "EST": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.27928604,
+    "last": 2023,
+    "serviceShare": 0.685070813,
+    "stockToGdp": 3.292630323,
+    "structureShare": 0.853582633,
+    "wear": 0.044730358
+  },
+  "ETH": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.253421494,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.486401432,
+    "structureShare": 0.869570829,
+    "wear": 0.042718649
+  },
+  "FIN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.244340017,
+    "last": 2023,
+    "serviceShare": 0.716278136,
+    "stockToGdp": 4.524649899,
+    "structureShare": 0.885657541,
+    "wear": 0.036046501
+  },
+  "FRA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.235171109,
+    "last": 2023,
+    "serviceShare": 0.677707434,
+    "stockToGdp": 4.487967091,
+    "structureShare": 0.888028303,
+    "wear": 0.037381306
+  },
+  "GBR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.170485761,
+    "last": 2023,
+    "serviceShare": 0.761606276,
+    "stockToGdp": 2.972650826,
+    "structureShare": 0.881926354,
+    "wear": 0.039080646
+  },
+  "GHA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.153184129,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.020449293,
+    "structureShare": 0.79479711,
+    "wear": 0.043185145
+  },
+  "GRC": {
+    "active": 0.811066056,
+    "first": 2021,
+    "formation": 0.149644117,
+    "last": 2023,
+    "serviceShare": 0.774017692,
+    "stockToGdp": 4.367263973,
+    "structureShare": 0.900797645,
+    "wear": 0.030747993
+  },
+  "GTM": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.16183985,
+    "last": 2023,
+    "serviceShare": 0.776205301,
+    "stockToGdp": 2.237072901,
+    "structureShare": 0.846556009,
+    "wear": 0.038722321
+  },
+  "HTI": {
+    "active": 0.917498962,
+    "first": 2021,
+    "formation": 0.158621394,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 9.847988789,
+    "structureShare": 0.994959001,
+    "wear": 0.012192933
+  },
+  "HUN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.274076441,
+    "last": 2023,
+    "serviceShare": 0.670231819,
+    "stockToGdp": 4.122135854,
+    "structureShare": 0.845965592,
+    "wear": 0.04418904
+  },
+  "IDN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.293298563,
+    "last": 2023,
+    "serviceShare": 0.766952097,
+    "stockToGdp": 3.500665522,
+    "structureShare": 0.894460442,
+    "wear": 0.038259991
+  },
+  "IND": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.319956302,
+    "last": 2023,
+    "serviceShare": 0.634299994,
+    "stockToGdp": 2.719577636,
+    "structureShare": 0.774750572,
+    "wear": 0.056765877
+  },
+  "IRL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.21964729,
+    "last": 2023,
+    "serviceShare": 0.508727491,
+    "stockToGdp": 2.41977689,
+    "structureShare": 0.626123383,
+    "wear": 0.075375207
+  },
+  "IRN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.268203198,
+    "last": 2023,
+    "serviceShare": 0.767331958,
+    "stockToGdp": 5.544328054,
+    "structureShare": 0.89160754,
+    "wear": 0.037117969
+  },
+  "IRQ": {
+    "active": 0.924857393,
+    "first": 2021,
+    "formation": 0.107816676,
+    "last": 2023,
+    "serviceShare": 0.728332758,
+    "stockToGdp": 1.889719806,
+    "structureShare": 0.813607774,
+    "wear": 0.047153957
+  },
+  "ISL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.24133241,
+    "last": 2023,
+    "serviceShare": 0.739987969,
+    "stockToGdp": 3.82592826,
+    "structureShare": 0.892326752,
+    "wear": 0.036459953
+  },
+  "ISR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.243650257,
+    "last": 2023,
+    "serviceShare": 0.692282379,
+    "stockToGdp": 2.706476857,
+    "structureShare": 0.82121612,
+    "wear": 0.046271071
+  },
+  "ITA": {
+    "active": 0.994985205,
+    "first": 2021,
+    "formation": 0.219823501,
+    "last": 2023,
+    "serviceShare": 0.716710806,
+    "stockToGdp": 4.143383488,
+    "structureShare": 0.862971601,
+    "wear": 0.038398862
+  },
+  "JOR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.159481867,
+    "last": 2023,
+    "serviceShare": 0.914700925,
+    "stockToGdp": 3.363391703,
+    "structureShare": 0.950419194,
+    "wear": 0.025664868
+  },
+  "JPN": {
+    "active": 0.988454898,
+    "first": 2021,
+    "formation": 0.25765739,
+    "last": 2023,
+    "serviceShare": 0.618428886,
+    "stockToGdp": 5.502367814,
+    "structureShare": 0.860817487,
+    "wear": 0.041382078
+  },
+  "KAZ": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.23038971,
+    "last": 2023,
+    "serviceShare": 0.550260186,
+    "stockToGdp": 2.331429347,
+    "structureShare": 0.687266474,
+    "wear": 0.063990578
+  },
+  "KEN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.186052498,
+    "last": 2023,
+    "serviceShare": 0.680615485,
+    "stockToGdp": 1.814424561,
+    "structureShare": 0.776924433,
+    "wear": 0.052273132
+  },
+  "KHM": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.315685506,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.720861314,
+    "structureShare": 0.832255586,
+    "wear": 0.042151228
+  },
+  "KOR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.319338931,
+    "last": 2023,
+    "serviceShare": 0.596962333,
+    "stockToGdp": 3.812249329,
+    "structureShare": 0.793452886,
+    "wear": 0.052840549
+  },
+  "KWT": {
+    "active": 0.97334469,
+    "first": 2021,
+    "formation": 0.160532278,
+    "last": 2023,
+    "serviceShare": 0.641470015,
+    "stockToGdp": 2.033218468,
+    "structureShare": 0.759387029,
+    "wear": 0.060941603
+  },
+  "LKA": {
+    "active": 0.918834964,
+    "first": 2021,
+    "formation": 0.242222101,
+    "last": 2023,
+    "serviceShare": 0.524395823,
+    "stockToGdp": 2.55911128,
+    "structureShare": 0.662320567,
+    "wear": 0.064748399
+  },
+  "MAR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.264516518,
+    "last": 2023,
+    "serviceShare": 0.614504755,
+    "stockToGdp": 3.207499976,
+    "structureShare": 0.765959731,
+    "wear": 0.052268073
+  },
+  "MDG": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.218390496,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.631677038,
+    "structureShare": 0.874869948,
+    "wear": 0.037922926
+  },
+  "MEX": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.224306505,
+    "last": 2023,
+    "serviceShare": 0.772541523,
+    "stockToGdp": 4.252142328,
+    "structureShare": 0.874650001,
+    "wear": 0.038270123
+  },
+  "MLI": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.196084244,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 1.539377617,
+    "structureShare": 0.768412018,
+    "wear": 0.049038067
+  },
+  "MMR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.296266332,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.378170581,
+    "structureShare": 0.726482592,
+    "wear": 0.064151414
+  },
+  "MNG": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.273859945,
+    "last": 2023,
+    "serviceShare": 0.678066313,
+    "stockToGdp": 3.189048123,
+    "structureShare": 0.824791381,
+    "wear": 0.048814189
+  },
+  "MOZ": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.302601408,
+    "last": 2023,
+    "serviceShare": 0.619071305,
+    "stockToGdp": 4.03991104,
+    "structureShare": 0.849573575,
+    "wear": 0.050025456
+  },
+  "MYS": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.192211108,
+    "last": 2023,
+    "serviceShare": 0.658881485,
+    "stockToGdp": 2.260558729,
+    "structureShare": 0.752917836,
+    "wear": 0.054694626
+  },
+  "NAM": {
+    "active": 0.994621992,
+    "first": 2021,
+    "formation": 0.167269734,
+    "last": 2023,
+    "serviceShare": 0.638145089,
+    "stockToGdp": 2.444224327,
+    "structureShare": 0.812864449,
+    "wear": 0.052195679
+  },
+  "NGA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.331072378,
+    "last": 2023,
+    "serviceShare": 0.827543676,
+    "stockToGdp": 7.714166939,
+    "structureShare": 0.946989108,
+    "wear": 0.028277948
+  },
+  "NLD": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.205056248,
+    "last": 2023,
+    "serviceShare": 0.704064846,
+    "stockToGdp": 3.333339806,
+    "structureShare": 0.857925533,
+    "wear": 0.043368522
+  },
+  "NOR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.229488398,
+    "last": 2023,
+    "serviceShare": 0.822913349,
+    "stockToGdp": 3.440563893,
+    "structureShare": 0.874522581,
+    "wear": 0.041791689
+  },
+  "NPL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.289800702,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.698346038,
+    "structureShare": 0.836404108,
+    "wear": 0.042768534
+  },
+  "NZL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.246780553,
+    "last": 2023,
+    "serviceShare": 0.719449878,
+    "stockToGdp": 3.609859159,
+    "structureShare": 0.872285007,
+    "wear": 0.038785446
+  },
+  "PAK": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.129346922,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 1.339970552,
+    "structureShare": 0.525110503,
+    "wear": 0.078442417
+  },
+  "PAN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.295140428,
+    "last": 2023,
+    "serviceShare": 0.898856938,
+    "stockToGdp": 3.473107634,
+    "structureShare": 0.941908743,
+    "wear": 0.033868134
+  },
+  "PER": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.230876158,
+    "last": 2023,
+    "serviceShare": 0.752708435,
+    "stockToGdp": 2.768649629,
+    "structureShare": 0.838855887,
+    "wear": 0.041138582
+  },
+  "PHL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.233511005,
+    "last": 2023,
+    "serviceShare": 0.719140172,
+    "stockToGdp": 2.446346639,
+    "structureShare": 0.811675909,
+    "wear": 0.046760216
+  },
+  "POL": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.16642211,
+    "last": 2023,
+    "serviceShare": 0.67720294,
+    "stockToGdp": 1.916528336,
+    "structureShare": 0.780728614,
+    "wear": 0.053379327
+  },
+  "PRT": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.20564026,
+    "last": 2023,
+    "serviceShare": 0.747319102,
+    "stockToGdp": 4.626479313,
+    "structureShare": 0.908742266,
+    "wear": 0.033279739
+  },
+  "PRY": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.221197175,
+    "last": 2023,
+    "serviceShare": 0.798597634,
+    "stockToGdp": 3.054840633,
+    "structureShare": 0.876599527,
+    "wear": 0.032992035
+  },
+  "QAT": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.355642424,
+    "last": 2023,
+    "serviceShare": 0.607268631,
+    "stockToGdp": 2.516094188,
+    "structureShare": 0.708145714,
+    "wear": 0.064541608
+  },
+  "ROU": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.250780813,
+    "last": 2023,
+    "serviceShare": 0.660225034,
+    "stockToGdp": 2.369447138,
+    "structureShare": 0.764857696,
+    "wear": 0.058880277
+  },
+  "RUS": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.203803144,
+    "last": 2023,
+    "serviceShare": 0.733874977,
+    "stockToGdp": 4.461862725,
+    "structureShare": 0.887938396,
+    "wear": 0.036240842
+  },
+  "RWA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.266471717,
+    "last": 2023,
+    "serviceShare": 0.666911781,
+    "stockToGdp": 2.028504972,
+    "structureShare": 0.850821923,
+    "wear": 0.048480533
+  },
+  "SAU": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.246386418,
+    "last": 2023,
+    "serviceShare": 0.577805221,
+    "stockToGdp": 2.472647717,
+    "structureShare": 0.700445826,
+    "wear": 0.06175077
+  },
+  "SDN": {
+    "active": 0.936636984,
+    "first": 2021,
+    "formation": 0.132612547,
+    "last": 2023,
+    "serviceShare": 0.641524494,
+    "stockToGdp": 2.296102653,
+    "structureShare": 0.821382434,
+    "wear": 0.041156154
+  },
+  "SEN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.35773841,
+    "last": 2023,
+    "serviceShare": 0.607028663,
+    "stockToGdp": 2.528948431,
+    "structureShare": 0.759353288,
+    "wear": 0.056752115
+  },
+  "SGP": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.221907223,
+    "last": 2023,
+    "serviceShare": 0.640722752,
+    "stockToGdp": 2.359532718,
+    "structureShare": 0.758066682,
+    "wear": 0.058705091
+  },
+  "SRB": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.232680539,
+    "last": 2023,
+    "serviceShare": 0.576085925,
+    "stockToGdp": 3.275183906,
+    "structureShare": 0.809838419,
+    "wear": 0.052099179
+  },
+  "SWE": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.25084668,
+    "last": 2023,
+    "serviceShare": 0.606236756,
+    "stockToGdp": 3.929208141,
+    "structureShare": 0.836210074,
+    "wear": 0.04572783
+  },
+  "THA": {
+    "active": 0.97773337,
+    "first": 2021,
+    "formation": 0.233611407,
+    "last": 2023,
+    "serviceShare": 0.535411179,
+    "stockToGdp": 2.475891129,
+    "structureShare": 0.682877299,
+    "wear": 0.06952522
+  },
+  "TUR": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.291629162,
+    "last": 2023,
+    "serviceShare": 0.632156014,
+    "stockToGdp": 2.906581623,
+    "structureShare": 0.751926214,
+    "wear": 0.055804566
+  },
+  "TWN": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.262739339,
+    "last": 2023,
+    "serviceShare": 0.451303601,
+    "stockToGdp": 3.069988629,
+    "structureShare": 0.732172209,
+    "wear": 0.061208934
+  },
+  "TZA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.410750124,
+    "last": 2023,
+    "serviceShare": 0.759663522,
+    "stockToGdp": 3.293792364,
+    "structureShare": 0.877246843,
+    "wear": 0.0394332
+  },
+  "UGA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.239902697,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.232822954,
+    "structureShare": 0.869557475,
+    "wear": 0.038982704
+  },
+  "UKR": {
+    "active": 0.473548758,
+    "first": 2021,
+    "formation": 0.132330762,
+    "last": 2023,
+    "serviceShare": 0.819642782,
+    "stockToGdp": 9.968229381,
+    "structureShare": 0.959849726,
+    "wear": 0.025537694
+  },
+  "URY": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.177113033,
+    "last": 2023,
+    "serviceShare": 0.804513395,
+    "stockToGdp": 3.035396004,
+    "structureShare": 0.893701279,
+    "wear": 0.036130507
+  },
+  "USA": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.213743276,
+    "last": 2023,
+    "serviceShare": 0.611074626,
+    "stockToGdp": 3.415314832,
+    "structureShare": 0.826641921,
+    "wear": 0.047006711
+  },
+  "UZB": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.342096595,
+    "last": 2023,
+    "serviceShare": 0.629734457,
+    "stockToGdp": 2.186474511,
+    "structureShare": 0.737615685,
+    "wear": 0.055387389
+  },
+  "VEN": {
+    "active": 0.279750616,
+    "first": 2021,
+    "formation": 0.135915075,
+    "last": 2023,
+    "serviceShare": 0.620070517,
+    "stockToGdp": 23.179689039,
+    "structureShare": 0.888179747,
+    "wear": 0.033977438
+  },
+  "VNM": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.307849936,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 2.422228569,
+    "structureShare": 0.786084238,
+    "wear": 0.0529438
+  },
+  "YEM": {
+    "active": 0.384130374,
+    "first": 2021,
+    "formation": 0.159552052,
+    "last": 2023,
+    "serviceShare": null,
+    "stockToGdp": 5.776446568,
+    "structureShare": 0.942287502,
+    "wear": 0.027728712
+  },
+  "ZAF": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.142104067,
+    "last": 2023,
+    "serviceShare": 0.670022726,
+    "stockToGdp": 2.34520896,
+    "structureShare": 0.792701811,
+    "wear": 0.051159568
+  },
+  "ZMB": {
+    "active": 1.0,
+    "first": 2021,
+    "formation": 0.264374095,
+    "last": 2023,
+    "serviceShare": 0.729543447,
+    "stockToGdp": 3.694634395,
+    "structureShare": 0.857860129,
+    "wear": 0.037922934
+  }
+}

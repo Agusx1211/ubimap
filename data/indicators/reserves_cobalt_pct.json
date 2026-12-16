@@ -1,0 +1,71 @@
+{
+  "id": "reserves_cobalt_pct",
+  "unit": "% of world reserves",
+  "source": {
+    "name": "USGS Mineral Commodity Summaries 2026 (cobalt chapter), reserves table",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 0.58,
+      "y": 2025,
+      "note": "70,000 t Co of 12,000,000 t world total"
+    },
+    "AUS": {
+      "v": 14.17,
+      "y": 2025,
+      "note": "1,700,000 t Co of 12,000,000 t world total"
+    },
+    "CAN": {
+      "v": 1.83,
+      "y": 2025,
+      "note": "220,000 t Co of 12,000,000 t world total"
+    },
+    "CHN": {
+      "v": 1.33,
+      "y": 2025,
+      "note": "160,000 t Co of 12,000,000 t world total"
+    },
+    "COD": {
+      "v": 50.0,
+      "y": 2025,
+      "note": "6,000,000 t Co of 12,000,000 t world total"
+    },
+    "CUB": {
+      "v": 4.17,
+      "y": 2025,
+      "note": "500,000 t Co of 12,000,000 t world total"
+    },
+    "IDN": {
+      "v": 6.33,
+      "y": 2025,
+      "note": "760,000 t Co of 12,000,000 t world total"
+    },
+    "MDG": {
+      "v": 0.83,
+      "y": 2025,
+      "note": "100,000 t Co of 12,000,000 t world total"
+    },
+    "PNG": {
+      "v": 0.7,
+      "y": 2025,
+      "note": "84,000 t Co of 12,000,000 t world total"
+    },
+    "PHL": {
+      "v": 2.17,
+      "y": 2025,
+      "note": "260,000 t Co of 12,000,000 t world total"
+    },
+    "RUS": {
+      "v": 6.67,
+      "y": 2025,
+      "note": "800,000 t Co of 12,000,000 t world total"
+    },
+    "TUR": {
+      "v": 0.76,
+      "y": 2025,
+      "note": "91,000 t Co of 12,000,000 t world total"
+    }
+  }
+}

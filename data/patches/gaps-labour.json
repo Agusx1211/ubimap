@@ -1,0 +1,11 @@
+{
+  "author": "haiku-gaps-labour",
+  "values": {
+    "labor_force": {
+      "TWN": { "v": 12028000, "y": 2025, "src": "https://statdb.mol.gov.tw/html/year/year14/32030.pdf", "note": "Manpower survey table 2-3 (Status of Manpower by Area), 2025 annual average (114年平均): total labour force 12,028 thousand persons (employed 11,626 + unemployed 403), converted to persons. 2025 is the latest year published, so it is used instead of 2023/2024. Cross-checked against CBC Annual Report 2025 (12.03 million)" }
+    },
+    "tech_manuf_pct": {
+      "TWN": { "v": 71.0, "y": 2020, "src": "https://www.unido.org/sites/default/files/unido-publications/2023-12/documents_Yearbook_2023_UNIDO_IndustrialStatistics_Yearbook_2023_AsiaO.pdf", "note": "UNIDO Industrial Statistics Yearbook 2023 (Asia and Oceania), Table 1, column 'MHT share in MVA' (2020), row 'China, Taiwan Prov.'. Same MHT-in-MVA definition as NV.MNF.TECH.ZS.UN. Value is the 2020 reference year; the UNIDO CIP portal (stat.unido.org) returned HTTP 403 and was not read directly" }
+    }
+  }
+}

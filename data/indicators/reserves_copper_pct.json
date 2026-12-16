@@ -1,0 +1,81 @@
+{
+  "id": "reserves_copper_pct",
+  "unit": "% of world reserves",
+  "source": {
+    "name": "USGS Mineral Commodity Summaries 2026 (copper chapter), reserves table",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 4.8,
+      "y": 2025,
+      "note": "47,000 kt Cu of 980,000 kt world total"
+    },
+    "AUS": {
+      "v": 10.2,
+      "y": 2025,
+      "note": "100,000 kt Cu of 980,000 kt world total (USGS footnote: JORC-compliant part smaller)"
+    },
+    "CAN": {
+      "v": 0.71,
+      "y": 2025,
+      "note": "7,000 kt Cu of 980,000 kt world total"
+    },
+    "CHL": {
+      "v": 18.37,
+      "y": 2025,
+      "note": "180,000 kt Cu of 980,000 kt world total"
+    },
+    "CHN": {
+      "v": 4.18,
+      "y": 2025,
+      "note": "41,000 kt Cu of 980,000 kt world total"
+    },
+    "COD": {
+      "v": 8.16,
+      "y": 2025,
+      "note": "80,000 kt Cu of 980,000 kt world total"
+    },
+    "IND": {
+      "v": 0.22,
+      "y": 2025,
+      "note": "2,200 kt Cu of 980,000 kt world total"
+    },
+    "IDN": {
+      "v": 2.14,
+      "y": 2025,
+      "note": "21,000 kt Cu of 980,000 kt world total"
+    },
+    "KAZ": {
+      "v": 2.04,
+      "y": 2025,
+      "note": "20,000 kt Cu of 980,000 kt world total"
+    },
+    "MEX": {
+      "v": 5.41,
+      "y": 2025,
+      "note": "53,000 kt Cu of 980,000 kt world total"
+    },
+    "PER": {
+      "v": 8.67,
+      "y": 2025,
+      "note": "85,000 kt Cu of 980,000 kt world total"
+    },
+    "POL": {
+      "v": 3.37,
+      "y": 2025,
+      "note": "33,000 kt Cu of 980,000 kt world total"
+    },
+    "RUS": {
+      "v": 8.16,
+      "y": 2025,
+      "note": "80,000 kt Cu of 980,000 kt world total"
+    },
+    "ZMB": {
+      "v": 2.14,
+      "y": 2025,
+      "note": "21,000 kt Cu of 980,000 kt world total"
+    }
+  }
+}

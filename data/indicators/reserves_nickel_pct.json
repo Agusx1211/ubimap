@@ -1,0 +1,51 @@
+{
+  "id": "reserves_nickel_pct",
+  "unit": "% of world reserves",
+  "source": {
+    "name": "USGS Mineral Commodity Summaries 2026 (nickel chapter), reserves table",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 0.24,
+      "y": 2025,
+      "note": "340,000 t Ni of world total printed as >140,000,000 (lower bound)"
+    },
+    "AUS": {
+      "v": 17.86,
+      "y": 2025,
+      "note": "25,000,000 t Ni of world total printed as >140,000,000 (lower bound) (USGS footnote 9: JORC-compliant part 11 Mt)"
+    },
+    "BRA": {
+      "v": 11.43,
+      "y": 2025,
+      "note": "16,000,000 t Ni of world total printed as >140,000,000 (lower bound)"
+    },
+    "CAN": {
+      "v": 1.57,
+      "y": 2025,
+      "note": "2,200,000 t Ni of world total printed as >140,000,000 (lower bound)"
+    },
+    "CHN": {
+      "v": 3.14,
+      "y": 2025,
+      "note": "4,400,000 t Ni of world total printed as >140,000,000 (lower bound)"
+    },
+    "IDN": {
+      "v": 44.29,
+      "y": 2025,
+      "note": "62,000,000 t Ni of world total printed as >140,000,000 (lower bound)"
+    },
+    "PHL": {
+      "v": 3.43,
+      "y": 2025,
+      "note": "4,800,000 t Ni of world total printed as >140,000,000 (lower bound)"
+    },
+    "RUS": {
+      "v": 5.93,
+      "y": 2025,
+      "note": "8,300,000 t Ni of world total printed as >140,000,000 (lower bound)"
+    }
+  }
+}

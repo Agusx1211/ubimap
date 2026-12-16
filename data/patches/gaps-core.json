@@ -1,0 +1,60 @@
+{
+  "author": "gaps-core",
+  "values": {
+    "agri_va_pct": {
+      "TWN": { "v": 1.35, "y": 2025, "src": "https://www.moea.gov.tw/MNS/DOS_E/content/wHandMenuFile.ashx?file_id=40400", "note": "DGBAS Structure of Domestic Production (proportion to GDP), 2025 revised annual row" },
+      "VEN": { "v": 4.7, "y": 2017, "src": "https://en.wikipedia.org/wiki/Economy_of_Venezuela", "est": true, "note": "GDP by sector infobox, 2017 est. (CIA-derived); World Bank series stops in 2011 and no newer published sector split was found" },
+      "SOM": { "v": 40.2, "y": 2013, "src": "https://en.wikipedia.org/wiki/Economy_of_Somalia", "est": true, "note": "GDP by sector infobox, 2013 est. (CIA-derived); World Bank series stops in 1990. Older-year proxy, no newer split found" }
+    },
+    "manuf_va_pct": {
+      "TWN": { "v": 38.49, "y": 2025, "src": "https://www.moea.gov.tw/MNS/DOS_E/content/wHandMenuFile.ashx?file_id=40400", "note": "DGBAS Structure of Domestic Production, Manufacturing column, 2025 revised annual row (manufacturing is a subset of industry)" }
+    },
+    "services_va_pct": {
+      "TWN": { "v": 55.19, "y": 2025, "src": "https://www.moea.gov.tw/MNS/DOS_E/content/wHandMenuFile.ashx?file_id=40400", "note": "DGBAS Structure of Domestic Production, Services column, 2025 revised annual row" },
+      "VEN": { "v": 54.9, "y": 2017, "src": "https://en.wikipedia.org/wiki/Economy_of_Venezuela", "est": true, "note": "GDP by sector infobox, 2017 est. (CIA-derived); older than preferred, no newer published split found" },
+      "SOM": { "v": 32.5, "y": 2013, "src": "https://en.wikipedia.org/wiki/Economy_of_Somalia", "est": true, "note": "GDP by sector infobox, 2013 est. (CIA-derived); older-year proxy, no newer split found" }
+    },
+    "oil_rents_pct": {
+      "TWN": { "v": 0, "y": 2025, "src": "https://en.wikipedia.org/wiki/Economy_of_Taiwan", "est": true, "note": "Taiwan has only small oil and gas output and imports most energy (Wikipedia cites ~98% import dependence, undated); rent taken as negligible. Low-confidence zero" }
+    },
+    "gas_rents_pct": {
+      "TWN": { "v": 0, "y": 2025, "src": "https://en.wikipedia.org/wiki/Economy_of_Taiwan", "est": true, "note": "Small natural gas deposits only; energy import dependence ~98% (undated Wikipedia figure); rent taken as negligible. Low-confidence zero" }
+    },
+    "coal_rents_pct": {
+      "TWN": { "v": 0, "y": 2025, "src": "https://en.wikipedia.org/wiki/Economy_of_Taiwan", "est": true, "note": "Coal mining ceased to be material; only small historic deposits listed; rent taken as negligible. Low-confidence zero" }
+    },
+    "mineral_rents_pct": {
+      "TWN": { "v": 0, "y": 2025, "src": "https://en.wikipedia.org/wiki/Economy_of_Taiwan", "est": true, "note": "Copper mining ended in the 1980s; remaining mining is cement, marble and gold at negligible scale; rent taken as zero. Low-confidence zero" }
+    },
+    "birth_rate": {
+      "TWN": { "v": 5.8, "y": 2024, "src": "https://en.wikipedia.org/wiki/Demographics_of_Taiwan", "note": "Crude birth rate per 1000, 2024, from the Births and deaths table (Ministry of the Interior data as cited there)" }
+    },
+    "death_rate": {
+      "TWN": { "v": 8.7, "y": 2024, "src": "https://en.wikipedia.org/wiki/Demographics_of_Taiwan", "note": "Crude death rate per 1000, 2024, from the Births and deaths table (Ministry of the Interior data as cited there)" }
+    },
+    "net_migration": {
+      "TWN": { "v": 19804, "y": 2022, "src": "https://en.wikipedia.org/wiki/Demographics_of_Taiwan", "est": true, "note": "Derived: net migration rate 0.85 per 1000 (2022 est., infobox) x population 23,299,132 (2025, from the population indicator). Single-year proxy, not a 5-year mean" }
+    },
+    "urban_pop_pct": {
+      "TWN": { "v": 80.6, "y": 2025, "src": "https://datareportal.com/reports/digital-2025-taiwan", "note": "DataReportal (Kepios) urban share of population, start of 2025" }
+    },
+    "internet_users_pct": {
+      "TWN": { "v": 95.3, "y": 2025, "src": "https://en.wikipedia.org/wiki/Internet_in_Taiwan", "note": "Internet users as % of population, early 2025, attributed to Taiwan NCC (also matches DataReportal, 95.3%, start of 2025)" }
+    },
+    "gov_effectiveness": {
+      "TWN": { "v": 1.4035, "y": 2022, "src": "https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset.xlsx", "note": "Worldwide Governance Indicators dataset, Government Effectiveness estimate for Taiwan, China, 2022 (latest year in this workbook)" }
+    },
+    "control_of_corruption": {
+      "TWN": { "v": 1.1481, "y": 2022, "src": "https://www.worldbank.org/content/dam/sites/govindicators/doc/wgidataset.xlsx", "note": "Worldwide Governance Indicators dataset, Control of Corruption estimate for Taiwan, China, 2022 (latest year in this workbook)" }
+    },
+    "land_area_km2": {
+      "TWN": { "v": 32469, "y": 2025, "src": "https://en.wikipedia.org/wiki/Geography_of_Taiwan", "est": true, "note": "Derived: total area 36,197 km2 x land share 89.7% (infobox; the remaining 10.3% is water). Static figure, year not stated" }
+    },
+    "arable_land_pct": {
+      "TWN": { "v": 24, "y": 2019, "src": "https://en.wikipedia.org/wiki/Geography_of_Taiwan", "est": true, "note": "Land-use share 'mostly on the plains', cited to CIA World Factbook (retrieved 2019). Source does not state a reference year" }
+    },
+    "forest_area_pct": {
+      "TWN": { "v": 55, "y": 2019, "src": "https://en.wikipedia.org/wiki/Geography_of_Taiwan", "est": true, "note": "'55% forest and woodland', cited to CIA World Factbook (retrieved 2019). Source does not state a reference year" }
+    }
+  }
+}

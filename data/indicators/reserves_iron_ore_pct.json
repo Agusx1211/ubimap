@@ -1,0 +1,91 @@
+{
+  "id": "reserves_iron_ore_pct",
+  "unit": "% of world reserves",
+  "source": {
+    "name": "USGS Mineral Commodity Summaries 2026 (iron ore chapter), reserves table, iron content",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 3.1,
+      "y": 2025,
+      "note": "2,700 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "AUS": {
+      "v": 31.03,
+      "y": 2025,
+      "note": "27,000 Mt iron content of 87,000 Mt iron content world total (USGS footnote 6: JORC-compliant part 10 Gt iron content)"
+    },
+    "BRA": {
+      "v": 17.24,
+      "y": 2025,
+      "note": "15,000 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "CAN": {
+      "v": 2.64,
+      "y": 2025,
+      "note": "2,300 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "CHL": {
+      "v": 0.85,
+      "y": 2025,
+      "note": "740 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "CHN": {
+      "v": 3.45,
+      "y": 2025,
+      "note": "3,000 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "IND": {
+      "v": 3.91,
+      "y": 2025,
+      "note": "3,400 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "IRN": {
+      "v": 1.72,
+      "y": 2025,
+      "note": "1,500 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "KAZ": {
+      "v": 1.72,
+      "y": 2025,
+      "note": "1,500 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "MEX": {
+      "v": 0.6,
+      "y": 2025,
+      "note": "520 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "PER": {
+      "v": 1.15,
+      "y": 2025,
+      "note": "1,000 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "RUS": {
+      "v": 16.09,
+      "y": 2025,
+      "note": "14,000 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "ZAF": {
+      "v": 0.78,
+      "y": 2025,
+      "note": "680 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "SWE": {
+      "v": 0.69,
+      "y": 2025,
+      "note": "600 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "TUR": {
+      "v": 0.11,
+      "y": 2025,
+      "note": "99 Mt iron content of 87,000 Mt iron content world total"
+    },
+    "UKR": {
+      "v": 2.64,
+      "y": 2025,
+      "note": "2,300 Mt iron content of 87,000 Mt iron content world total"
+    }
+  }
+}

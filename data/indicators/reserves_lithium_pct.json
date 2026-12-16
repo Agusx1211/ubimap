@@ -1,0 +1,51 @@
+{
+  "id": "reserves_lithium_pct",
+  "unit": "% of world reserves",
+  "source": {
+    "name": "USGS Mineral Commodity Summaries 2026 (lithium chapter), reserves table",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "USA": {
+      "v": 11.89,
+      "y": 2025,
+      "note": "4,400,000 t Li of 37,000,000 t world total"
+    },
+    "ARG": {
+      "v": 11.89,
+      "y": 2025,
+      "note": "4,400,000 t Li of 37,000,000 t world total"
+    },
+    "AUS": {
+      "v": 22.7,
+      "y": 2025,
+      "note": "8,400,000 t Li of 37,000,000 t world total (USGS footnote 6: JORC-compliant part 5.1 Mt)"
+    },
+    "BRA": {
+      "v": 1.46,
+      "y": 2025,
+      "note": "540,000 t Li of 37,000,000 t world total"
+    },
+    "CAN": {
+      "v": 4.32,
+      "y": 2025,
+      "note": "1,600,000 t Li of 37,000,000 t world total"
+    },
+    "CHL": {
+      "v": 24.86,
+      "y": 2025,
+      "note": "9,200,000 t Li of 37,000,000 t world total"
+    },
+    "CHN": {
+      "v": 12.43,
+      "y": 2025,
+      "note": "4,600,000 t Li of 37,000,000 t world total"
+    },
+    "MLI": {
+      "v": 1.0,
+      "y": 2025,
+      "note": "370,000 t Li of 37,000,000 t world total"
+    }
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "id": "swf_assets_usd",
+  "unit": "current US$",
+  "source": {
+    "name": "SWFI sovereign wealth fund rankings, as listed on Wikipedia \"List of sovereign wealth funds\"",
+    "url": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "AGO": {
+      "v": 2200000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): FSDEA 2.2. Total 2.2 bn."
+    },
+    "ARE": {
+      "v": 2493000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): ADIA 1180, ICD 457, Mubadala 385, ADQ 271, EIA 116, Dubai World 80, RAKIA 2, SAM 2. Total 2493 bn. Emirate-level funds incl. Dubai World (state holding)."
+    },
+    "AUS": {
+      "v": 184000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Future Fund 184. Total 184 bn. Future Fund only; Western Australian Future Fund excluded (state-level)."
+    },
+    "AUT": {
+      "v": 38400000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): OeBAG 38.4. Total 38.4 bn."
+    },
+    "BEL": {
+      "v": 2000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): SFPIM 2. Total 2 bn."
+    },
+    "BWA": {
+      "v": 4100000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Pula Fund 4.1. Total 4.1 bn."
+    },
+    "CHL": {
+      "v": 11000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): ESSF 11. Total 11 bn. Pension Reserve Fund excluded (pension fund); ESSF only."
+    },
+    "CHN": {
+      "v": 4122000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): SAFE Investment Company 2047, CIC 1567, NSSF 503, China-Africa Development Fund 5. Total 4122 bn. NSSF counted per SWFI ranking; CADF included."
+    },
+    "COL": {
+      "v": 12000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): FAE Petrolera 12. Total 12 bn."
+    },
+    "DEU": {
+      "v": 25000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Nuclear Waste Disposal Fund 25. Total 25 bn. Nuclear Waste Disposal Fund counted per SWFI ranking; a provisions fund."
+    },
+    "ETH": {
+      "v": 45000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Ethiopian Investment Holdings 45. Total 45 bn."
+    },
+    "FRA": {
+      "v": 33500000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Bpifrance 33.5. Total 33.5 bn. Bpifrance counted per SWFI ranking; a public investment bank."
+    },
+    "GBR": {
+      "v": 57500000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): National Wealth Fund 57.5. Total 57.5 bn."
+    },
+    "GRC": {
+      "v": 12000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Growthfund 12. Total 12 bn."
+    },
+    "IDN": {
+      "v": 908610000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Danantara 900, INA 8.61. Total 908.61 bn."
+    },
+    "IND": {
+      "v": 5300000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): NIIF 5.3. Total 5.3 bn."
+    },
+    "IRN": {
+      "v": 195000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): National Development Fund 195. Total 195 bn."
+    },
+    "ISR": {
+      "v": 2080000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Israeli Citizens Fund 2.08. Total 2.08 bn."
+    },
+    "ITA": {
+      "v": 394000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): CDP Equity 394. Total 394 bn."
+    },
+    "JPN": {
+      "v": 12200000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Japan Investment Corporation 12.2. Total 12.2 bn."
+    },
+    "KAZ": {
+      "v": 176365000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Samruk-Kazyna 80.665, National Fund 55.7, Baiterek 40. Total 176.365 bn."
+    },
+    "KOR": {
+      "v": 232000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Korea Investment Corporation 232. Total 232 bn."
+    },
+    "KWT": {
+      "v": 1073990000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): KIA 1072, Awqaf and Islamic Affairs Fund 1.99. Total 1073.99 bn."
+    },
+    "MEX": {
+      "v": 7000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): FMPEP 7. Total 7 bn."
+    },
+    "MYS": {
+      "v": 36100000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Khazanah Nasional 36.1. Total 36.1 bn."
+    },
+    "NGA": {
+      "v": 2300000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): NSIA 2.3. Total 2.3 bn."
+    },
+    "NOR": {
+      "v": 2521000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): GPFG 2499, GPF-Norway 22. Total 2521 bn. GPF-Norway is included per SWFI ranking; GPFG is the main fund."
+    },
+    "NZL": {
+      "v": 35100000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): NZ Super Fund 35.1. Total 35.1 bn. NZ Super Fund counted as SWF per SWFI; pension-type reserve."
+    },
+    "PAK": {
+      "v": 8060000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Pakistan SWF 8.06. Total 8.06 bn."
+    },
+    "PAN": {
+      "v": 3600000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Fondo de Ahorro de Panama 3.6. Total 3.6 bn."
+    },
+    "PER": {
+      "v": 5000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Fiscal Stabilization Fund 5. Total 5 bn."
+    },
+    "PHL": {
+      "v": 9200000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Maharlika Investment Fund 9.2. Total 9.2 bn."
+    },
+    "PNG": {
+      "v": 22000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): PNG Sovereign Wealth Fund 22. Total 22 bn."
+    },
+    "QAT": {
+      "v": 600000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): QIA 600. Total 600 bn."
+    },
+    "RUS": {
+      "v": 185000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): NWF 160, RDIF 25. Total 185 bn."
+    },
+    "SAU": {
+      "v": 900000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): PIF 900. Total 900 bn."
+    },
+    "SGP": {
+      "v": 1749000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): GIC 1181, Temasek 568. Total 1749 bn. CPF excluded (mandatory savings scheme)."
+    },
+    "TUR": {
+      "v": 442000000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): Turkey Wealth Fund 442. Total 442 bn."
+    },
+    "VNM": {
+      "v": 2400000000,
+      "y": 2026,
+      "src": "https://en.wikipedia.org/wiki/List_of_sovereign_wealth_funds",
+      "est": true,
+      "note": "Sum of SWFI-ranked funds (US$ bn as listed on Wikipedia): SCIC 2.4. Total 2.4 bn."
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "author": "gaps-misc",
+  "values": {
+    "tourism_receipts_usd": {
+      "VEN": {
+        "v": 546000000,
+        "y": 2016,
+        "src": "https://api.worldbank.org/v2/country/VEN/indicator/ST.INT.RCPT.CD?format=json&per_page=100",
+        "est": true,
+        "note": "World Bank ST.INT.RCPT.CD (international tourism receipts, current US$), latest non-null value for Venezuela is 2016; 2017-2025 are null in the World Bank series. Older-year proxy, no 2022-2024 figure found. NationMaster shows 713 million with no year, not used."
+      },
+      "IRN": {
+        "v": 5252000000,
+        "y": 2018,
+        "src": "https://api.worldbank.org/v2/country/IRN/indicator/ST.INT.RCPT.CD?format=json&per_page=100",
+        "est": true,
+        "note": "World Bank ST.INT.RCPT.CD (international tourism receipts, current US$), latest non-null value for Iran is 2018; 2019-2025 are null. Press and WTTC figures for 2023 conflict by a factor of about 16 and could not be verified, so not used."
+      },
+      "YEM": {
+        "v": 116000000,
+        "y": 2016,
+        "src": "https://api.worldbank.org/v2/country/YEM/indicator/ST.INT.RCPT.CD?format=json&per_page=100",
+        "est": true,
+        "note": "World Bank ST.INT.RCPT.CD (international tourism receipts, current US$), latest non-null value for Yemen is 2016 (2015 also 116 million); 2017 onward null. Conflict-era proxy, not a recent estimate."
+      }
+    },
+    "pv_potential": {
+      "FIN": {
+        "v": 2.4743,
+        "y": 2023,
+        "src": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=60.17&lon=24.94&peakpower=1&loss=14&optimalangles=1&outputformat=json",
+        "est": true,
+        "note": "EU JRC PVGIS 5.3 (PVGIS-SARAH3), optimal fixed tilt, 14% system losses, 1 kWp. Mean of annual E_y for Helsinki 974.35, Oulu 902.66, Jyvaskyla 849.8, Turku 964.62, Rovaniemi 824.21 kWh/kWp/yr (average 903.1), divided by 365. Long-term 2005-2023 data; city average, not a national figure."
+      },
+      "ISL": {
+        "v": 2.1127,
+        "y": 2023,
+        "src": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=64.13&lon=-21.90&peakpower=1&loss=14&optimalangles=1&outputformat=json",
+        "est": true,
+        "note": "EU JRC PVGIS 5.3 (PVGIS-SARAH3), optimal fixed tilt, 14% system losses, 1 kWp. Mean of annual E_y for Reykjavik 712.84 and Akureyri 829.41 kWh/kWp/yr (average 771.1), divided by 365. Long-term 2005-2023 data; two-city average, not a national figure. Below the expected 2.2-2.7 range."
+      },
+      "TWN": {
+        "v": 3.4728,
+        "y": 2023,
+        "src": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=25.03&lon=121.56&peakpower=1&loss=14&optimalangles=1&outputformat=json",
+        "est": true,
+        "note": "EU JRC PVGIS 5.3 (PVGIS-ERA5), optimal fixed tilt, 14% system losses, 1 kWp. Mean of annual E_y for Taipei 1115.1, Taichung 1346.02 and Kaohsiung 1341.57 kWh/kWp/yr (average 1267.6), divided by 365. Long-term 2005-2023 data; three-city average, not a national figure."
+      }
+    }
+  }
+}

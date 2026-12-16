@@ -1,0 +1,526 @@
+{
+ "id": "investment_pct",
+ "unit": "% of GDP",
+ "source": {
+  "name": "World Bank World Development Indicators, NE.GDI.TOTL.ZS",
+  "url": "https://data360.worldbank.org/en/indicator/WB_WDI_NE_GDI_TOTL_ZS",
+  "retrieved": "2026-12-15"
+ },
+ "values": {
+  "AFG": {
+   "v": 14.7158744,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "AGO": {
+   "v": 14.717349199999997,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "ARE": {
+   "v": 24.8184312,
+   "y": 2023,
+   "note": "mean of 5 years ending 2023"
+  },
+  "ARG": {
+   "v": 17.359105200000002,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "AUS": {
+   "v": 23.847533199999997,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "AUT": {
+   "v": 26.026848,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BEL": {
+   "v": 25.481015600000003,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BGD": {
+   "v": 30.651761,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BOL": {
+   "v": 18.0052688,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "BRA": {
+   "v": 17.485637,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BWA": {
+   "v": 29.9318198,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CAN": {
+   "v": 23.858471199999997,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CHE": {
+   "v": 27.916051799999998,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CHL": {
+   "v": 24.085271600000002,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CHN": {
+   "v": 41.8442582,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "CIV": {
+   "v": 23.1553684,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "COD": {
+   "v": 33.273121200000006,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "COL": {
+   "v": 17.6552828,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CRI": {
+   "v": 16.7939796,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CUB": {
+   "v": 19.522689800000002,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "CZE": {
+   "v": 28.0917098,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DEU": {
+   "v": 22.274856,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DNK": {
+   "v": 23.541891800000002,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DOM": {
+   "v": 28.092379800000003,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DZA": {
+   "v": 39.6453236,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ECU": {
+   "v": 20.865258599999997,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "EGY": {
+   "v": 16.0892848,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ESP": {
+   "v": 21.653520599999997,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "EST": {
+   "v": 26.6794708,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ETH": {
+   "v": 23.246474,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "FIN": {
+   "v": 23.8679048,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "FRA": {
+   "v": 22.770204,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GBR": {
+   "v": 18.9123214,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GHA": {
+   "v": 14.337020599999999,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "GRC": {
+   "v": 17.5993644,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GTM": {
+   "v": 16.622525,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GUY": {
+   "v": 12.877095400000002,
+   "y": 2025,
+   "note": "IMF World Economic Outlook, NID_NGDP; mean of 5 years ending 2025",
+   "src": "https://data360.worldbank.org/en/indicator/IMF_WEO_NID_NGDP"
+  },
+  "HTI": {
+   "v": 14.409068600000001,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "HUN": {
+   "v": 27.439624600000002,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IDN": {
+   "v": 30.710366599999997,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IND": {
+   "v": 33.9962426,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IRL": {
+   "v": 22.7509544,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IRN": {
+   "v": 42.4220466,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IRQ": {
+   "v": 21.503171799999997,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "ISL": {
+   "v": 25.061014000000004,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ISR": {
+   "v": 25.668538800000004,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ITA": {
+   "v": 22.8377706,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "JOR": {
+   "v": 24.1734384,
+   "y": 2025,
+   "note": "IMF World Economic Outlook, NID_NGDP; mean of 5 years ending 2025",
+   "src": "https://data360.worldbank.org/en/indicator/IMF_WEO_NID_NGDP"
+  },
+  "JPN": {
+   "v": 27.597140000000003,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "KAZ": {
+   "v": 27.137064399999996,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "KEN": {
+   "v": 17.890678,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KHM": {
+   "v": 32.395628,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KOR": {
+   "v": 31.362921000000007,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KWT": {
+   "v": 16.5062952,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "LKA": {
+   "v": 28.854028400000004,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MAR": {
+   "v": 30.416123600000002,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MDG": {
+   "v": 21.224883,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MEX": {
+   "v": 22.8594164,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MLI": {
+   "v": 21.4595954,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MMR": {
+   "v": 31.365862,
+   "y": 2025,
+   "note": "IMF World Economic Outlook, NID_NGDP; mean of 5 years ending 2025",
+   "src": "https://data360.worldbank.org/en/indicator/IMF_WEO_NID_NGDP"
+  },
+  "MNG": {
+   "v": 35.9820398,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MOZ": {
+   "v": 28.9903926,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MYS": {
+   "v": 22.1857198,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NAM": {
+   "v": 22.0560618,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NGA": {
+   "v": 17.8840518,
+   "y": 2025,
+   "note": "IMF World Economic Outlook, NID_NGDP; mean of 5 years ending 2025",
+   "src": "https://data360.worldbank.org/en/indicator/IMF_WEO_NID_NGDP"
+  },
+  "NLD": {
+   "v": 20.9263074,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NOR": {
+   "v": 22.9794454,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NPL": {
+   "v": 32.3923562,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NZL": {
+   "v": 24.4197268,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "PAK": {
+   "v": 14.3090886,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PAN": {
+   "v": 32.427063600000004,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "PER": {
+   "v": 20.861063,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PHL": {
+   "v": 23.0103796,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PNG": {
+   "v": 21.1917324,
+   "y": 2004,
+   "note": "mean of 5 years ending 2004"
+  },
+  "POL": {
+   "v": 19.4458596,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PRT": {
+   "v": 20.836282399999998,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PRY": {
+   "v": 24.0862148,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "QAT": {
+   "v": 39.3295296,
+   "y": 2022,
+   "note": "mean of 5 years ending 2022"
+  },
+  "ROU": {
+   "v": 26.1183354,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "RUS": {
+   "v": 25.171384600000003,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "RWA": {
+   "v": 36.2069304,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SAU": {
+   "v": 29.1844434,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SDN": {
+   "v": 2.2875806,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SEN": {
+   "v": 37.437511,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SGP": {
+   "v": 22.292612000000002,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SOM": {
+   "v": 24.0201116,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SRB": {
+   "v": 24.870522799999996,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SWE": {
+   "v": 25.608477399999998,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "THA": {
+   "v": 24.483612200000003,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "TUR": {
+   "v": 33.9928668,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "TWN": {
+   "v": 26.405887999999997,
+   "y": 2025,
+   "note": "IMF World Economic Outlook, NID_NGDP; mean of 5 years ending 2025",
+   "src": "https://data360.worldbank.org/en/indicator/IMF_WEO_NID_NGDP"
+  },
+  "TZA": {
+   "v": 40.40133659999999,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "UGA": {
+   "v": 23.229889800000002,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "UKR": {
+   "v": 16.9308178,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "URY": {
+   "v": 17.313907,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "USA": {
+   "v": 21.5947358,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  },
+  "UZB": {
+   "v": 34.9172104,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "VEN": {
+   "v": 6.228542599999999,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "VNM": {
+   "v": 31.6568624,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "YEM": {
+   "v": 3.6065752000000004,
+   "y": 2018,
+   "note": "mean of 5 years ending 2018"
+  },
+  "ZAF": {
+   "v": 14.367968999999999,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ZMB": {
+   "v": 29.165166399999997,
+   "y": 2024,
+   "note": "mean of 5 years ending 2024"
+  }
+ }
+}

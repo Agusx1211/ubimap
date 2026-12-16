@@ -1,0 +1,1634 @@
+{
+ "mean": {
+  "early": {
+   "projection": {
+    "count": 44,
+    "mean": 8.775705104830926,
+    "median": 4.730137316113558,
+    "medianGap": 0.04722022573635026,
+    "withinTen": 34,
+    "rms": 15.261502499279372,
+    "bias": -3.023793736111504
+   },
+   "flat": {
+    "count": 44,
+    "mean": 11.767712699333314,
+    "median": 6.622355071197852,
+    "medianGap": 0.06407762661503374,
+    "withinTen": 30,
+    "rms": 18.828940570462418,
+    "bias": -11.044834902490278
+   },
+   "measured": {
+    "count": 44,
+    "mean": 7.712290449296242,
+    "median": 3.6863152886970054,
+    "medianGap": 0.0368405680415308,
+    "withinTen": 34,
+    "rms": 13.394051739891935,
+    "bias": -4.673031846380056
+   }
+  },
+  "late": {
+   "projection": {
+    "count": 39,
+    "mean": 11.731029230151046,
+    "median": 8.105979407486231,
+    "medianGap": 0.08443573745985944,
+    "withinTen": 23,
+    "rms": 16.44658177435759,
+    "bias": 5.738769601205567
+   },
+   "flat": {
+    "count": 39,
+    "mean": 10.472677778711493,
+    "median": 4.8431368334231015,
+    "medianGap": 0.049623331950543505,
+    "withinTen": 26,
+    "rms": 16.934907259478667,
+    "bias": -0.3277925350723072
+   },
+   "measured": {
+    "count": 39,
+    "mean": 13.134627338070722,
+    "median": 8.831612165410126,
+    "medianGap": 0.0923333776881119,
+    "withinTen": 23,
+    "rms": 20.87079720357131,
+    "bias": 8.179441221741977
+   }
+  },
+  "pooled": {
+   "projection": {
+    "count": 83,
+    "mean": 10.164351380583753,
+    "median": 5.8468175676789915,
+    "medianGap": 0.05732973833001065,
+    "withinTen": 57,
+    "rms": 15.829400815946652,
+    "bias": 1.0935553019049506
+   },
+   "flat": {
+    "count": 83,
+    "mean": 11.159202314944746,
+    "median": 6.229501879142298,
+    "medianGap": 0.060394355424408804,
+    "withinTen": 56,
+    "rms": 17.963862118576134,
+    "bias": -6.0091161997276155
+   },
+   "measured": {
+    "count": 83,
+    "mean": 10.26013549341919,
+    "median": 5.377214446645693,
+    "medianGap": 0.05278173544628806,
+    "withinTen": 57,
+    "rms": 17.314122736465364,
+    "bias": 1.3660820049062004
+   }
+  },
+  "rows": [
+   {
+    "iso": "AUS",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:15747",
+    "projected": 1.0699558572997243,
+    "actual": 1.0671061832354904,
+    "measuredOutput": 1.010043880744052
+   },
+   {
+    "iso": "AUT",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:275",
+    "projected": 1.0524283075747591,
+    "actual": 1.0168057462330704,
+    "measuredOutput": 1.0360785150479346
+   },
+   {
+    "iso": "BEL",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:276",
+    "projected": 1.0573949987225175,
+    "actual": 1.0145386753747927,
+    "measuredOutput": 1.0058199286958251
+   },
+   {
+    "iso": "BRA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BX:6355",
+    "projected": 1.0446914197269088,
+    "actual": 1.09758554926993,
+    "measuredOutput": 0.9926480695566688
+   },
+   {
+    "iso": "CAN",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:147",
+    "projected": 1.0714655673907296,
+    "actual": 1.014840410473162,
+    "measuredOutput": 1.018948227461308
+   },
+   {
+    "iso": "CHE",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:253",
+    "projected": 1.0567995421660525,
+    "actual": 1.01008406205282,
+    "measuredOutput": 1.039068853754188
+   },
+   {
+    "iso": "CHN",
+    "from": 2015,
+    "to": 2019,
+    "source": "FX:216",
+    "projected": 1.1713221210401386,
+    "actual": 1.2440204663150316,
+    "measuredOutput": 1.2997398168054153
+   },
+   {
+    "iso": "COL",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:358",
+    "projected": 1.0977663192221216,
+    "actual": 1.0556611120514592,
+    "measuredOutput": 1.0610678610274966
+   },
+   {
+    "iso": "CZE",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:301",
+    "projected": 1.0868093249385624,
+    "actual": 1.193750038989496,
+    "measuredOutput": 1.0948850123454974
+   },
+   {
+    "iso": "DEU",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:5863",
+    "projected": 1.0729846537918737,
+    "actual": 1.0512553599038998,
+    "measuredOutput": 1.0261092448965623
+   },
+   {
+    "iso": "DNK",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:3070",
+    "projected": 1.0619916829955534,
+    "actual": 1.027770373278275,
+    "measuredOutput": 1.0378479136848235
+   },
+   {
+    "iso": "DOM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:13413",
+    "projected": 1.1017584301288397,
+    "actual": 1.1680966765131564,
+    "measuredOutput": 1.100752715423405
+   },
+   {
+    "iso": "ECU",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:19",
+    "projected": 1.0959219654305612,
+    "actual": 1.0052271683293623,
+    "measuredOutput": 0.9636346123676496
+   },
+   {
+    "iso": "EST",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:44",
+    "projected": 1.1219163326170367,
+    "actual": 1.0809024892888632,
+    "measuredOutput": 1.1195689582664252
+   },
+   {
+    "iso": "FIN",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:6210",
+    "projected": 1.050680150940683,
+    "actual": 0.9974682957864587,
+    "measuredOutput": 1.0340559778058147
+   },
+   {
+    "iso": "FRA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:148",
+    "projected": 1.0641912839847798,
+    "actual": 1.0294517061905182,
+    "measuredOutput": 1.0369827709365627
+   },
+   {
+    "iso": "GRC",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:317",
+    "projected": 0.9948778851029776,
+    "actual": 1.0120076009881505,
+    "measuredOutput": 0.9709106303392933
+   },
+   {
+    "iso": "GTM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:660",
+    "projected": 1.0605300869504701,
+    "actual": 0.9242600264085553,
+    "measuredOutput": 1.0511576207183295
+   },
+   {
+    "iso": "HUN",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:3062",
+    "projected": 1.0937072530265946,
+    "actual": 1.4392128291213981,
+    "measuredOutput": 1.1102152929546234
+   },
+   {
+    "iso": "IDN",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:510",
+    "projected": 1.112274514854198,
+    "actual": 1.2464101696698315,
+    "measuredOutput": 1.1182944553489071
+   },
+   {
+    "iso": "IRL",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:3073",
+    "projected": 1.1655763295081971,
+    "actual": 0.9783604742652123,
+    "measuredOutput": 1.1059748462825052
+   },
+   {
+    "iso": "ISL",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:3061",
+    "projected": 1.0746052765899359,
+    "actual": 1.4638335613093039,
+    "measuredOutput": 1.0585228967562146
+   },
+   {
+    "iso": "ITA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:325",
+    "projected": 1.0368047015046769,
+    "actual": 1.0069658430846065,
+    "measuredOutput": 0.9988705303298852
+   },
+   {
+    "iso": "JPN",
+    "from": 2015,
+    "to": 2019,
+    "source": "DA:260",
+    "projected": 1.0857825603067686,
+    "actual": 0.9901759920847972,
+    "measuredOutput": 0.9752486028529217
+   },
+   {
+    "iso": "KAZ",
+    "from": 2015,
+    "to": 2019,
+    "source": "FK:613",
+    "projected": 1.1122122913058394,
+    "actual": 1.0788749182294028,
+    "measuredOutput": 1.1021426120420923
+   },
+   {
+    "iso": "KOR",
+    "from": 2015,
+    "to": 2019,
+    "source": "DA:224",
+    "projected": 1.0838580714476493,
+    "actual": 1.0852817558893608,
+    "measuredOutput": 1.0880926203196883
+   },
+   {
+    "iso": "LKA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:1359",
+    "projected": 1.1560973163639725,
+    "actual": 1.2875034820684566,
+    "measuredOutput": 1.1143496791985334
+   },
+   {
+    "iso": "MEX",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:463",
+    "projected": 1.0597323756548684,
+    "actual": 1.0067994332946733,
+    "measuredOutput": 0.9736306700183761
+   },
+   {
+    "iso": "NLD",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:3060",
+    "projected": 1.0604958819234367,
+    "actual": 1.0065185750115608,
+    "measuredOutput": 1.0225498365932209
+   },
+   {
+    "iso": "NOR",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:3054",
+    "projected": 1.0586560716793554,
+    "actual": 0.9550546717755342,
+    "measuredOutput": 1.0315733088345729
+   },
+   {
+    "iso": "NZL",
+    "from": 2015,
+    "to": 2019,
+    "source": "FX:118",
+    "projected": 1.0764017925497404,
+    "actual": 1.0698266418350706,
+    "measuredOutput": 1.0014496275745854
+   },
+   {
+    "iso": "PAN",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:511",
+    "projected": 1.1385321551950218,
+    "actual": 1.16578241674173,
+    "measuredOutput": 1.0661591744647367
+   },
+   {
+    "iso": "PER",
+    "from": 2015,
+    "to": 2019,
+    "source": "BX:375",
+    "projected": 1.1046715591879828,
+    "actual": 1.0447748882318828,
+    "measuredOutput": 1.0218742773383127
+   },
+   {
+    "iso": "POL",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:13355",
+    "projected": 1.10719568685382,
+    "actual": 1.184995833309348,
+    "measuredOutput": 1.148532764342994
+   },
+   {
+    "iso": "PRT",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:199",
+    "projected": 1.041826555418585,
+    "actual": 1.0497892499013908,
+    "measuredOutput": 1.033940626534194
+   },
+   {
+    "iso": "ROU",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:439",
+    "projected": 1.1054479476337973,
+    "actual": 2.1433130000949654,
+    "measuredOutput": 1.1970279502133319
+   },
+   {
+    "iso": "SRB",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:6644",
+    "projected": 1.0587461626427723,
+    "actual": 1.0661560916629003,
+    "measuredOutput": 1.0267076874844416
+   },
+   {
+    "iso": "SWE",
+    "from": 2015,
+    "to": 2019,
+    "source": "BB:3063",
+    "projected": 1.0761250936144686,
+    "actual": 1.0806094197519354,
+    "measuredOutput": 1.0240373648603596
+   },
+   {
+    "iso": "THA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:741",
+    "projected": 1.0828818165946001,
+    "actual": 1.3269670211315874,
+    "measuredOutput": 1.1500009952800234
+   },
+   {
+    "iso": "TUR",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:622",
+    "projected": 1.1290360906127834,
+    "actual": 1.092043085111795,
+    "measuredOutput": 1.101105700251165
+   },
+   {
+    "iso": "UKR",
+    "from": 2015,
+    "to": 2019,
+    "source": "DA:5913",
+    "projected": 1.0039938626917373,
+    "actual": 1.603566639364063,
+    "measuredOutput": 1.1321385242766493
+   },
+   {
+    "iso": "USA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:453",
+    "projected": 1.074113832967007,
+    "actual": 1.0525890602436694,
+    "measuredOutput": 1.0386156725068476
+   },
+   {
+    "iso": "UZB",
+    "from": 2015,
+    "to": 2019,
+    "source": "EA:1769",
+    "projected": 1.1445476265064727,
+    "actual": 1.1971115789874693,
+    "measuredOutput": 1.1840886609471455
+   },
+   {
+    "iso": "VNM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:1788",
+    "projected": 1.1269177691286327,
+    "actual": 1.1515312304808087,
+    "measuredOutput": 1.2778247897892754
+   },
+   {
+    "iso": "AGO",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:13951",
+    "projected": 0.9634892770311362,
+    "actual": 0.5697112917242013,
+    "measuredOutput": 0.9212546034993637
+   },
+   {
+    "iso": "AUT",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:275",
+    "projected": 1.0444529745886963,
+    "actual": 0.9554466150650671,
+    "measuredOutput": 1.0536988297465695
+   },
+   {
+    "iso": "BEL",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:276",
+    "projected": 1.0476854745770952,
+    "actual": 1.025651807829716,
+    "measuredOutput": 1.0722750684110722
+   },
+   {
+    "iso": "BRA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BX:6355",
+    "projected": 1.0249832928095455,
+    "actual": 0.9929886469896749,
+    "measuredOutput": 0.9892039330220217
+   },
+   {
+    "iso": "BWA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BX:15710",
+    "projected": 1.0441665477470414,
+    "actual": 0.9696284643713647,
+    "measuredOutput": 1.018866145785325
+   },
+   {
+    "iso": "CAN",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:147",
+    "projected": 1.0427137360932484,
+    "actual": 0.9977895860231912,
+    "measuredOutput": 1.0067436493130666
+   },
+   {
+    "iso": "CHE",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:253",
+    "projected": 1.0535605919433473,
+    "actual": 0.9936215534292766,
+    "measuredOutput": 1.0853659876011104
+   },
+   {
+    "iso": "CRI",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:12883",
+    "projected": 1.0609535715117018,
+    "actual": 0.7863841706056244,
+    "measuredOutput": 1.1253849906755762
+   },
+   {
+    "iso": "CZE",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:301",
+    "projected": 1.0834843566943106,
+    "actual": 0.9164015041680447,
+    "measuredOutput": 1.0358762108082897
+   },
+   {
+    "iso": "DNK",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:3070",
+    "projected": 1.0654888894408576,
+    "actual": 0.9890747748878794,
+    "measuredOutput": 1.0274208692355975
+   },
+   {
+    "iso": "DOM",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:13413",
+    "projected": 1.0703749994051108,
+    "actual": 1.128004292794091,
+    "measuredOutput": 1.130333463330121
+   },
+   {
+    "iso": "ECU",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:19",
+    "projected": 0.9994775938510354,
+    "actual": 1.0337728315099681,
+    "measuredOutput": 0.9863025090927328
+   },
+   {
+    "iso": "ESP",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:3071",
+    "projected": 1.0334576504926383,
+    "actual": 0.9733429781884022,
+    "measuredOutput": 1.068204747112373
+   },
+   {
+    "iso": "EST",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:44",
+    "projected": 1.094082614869867,
+    "actual": 0.9685716447057032,
+    "measuredOutput": 0.9670016847561492
+   },
+   {
+    "iso": "FIN",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:6210",
+    "projected": 1.0693629057604792,
+    "actual": 0.9861007608116216,
+    "measuredOutput": 0.9865735330201566
+   },
+   {
+    "iso": "FRA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:148",
+    "projected": 1.0408522461528777,
+    "actual": 0.9527227240096434,
+    "measuredOutput": 1.0643460774576434
+   },
+   {
+    "iso": "GBR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:666",
+    "projected": 1.0318269476484347,
+    "actual": 0.9784565559805284,
+    "measuredOutput": 1.1208010698172115
+   },
+   {
+    "iso": "GUY",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1214",
+    "projected": 1.1597820715831497,
+    "actual": 1.382147118495695,
+    "measuredOutput": 3.2284073325427713
+   },
+   {
+    "iso": "HUN",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:3062",
+    "projected": 1.102435182384976,
+    "actual": 0.8684689408493916,
+    "measuredOutput": 1.0878078592726106
+   },
+   {
+    "iso": "IND",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:14121",
+    "projected": 1.0807265433403297,
+    "actual": 0.9821031332390133,
+    "measuredOutput": 1.1404784284651561
+   },
+   {
+    "iso": "IRL",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:3073",
+    "projected": 1.1258520781773376,
+    "actual": 1.0080426000114666,
+    "measuredOutput": 1.0612488378438603
+   },
+   {
+    "iso": "JOR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:682",
+    "projected": 1.0173888218717315,
+    "actual": 0.9971239790830619,
+    "measuredOutput": 0.9945866492907839
+   },
+   {
+    "iso": "LKA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1359",
+    "projected": 1.0599104400964627,
+    "actual": 0.709390665187385,
+    "measuredOutput": 1.0027552054783344
+   },
+   {
+    "iso": "MEX",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:463",
+    "projected": 1.0113953861947873,
+    "actual": 1.1120937848125267,
+    "measuredOutput": 0.9814996739156687
+   },
+   {
+    "iso": "MLI",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:219",
+    "projected": 1.0521750137499755,
+    "actual": 1.0977014542771022,
+    "measuredOutput": 0.9953267431780819
+   },
+   {
+    "iso": "MNG",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:702",
+    "projected": 1.0833658572623117,
+    "actual": 1.3323081967676753,
+    "measuredOutput": 1.17097218540571
+   },
+   {
+    "iso": "NLD",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:3060",
+    "projected": 1.0566569025436237,
+    "actual": 0.9933363658235826,
+    "measuredOutput": 1.0632153726137799
+   },
+   {
+    "iso": "NOR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:3054",
+    "projected": 1.0527560451819038,
+    "actual": 0.8929345991656328,
+    "measuredOutput": 1.0449304798502688
+   },
+   {
+    "iso": "POL",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:13355",
+    "projected": 1.121680738697637,
+    "actual": 1.008661383130513,
+    "measuredOutput": 1.1537591179749214
+   },
+   {
+    "iso": "PRT",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:199",
+    "projected": 1.0609149314086792,
+    "actual": 1.0642762799192083,
+    "measuredOutput": 1.11796892291999
+   },
+   {
+    "iso": "PRY",
+    "from": 2020,
+    "to": 2024,
+    "source": "BX:14043",
+    "projected": 1.0548617558688291,
+    "actual": 1.0079622678109015,
+    "measuredOutput": 1.0598341729854248
+   },
+   {
+    "iso": "ROU",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:439",
+    "projected": 1.122085802320741,
+    "actual": 1.2474363807185282,
+    "measuredOutput": 1.1590970302536852
+   },
+   {
+    "iso": "SRB",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:6644",
+    "projected": 1.114509791907789,
+    "actual": 1.127112215794098,
+    "measuredOutput": 1.1089458263659286
+   },
+   {
+    "iso": "SWE",
+    "from": 2020,
+    "to": 2024,
+    "source": "BB:3063",
+    "projected": 1.0510989973780882,
+    "actual": 0.9467854789510775,
+    "measuredOutput": 1.0344737600701388
+   },
+   {
+    "iso": "THA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:741",
+    "projected": 1.067090178156499,
+    "actual": 0.9865669099127432,
+    "measuredOutput": 1.0734316793527339
+   },
+   {
+    "iso": "TUR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:622",
+    "projected": 1.0826807719252087,
+    "actual": 1.6359657756956463,
+    "measuredOutput": 1.0633772943251765
+   },
+   {
+    "iso": "USA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:453",
+    "projected": 1.0647575868120818,
+    "actual": 1.096845787841433,
+    "measuredOutput": 1.0550142252549288
+   },
+   {
+    "iso": "VNM",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1788",
+    "projected": 1.1388236932726796,
+    "actual": 1.1104916058726664,
+    "measuredOutput": 1.2102773165674696
+   },
+   {
+    "iso": "ZMB",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:2212",
+    "projected": 1.015706011260159,
+    "actual": 0.8621207604428984,
+    "measuredOutput": 1.039162504333319
+   }
+  ]
+ },
+ "office": {
+  "early": {
+   "projection": {
+    "count": 15,
+    "mean": 5.942047440008498,
+    "median": 4.584027464755986,
+    "medianGap": 0.044805481212025544,
+    "withinTen": 13,
+    "rms": 7.349299720671223,
+    "bias": 1.131541109239776
+   },
+   "flat": {
+    "count": 15,
+    "mean": 8.055679581162293,
+    "median": 4.815673784748658,
+    "medianGap": 0.04933511296266359,
+    "withinTen": 10,
+    "rms": 10.647593844066641,
+    "bias": -7.010957733864219
+   },
+   "measured": {
+    "count": 15,
+    "mean": 6.037173958118734,
+    "median": 4.675351840331936,
+    "medianGap": 0.04567740844019608,
+    "withinTen": 12,
+    "rms": 7.640885813608574,
+    "bias": -1.206988358430906
+   }
+  },
+  "late": {
+   "projection": {
+    "count": 19,
+    "mean": 13.163601866763377,
+    "median": 7.448288064536363,
+    "medianGap": 0.0773269002231225,
+    "withinTen": 10,
+    "rms": 18.328851429583537,
+    "bias": 4.131041144382188
+   },
+   "flat": {
+    "count": 19,
+    "mean": 13.748024948863383,
+    "median": 8.39508038274161,
+    "medianGap": 0.0875753879462117,
+    "withinTen": 11,
+    "rms": 20.086052405946216,
+    "bias": -0.9155652270673412
+   },
+   "measured": {
+    "count": 19,
+    "mean": 18.418864899474702,
+    "median": 10.921995677450626,
+    "medianGap": 0.10436415473540774,
+    "withinTen": 8,
+    "rms": 27.67055855964972,
+    "bias": 10.526585517959317
+   }
+  },
+  "pooled": {
+   "projection": {
+    "count": 34,
+    "mean": 9.97762197260681,
+    "median": 5.853672673023009,
+    "medianGap": 0.05842080078092954,
+    "withinTen": 23,
+    "rms": 14.545235924714978,
+    "bias": 2.80773230534877
+   },
+   "flat": {
+    "count": 34,
+    "mean": 11.236696110171724,
+    "median": 7.250918639417044,
+    "medianGap": 0.07250761826156801,
+    "withinTen": 21,
+    "rms": 16.59740353883971,
+    "bias": -3.6047089800659635
+   },
+   "measured": {
+    "count": 34,
+    "mean": 12.956354190052952,
+    "median": 8.123891489016492,
+    "medianGap": 0.08289459478129368,
+    "withinTen": 20,
+    "rms": 21.298497219360858,
+    "bias": 5.350008807787161
+   }
+  },
+  "rows": [
+   {
+    "iso": "BRA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BX:6355",
+    "projected": 1.0446914197269088,
+    "actual": 1.132198880012982,
+    "measuredOutput": 0.9926480695566688
+   },
+   {
+    "iso": "CHE",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:253",
+    "projected": 1.0567995421660525,
+    "actual": 1.0005585950922706,
+    "measuredOutput": 1.039068853754188
+   },
+   {
+    "iso": "COL",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:358",
+    "projected": 1.0977663192221216,
+    "actual": 1.0761683659949677,
+    "measuredOutput": 1.0610678610274966
+   },
+   {
+    "iso": "DOM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:13413",
+    "projected": 1.1017584301288397,
+    "actual": 1.1534388111092146,
+    "measuredOutput": 1.100752715423405
+   },
+   {
+    "iso": "ECU",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:19",
+    "projected": 1.0959219654305612,
+    "actual": 1.0362543719271518,
+    "measuredOutput": 0.9636346123676496
+   },
+   {
+    "iso": "FRA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:148",
+    "projected": 1.0641912839847798,
+    "actual": 1.0258216278781822,
+    "measuredOutput": 1.0369827709365627
+   },
+   {
+    "iso": "GRC",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:317",
+    "projected": 0.9948778851029776,
+    "actual": 1.0088581436106556,
+    "measuredOutput": 0.9709106303392933
+   },
+   {
+    "iso": "GTM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:660",
+    "projected": 1.0605300869504701,
+    "actual": 0.97025398582745,
+    "measuredOutput": 1.0511576207183295
+   },
+   {
+    "iso": "LKA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:1359",
+    "projected": 1.1560973163639725,
+    "actual": 1.1291467551684158,
+    "measuredOutput": 1.1143496791985334
+   },
+   {
+    "iso": "MEX",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:463",
+    "projected": 1.0597323756548684,
+    "actual": 0.9529844066464409,
+    "measuredOutput": 0.9736306700183761
+   },
+   {
+    "iso": "PAN",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:511",
+    "projected": 1.1385321551950218,
+    "actual": 1.179384387400096,
+    "measuredOutput": 1.0661591744647367
+   },
+   {
+    "iso": "THA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:741",
+    "projected": 1.0828818165946001,
+    "actual": 1.3033348735535752,
+    "measuredOutput": 1.1500009952800234
+   },
+   {
+    "iso": "TUR",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:622",
+    "projected": 1.1290360906127834,
+    "actual": 1.0366580492438089,
+    "measuredOutput": 1.101105700251165
+   },
+   {
+    "iso": "USA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:453",
+    "projected": 1.074113832967007,
+    "actual": 1.0392456578684102,
+    "measuredOutput": 1.0386156725068476
+   },
+   {
+    "iso": "VNM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:1788",
+    "projected": 1.1269177691286327,
+    "actual": 1.097811872476419,
+    "measuredOutput": 1.2778247897892754
+   },
+   {
+    "iso": "AGO",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:13951",
+    "projected": 0.9634892770311362,
+    "actual": 0.630981000736012,
+    "measuredOutput": 0.9212546034993637
+   },
+   {
+    "iso": "BRA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BX:6355",
+    "projected": 1.0249832928095455,
+    "actual": 0.998187984784103,
+    "measuredOutput": 0.9892039330220217
+   },
+   {
+    "iso": "CHE",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:253",
+    "projected": 1.0535605919433473,
+    "actual": 0.999528980549036,
+    "measuredOutput": 1.0853659876011104
+   },
+   {
+    "iso": "CRI",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:12883",
+    "projected": 1.0609535715117018,
+    "actual": 0.8019943907045212,
+    "measuredOutput": 1.1253849906755762
+   },
+   {
+    "iso": "DOM",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:13413",
+    "projected": 1.0703749994051108,
+    "actual": 1.0235151679664352,
+    "measuredOutput": 1.130333463330121
+   },
+   {
+    "iso": "ECU",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:19",
+    "projected": 0.9994775938510354,
+    "actual": 1.0180236372592868,
+    "measuredOutput": 0.9863025090927328
+   },
+   {
+    "iso": "FRA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:148",
+    "projected": 1.0408522461528777,
+    "actual": 0.9308925244777694,
+    "measuredOutput": 1.0643460774576434
+   },
+   {
+    "iso": "GBR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:666",
+    "projected": 1.0318269476484347,
+    "actual": 0.9702891478528282,
+    "measuredOutput": 1.1208010698172115
+   },
+   {
+    "iso": "GUY",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1214",
+    "projected": 1.1597820715831497,
+    "actual": 1.307775843355106,
+    "measuredOutput": 3.2284073325427713
+   },
+   {
+    "iso": "JOR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:682",
+    "projected": 1.0173888218717315,
+    "actual": 1.0046148060869835,
+    "measuredOutput": 0.9945866492907839
+   },
+   {
+    "iso": "LKA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1359",
+    "projected": 1.0599104400964627,
+    "actual": 0.7856754937673449,
+    "measuredOutput": 1.0027552054783344
+   },
+   {
+    "iso": "MEX",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:463",
+    "projected": 1.0113953861947873,
+    "actual": 1.067750695221509,
+    "measuredOutput": 0.9814996739156687
+   },
+   {
+    "iso": "MNG",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:702",
+    "projected": 1.0833658572623117,
+    "actual": 1.306111350908226,
+    "measuredOutput": 1.17097218540571
+   },
+   {
+    "iso": "PRY",
+    "from": 2020,
+    "to": 2024,
+    "source": "BX:14043",
+    "projected": 1.0548617558688291,
+    "actual": 0.9791473281233016,
+    "measuredOutput": 1.0598341729854248
+   },
+   {
+    "iso": "THA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:741",
+    "projected": 1.067090178156499,
+    "actual": 0.916074405551513,
+    "measuredOutput": 1.0734316793527339
+   },
+   {
+    "iso": "TUR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:622",
+    "projected": 1.0826807719252087,
+    "actual": 1.6433831243269108,
+    "measuredOutput": 1.0633772943251765
+   },
+   {
+    "iso": "USA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:453",
+    "projected": 1.0647575868120818,
+    "actual": 1.1318316714336012,
+    "measuredOutput": 1.0550142252549288
+   },
+   {
+    "iso": "VNM",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1788",
+    "projected": 1.1388236932726796,
+    "actual": 1.1340554390517101,
+    "measuredOutput": 1.2102773165674696
+   },
+   {
+    "iso": "ZMB",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:2212",
+    "projected": 1.015706011260159,
+    "actual": 0.9194764897065297,
+    "measuredOutput": 1.039162504333319
+   }
+  ]
+ },
+ "physical": {
+  "early": {
+   "projection": {
+    "count": 15,
+    "mean": 5.470373019080402,
+    "median": 4.658744232505887,
+    "medianGap": 0.04768968748546287,
+    "withinTen": 13,
+    "rms": 8.321479405869253,
+    "bias": 0.7758866043371283
+   },
+   "flat": {
+    "count": 15,
+    "mean": 8.900567937163718,
+    "median": 6.233268018318179,
+    "medianGap": 0.060429741614337194,
+    "withinTen": 8,
+    "rms": 12.096785118519879,
+    "bias": -7.3666122387668675
+   },
+   "measured": {
+    "count": 15,
+    "mean": 5.668738898393588,
+    "median": 4.23223844985808,
+    "medianGap": 0.041439294357769496,
+    "withinTen": 13,
+    "rms": 7.171414178120525,
+    "bias": -1.562642863333558
+   }
+  },
+  "late": {
+   "projection": {
+    "count": 19,
+    "mean": 14.191376903400746,
+    "median": 10.471255897583125,
+    "medianGap": 0.09941665001385358,
+    "withinTen": 10,
+    "rms": 19.570007674302143,
+    "bias": 1.5733394478505147
+   },
+   "flat": {
+    "count": 19,
+    "mean": 15.503505762697515,
+    "median": 10.244993873287212,
+    "medianGap": 0.09894593382913636,
+    "withinTen": 10,
+    "rms": 22.03293726053644,
+    "bias": -3.4732669235990143
+   },
+   "measured": {
+    "count": 19,
+    "mean": 18.062083284409177,
+    "median": 11.798218340588166,
+    "medianGap": 0.11410151633513421,
+    "withinTen": 8,
+    "rms": 26.75100307540238,
+    "bias": 7.968883821427641
+   }
+  },
+  "pooled": {
+   "projection": {
+    "count": 34,
+    "mean": 10.343875189730008,
+    "median": 5.720789958715758,
+    "medianGap": 0.05765982850692253,
+    "withinTen": 23,
+    "rms": 15.638775433110862,
+    "bias": 1.2215220168887262
+   },
+   "flat": {
+    "count": 34,
+    "mean": 12.590444957314958,
+    "median": 10.078948713786179,
+    "medianGap": 0.09666004563377006,
+    "withinTen": 18,
+    "rms": 18.32592130358993,
+    "bias": -5.190919268526008
+   },
+   "measured": {
+    "count": 34,
+    "mean": 12.5944313494023,
+    "median": 6.122839106561158,
+    "medianGap": 0.06141519400232442,
+    "withinTen": 21,
+    "rms": 20.55705465354168,
+    "bias": 3.763798519327113
+   }
+  },
+  "rows": [
+   {
+    "iso": "BRA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BX:6355",
+    "projected": 1.0446914197269088,
+    "actual": 1.0355609860844441,
+    "measuredOutput": 0.9926480695566688
+   },
+   {
+    "iso": "CHE",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:253",
+    "projected": 1.0567995421660525,
+    "actual": 0.9929061300873894,
+    "measuredOutput": 1.039068853754188
+   },
+   {
+    "iso": "COL",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:358",
+    "projected": 1.0977663192221216,
+    "actual": 1.0384013637996299,
+    "measuredOutput": 1.0610678610274966
+   },
+   {
+    "iso": "DOM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:13413",
+    "projected": 1.1017584301288397,
+    "actual": 1.1674257244687591,
+    "measuredOutput": 1.100752715423405
+   },
+   {
+    "iso": "ECU",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:19",
+    "projected": 1.0959219654305612,
+    "actual": 0.9987632923012003,
+    "measuredOutput": 0.9636346123676496
+   },
+   {
+    "iso": "FRA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:148",
+    "projected": 1.0641912839847798,
+    "actual": 1.0157504618938475,
+    "measuredOutput": 1.0369827709365627
+   },
+   {
+    "iso": "GRC",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:317",
+    "projected": 0.9948778851029776,
+    "actual": 1.0011084715698708,
+    "measuredOutput": 0.9709106303392933
+   },
+   {
+    "iso": "GTM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:660",
+    "projected": 1.0605300869504701,
+    "actual": 0.898804211232513,
+    "measuredOutput": 1.0511576207183295
+   },
+   {
+    "iso": "LKA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:1359",
+    "projected": 1.1560973163639725,
+    "actual": 1.1560238821261268,
+    "measuredOutput": 1.1143496791985334
+   },
+   {
+    "iso": "MEX",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:463",
+    "projected": 1.0597323756548684,
+    "actual": 1.046032416721854,
+    "measuredOutput": 0.9736306700183761
+   },
+   {
+    "iso": "PAN",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:511",
+    "projected": 1.1385321551950218,
+    "actual": 1.128007960013093,
+    "measuredOutput": 1.0661591744647367
+   },
+   {
+    "iso": "THA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:741",
+    "projected": 1.0828818165946001,
+    "actual": 1.357374762754954,
+    "measuredOutput": 1.1500009952800234
+   },
+   {
+    "iso": "TUR",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:622",
+    "projected": 1.1290360906127834,
+    "actual": 1.123038173506815,
+    "measuredOutput": 1.101105700251165
+   },
+   {
+    "iso": "USA",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:453",
+    "projected": 1.074113832967007,
+    "actual": 1.0643163627999097,
+    "measuredOutput": 1.0386156725068476
+   },
+   {
+    "iso": "VNM",
+    "from": 2015,
+    "to": 2019,
+    "source": "BA:1788",
+    "projected": 1.1269177691286327,
+    "actual": 1.1990257162977351,
+    "measuredOutput": 1.2778247897892754
+   },
+   {
+    "iso": "AGO",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:13951",
+    "projected": 0.9634892770311362,
+    "actual": 0.5880003034399073,
+    "measuredOutput": 0.9212546034993637
+   },
+   {
+    "iso": "BRA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BX:6355",
+    "projected": 1.0249832928095455,
+    "actual": 1.0313380946771615,
+    "measuredOutput": 0.9892039330220217
+   },
+   {
+    "iso": "CHE",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:253",
+    "projected": 1.0535605919433473,
+    "actual": 0.9642991311082119,
+    "measuredOutput": 1.0853659876011104
+   },
+   {
+    "iso": "CRI",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:12883",
+    "projected": 1.0609535715117018,
+    "actual": 0.7919682280209885,
+    "measuredOutput": 1.1253849906755762
+   },
+   {
+    "iso": "DOM",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:13413",
+    "projected": 1.0703749994051108,
+    "actual": 1.1985579062003915,
+    "measuredOutput": 1.130333463330121
+   },
+   {
+    "iso": "ECU",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:19",
+    "projected": 0.9994775938510354,
+    "actual": 1.1098113171495012,
+    "measuredOutput": 0.9863025090927328
+   },
+   {
+    "iso": "FRA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:148",
+    "projected": 1.0408522461528777,
+    "actual": 0.9891230820100879,
+    "measuredOutput": 1.0643460774576434
+   },
+   {
+    "iso": "GBR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:666",
+    "projected": 1.0318269476484347,
+    "actual": 1.0060134138441132,
+    "measuredOutput": 1.1208010698172115
+   },
+   {
+    "iso": "GUY",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1214",
+    "projected": 1.1597820715831497,
+    "actual": 1.4143877081530118,
+    "measuredOutput": 3.2284073325427713
+   },
+   {
+    "iso": "JOR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:682",
+    "projected": 1.0173888218717315,
+    "actual": 0.9791941285524345,
+    "measuredOutput": 0.9945866492907839
+   },
+   {
+    "iso": "LKA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1359",
+    "projected": 1.0599104400964627,
+    "actual": 0.8123326674218965,
+    "measuredOutput": 1.0027552054783344
+   },
+   {
+    "iso": "MEX",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:463",
+    "projected": 1.0113953861947873,
+    "actual": 1.146751824814604,
+    "measuredOutput": 0.9814996739156687
+   },
+   {
+    "iso": "MNG",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:702",
+    "projected": 1.0833658572623117,
+    "actual": 1.3573726648295654,
+    "measuredOutput": 1.17097218540571
+   },
+   {
+    "iso": "PRY",
+    "from": 2020,
+    "to": 2024,
+    "source": "BX:14043",
+    "projected": 1.0548617558688291,
+    "actual": 1.0166939844625449,
+    "measuredOutput": 1.0598341729854248
+   },
+   {
+    "iso": "THA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:741",
+    "projected": 1.067090178156499,
+    "actual": 1.0869739521796207,
+    "measuredOutput": 1.0734316793527339
+   },
+   {
+    "iso": "TUR",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:622",
+    "projected": 1.0826807719252087,
+    "actual": 1.6260322709045967,
+    "measuredOutput": 1.0633772943251765
+   },
+   {
+    "iso": "USA",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:453",
+    "projected": 1.0647575868120818,
+    "actual": 1.0062443843939386,
+    "measuredOutput": 1.0550142252549288
+   },
+   {
+    "iso": "VNM",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:1788",
+    "projected": 1.1388236932726796,
+    "actual": 1.1042087725450314,
+    "measuredOutput": 1.2102773165674696
+   },
+   {
+    "iso": "ZMB",
+    "from": 2020,
+    "to": 2024,
+    "source": "BA:2212",
+    "projected": 1.015706011260159,
+    "actual": 0.9026233350897923,
+    "measuredOutput": 1.039162504333319
+   }
+  ]
+ }
+}

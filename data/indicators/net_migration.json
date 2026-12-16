@@ -1,0 +1,516 @@
+{
+ "id": "net_migration",
+ "unit": "persons per year",
+ "source": {
+  "name": "World Bank World Development Indicators, SM.POP.NETM",
+  "url": "https://data360.worldbank.org/en/indicator/WB_WDI_SM_POP_NETM",
+  "retrieved": "2026-12-15"
+ },
+ "values": {
+  "AFG": {
+   "v": -272727.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "AGO": {
+   "v": 4190.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ARE": {
+   "v": 296302.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ARG": {
+   "v": 3269.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "AUS": {
+   "v": 134718.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "AUT": {
+   "v": 46880.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BEL": {
+   "v": 50508.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BGD": {
+   "v": -594018.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BOL": {
+   "v": -3371.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BRA": {
+   "v": -229014.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "BWA": {
+   "v": -5863.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CAN": {
+   "v": 357500,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CHE": {
+   "v": 53907.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CHL": {
+   "v": 59512.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CHN": {
+   "v": -365687.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CIV": {
+   "v": 10648.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "COD": {
+   "v": -29779.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "COL": {
+   "v": 161510.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CRI": {
+   "v": 997.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CUB": {
+   "v": -20504.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "CZE": {
+   "v": 24171,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DEU": {
+   "v": 320850.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DNK": {
+   "v": 33170.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DOM": {
+   "v": -31627.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "DZA": {
+   "v": -22044.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ECU": {
+   "v": -22092.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "EGY": {
+   "v": 78290.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ESP": {
+   "v": 154313.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "EST": {
+   "v": 6284.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ETH": {
+   "v": 5750.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "FIN": {
+   "v": 33226.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "FRA": {
+   "v": 116993.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GBR": {
+   "v": 440508.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GHA": {
+   "v": -12291.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GRC": {
+   "v": -95968,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GTM": {
+   "v": -12599,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "GUY": {
+   "v": -4702,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "HTI": {
+   "v": -32151.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "HUN": {
+   "v": 22269.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IDN": {
+   "v": -32845.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IND": {
+   "v": -761631.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IRL": {
+   "v": 47860.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IRN": {
+   "v": 261428.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "IRQ": {
+   "v": 13957.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ISL": {
+   "v": 4465.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ISR": {
+   "v": 19788,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ITA": {
+   "v": 141887.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "JOR": {
+   "v": -97590.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "JPN": {
+   "v": 121789.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KAZ": {
+   "v": 2985.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KEN": {
+   "v": -23933.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KHM": {
+   "v": -30928.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KOR": {
+   "v": 60103.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "KWT": {
+   "v": 108529,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "LKA": {
+   "v": -28600.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MAR": {
+   "v": -45840.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MDG": {
+   "v": -1695.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MEX": {
+   "v": -108978.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MLI": {
+   "v": -39402.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MMR": {
+   "v": -36597.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MNG": {
+   "v": 32.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MOZ": {
+   "v": -39765.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "MYS": {
+   "v": 179823.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NAM": {
+   "v": 14258.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NGA": {
+   "v": -49238.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NLD": {
+   "v": 140351,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NOR": {
+   "v": 41160.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NPL": {
+   "v": -285016.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "NZL": {
+   "v": 12806.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PAK": {
+   "v": -1228872.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PAN": {
+   "v": 6711.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PER": {
+   "v": 26194,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PHL": {
+   "v": -156182.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PNG": {
+   "v": 1627.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "POL": {
+   "v": 78657.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PRT": {
+   "v": 40904.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "PRY": {
+   "v": -11620,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "QAT": {
+   "v": 45378.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ROU": {
+   "v": -2788.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "RUS": {
+   "v": 135536.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "RWA": {
+   "v": -9758.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SAU": {
+   "v": 287676.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SDN": {
+   "v": -319558,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SEN": {
+   "v": 1800.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SGP": {
+   "v": 46942.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SOM": {
+   "v": 5645,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SRB": {
+   "v": 2854.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "SWE": {
+   "v": 52661,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "THA": {
+   "v": 18013.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "TUR": {
+   "v": -226697.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "TZA": {
+   "v": -25448.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "UGA": {
+   "v": -87708.6,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "UKR": {
+   "v": -630433,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "URY": {
+   "v": -1434,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "USA": {
+   "v": 1166651.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "UZB": {
+   "v": -6853.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "VEN": {
+   "v": -158541.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "VNM": {
+   "v": -54800,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "YEM": {
+   "v": -24740.4,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ZAF": {
+   "v": 246618.8,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  },
+  "ZMB": {
+   "v": 4608.2,
+   "y": 2025,
+   "note": "mean of 5 years ending 2025"
+  }
+ }
+}

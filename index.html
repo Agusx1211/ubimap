@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102f36" />
+    <meta name="description" content="Explore how automation could change monthly basic income, annual salaries and equity prices in 102 economies from 2026 to 2100." />
+    <title>UBI Map · Global scenario explorer</title>
+    <link rel="canonical" href="%SITE%" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="UBI Map" />
+    <meta property="og:url" content="%SITE%" />
+    <meta property="og:title" content="UBI Map: a simulation of UBI in 102 countries, 2026 to 2100" />
+    <meta property="og:description" content="See what happens to UBI, jobs, pay and stocks as AI and robots take over the work. Change any assumption and run it yourself." />
+    <meta property="og:image" content="%SITE%og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="World map of simulated monthly UBI per person in 2036: Australia $11,828, United States $3,732, Germany $3,208, Russia $1,365, China $1,025, Brazil $761, India $29, Nigeria $0." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="UBI Map: a simulation of UBI in 102 countries, 2026 to 2100" />
+    <meta name="twitter:description" content="See what happens to UBI, jobs, pay and stocks as AI and robots take over the work. Change any assumption and run it yourself." />
+    <meta name="twitter:image" content="%SITE%og.png" />
+    <meta name="twitter:image:alt" content="World map of simulated monthly UBI per person in 2036: Australia $11,828, United States $3,732, Germany $3,208, Russia $1,365, China $1,025, Brazil $761, India $29, Nigeria $0." />
+    <link rel="icon" href="/globe.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/src/app/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="brand" id="home" aria-label="UBI Map, return to world view">
+        <img src="/globe.svg" width="36" height="36" alt="" />
+        <span>UBI Map</span>
+      </button>
+      <div class="views">
+        <div class="view-tabs" role="group" aria-label="Explore results">
+          <button data-view="ppp" aria-pressed="true">UBI</button>
+          <button data-view="pay" aria-pressed="false">Salaries</button>
+          <button data-view="etf" aria-pressed="false">ETFs</button>
+        </div>
+        <button id="early" role="switch" aria-checked="false" aria-label="Robots capable of 99% of physical tasks by 2031" title="Test robots capable of 99% of physical tasks by 2031. Production and adoption still take time.">
+          <i></i><span>Robots 99% by 2031</span>
+        </button>
+      </div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <input id="search" type="search" placeholder="Find a country" autocomplete="off" aria-label="Find a country" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" role="combobox" />
+        <kbd>/</kbd><div id="matches" role="listbox" hidden></div>
+      </div>
+      <nav aria-label="Model tools">
+        <button id="options" class="scenario-button" aria-label="Scenario settings" title="Scenario settings" aria-haspopup="dialog">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+          <span>Scenario</span><span id="option-count" hidden></span>
+        </button>
+        <button id="method" aria-label="Model guide" title="Model guide" aria-haspopup="dialog">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5m0-4v.5"/></svg>
+          <span>Model guide</span>
+        </button>
+        <button id="export" title="Download scenario data as CSV" aria-label="Download scenario data as CSV" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        </button>
+        <span id="export-status" role="status"></span>
+      </nav>
+    </header>
+    <main>
+      <div class="workspace">
+        <section id="map-wrap" aria-label="World map">
+          <div class="map-toolbar">
+            <label class="picker">
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>
+              <select id="metric" aria-label="Map layer"></select>
+              <svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+            <fieldset class="pace">
+              <legend class="sr">Pace of automation</legend>
+              <span class="pace-label" aria-hidden="true">Automation</span>
+              <label><input type="radio" name="pace" value="slow" /><span>Slow</span></label>
+              <label><input type="radio" name="pace" value="base" checked /><span>Base</span></label>
+              <label><input type="radio" name="pace" value="fast" /><span>Fast</span></label>
+            </fieldset>
+          </div>
+          <div id="map-stage"><svg id="map" role="group" aria-label="Select a country"></svg></div>
+          <div id="busy" role="status"><i></i><span id="busy-label">Loading the map…</span></div>
+          <div id="tooltip" role="tooltip"></div>
+          <div class="map-zoom">
+            <button type="button" id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+            <button type="button" id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+            <button type="button" id="reset-map" aria-label="Reset map zoom" title="Reset zoom">
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg>
+            </button>
+          </div>
+          <div class="map-footer">
+            <div id="legend"></div>
+            <div id="trade-key" hidden><span><i></i>Sells to</span><span><i></i>Buys from</span></div>
+          </div>
+        </section>
+        <section class="timeline" aria-label="Simulation timeline">
+          <div class="time-controls">
+            <button id="play" aria-label="Play timeline" title="Play timeline">
+              <svg class="icon play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg>
+              <svg class="icon pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+            </button>
+            <button id="back" aria-label="Previous year">‹</button>
+            <output id="year-out" for="year">2036</output>
+            <button id="next" aria-label="Next year">›</button>
+          </div>
+          <div class="track-wrap">
+            <input type="range" id="year" min="2026" max="2100" step="1" value="2036" aria-label="Simulation year" />
+            <div id="milestones"></div>
+          </div>
+        </section>
+      </div>
+      <aside id="panel" aria-label="Simulation results" aria-busy="true">
+        <div class="skeleton"><p class="eyebrow">UBI Map</p><h2>World overview</h2><i></i><i></i><i></i></div>
+      </aside>
+    </main>
+    <dialog id="settings" aria-labelledby="settings-title">
+      <form method="dialog" id="scenario-form">
+        <div class="dialog-head"><h2 id="settings-title">Scenario settings</h2><button class="close-x" value="cancel" aria-label="Close settings">×</button></div>
+        <div id="setting-tabs" role="tablist" aria-label="Scenario topics"></div>
+        <div class="dialog-body" id="setting-pages">
+          <div class="switches" id="set-events" role="tabpanel" aria-labelledby="tab-events">
+            <label><span>Robots reach 99% by 2031<small>Set the frontier for physical tasks. Adoption, construction and power still matter. Overrides the physical task slider.</small></span><input type="checkbox" name="earlyRobots" /></label>
+            <label><span>Higher AI margins<small>New data centres need twice the usual revenue to open. Scarce compute already sells at a premium.</small></span><input type="checkbox" name="aiPremium" /></label>
+            <label><span>Commercial fusion<small>Order reactors from 2034. The starting construction time is six years.</small></span><input type="checkbox" name="fusion" /></label>
+            <label><span>Food from electricity<small>Allow plants to compete with farms when equipment and power pay for themselves.</small></span><input type="checkbox" name="energyToCalories" aria-controls="food-technology" /></label>
+            <div id="food-technology" hidden></div>
+            <label><span>Longer lives<small>Reduce mortality by up to 80% after a phased rollout.</small></span><input type="checkbox" name="lifeExtension" /></label>
+            <label><span>EU income pool<small>Modeled EU members share one payment per resident.</small></span><input type="checkbox" name="blocPooling" /></label>
+          </div>
+        </div>
+        <div class="dialog-foot"><button type="button" id="reset-settings">Restore defaults</button><button class="apply" value="apply">Apply scenario</button></div>
+      </form>
+    </dialog>
+    <dialog id="about" aria-labelledby="about-title">
+      <form method="dialog">
+        <div class="dialog-head"><h2 id="about-title">How to read the map</h2><button class="close-x" aria-label="Close guide">×</button></div>
+        <div class="dialog-body guide">
+          <p>The map estimates a monthly universal basic income for each resident, including children. The default dollar figure shows what the payment could buy at US prices in 2026.</p>
+          <p>With <b>Fit year</b> on, the map adjusts to the spread of values across countries that year. The ends usually mark the 5th and 95th percentiles. Hatched countries pay no UBI. Turn it off to compare colors over time. Share price and cost-of-living colors center on the 2026 starting value. Total return colors compare one dollar invested at your purchase date, after fees.</p>
+          <h3>What pays for it</h3>
+          <p>Governments collect taxes on labor, business profits, resources and foreign earnings. Public services and debt interest come first. The model starts from each government's reported budget. New domestic borrowing can cover services, reducing investment funds. Only a surplus can fund UBI. A program can exist and pay zero in a lean year.</p>
+          <h3>What changes each year</h3>
+          <p>Countries invest savings and borrow to build robots, computing capacity, energy plants and storage. Machines retire. Energy shortages slow production. Markets link producers to consumers, and housing, food and travel prices change what a payment buys.</p>
+          <h3>Where the physical limits come from</h3>
+          <p>Every new robot, mine and grid needs financing, materials and time to build. A working robot can speed up any of those projects. Power used for fabrication is counted separately from power to operate the finished equipment. Orders enter service only after delivery.</p>
+          <p>Identical machines deliver the same task units worldwide. Existing production uses local energy intensity. Growth and replacement use the global average per unit of physical output, adjusted as efficiency improves.</p>
+          <p>Saving can move to other countries when local projects pay less. In <b>Trade &amp; foreign ownership</b>, follow a project from its funding estimate to the cash paid. Lenders earn interest and investors buy shares at the closing price. A rise in share value affects wealth separately from dividend income.</p>
+          <p>When new power is expensive, factories can buy equipment that needs less electricity to make the same goods. The default response is a 0.4% reduction per 1% price increase once upgrades pay for themselves and have been installed. Actual savings depend on credit, material prices and production growth. The scenario slider can turn this response off.</p>
+          <p>Solar farms are sized against the weakest month. Batteries shift energy into the night. Extra daylight can run factories or save fuel, limited by demand and line capacity. The model uses monthly averages, without short weather events.</p>
+          <p>Solar land excludes dense forest, cropland, steep terrain, water, protected areas and dense urban development. Owners can offer all remaining sites. Higher bids attract more land. Remote farms need transmission lines. The electricity settings change allowable sites and lease costs.</p>
+          <p>New buildings, receiving stations and nearby solar farms compete for the same ground. Buildings can grow upward at a higher cost. The land estimate uses 2020 nonresidential buildings and the amount of conventional investment actually delivered.</p>
+          <p>Imported power is tied to specific solar farms. Costs use approximate land and sea distances between country centers, plus the feeder distance for remote sites. Longer lines lose more electricity. International routes omit permitting and transit restrictions.</p>
+          <p>Grid batteries compete with vehicles and other buyers for lithium. Factories can switch between lithium and sodium cells as copper, aluminium and lithium prices change. Opening a mine still takes equipment, electricity and financing. “Storage &amp; lithium” shows both the price and the tonnes each use receives.</p>
+          <p>Wind developers bid on sites by output, water depth and cable distance. Landlords receive a share of the value supported by their power contracts. Annual rent starts when the equipment is ready. Owners share the risk of falling productivity. New turbines can serve both night and daytime demand, with batteries moving power between the two.</p>
+          <p>Deep geothermal projects draw on finite estimates of recoverable heat. The scenario starts with all technically suitable sites accessible. You can reduce that share. Construction gets cheaper with experience, subject to each site's expected drilling cost. The model groups the cost curves in <a href="https://data.mendeley.com/datasets/sbs8k66bwf/2" target="_blank" rel="noopener">Franzmann, Heinrichs &amp; Stolten (2025)</a> into bands, under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+          <p>The metal market combines iron, aluminium, copper, nickel, zinc, lead and tin. High prices make lower-grade mines and recycling more attractive. New designs can use less metal at the cost of more processing and power. Different metals can face different shortages in practice.</p>
+          <p>Oil, gas and coal each have a price, reserves and installed extraction capacity. Wells and mines decline without new investment. Discoveries require additional work and equipment. A power station can replace electricity from another plant. Vehicles and heaters switch fuels only as equipment turns over. Underlying volumes come from <a href="https://doi.org/10.25928/es-2025-tab" target="_blank" rel="noopener">BGR</a> and the <a href="https://www.eia.gov/international/data/" target="_blank" rel="noopener">US EIA</a>.</p>
+          <h3>Salaries &amp; jobs</h3>
+          <p>The labor force includes people working and people searching for work. Someone who pauses both is outside it. All three groups receive UBI. Only employed people contribute paid hours and earn wages. A rise in automation can trigger new searches if pay also falls. Hiring chances reflect the share of people searching for a year or longer in <a href="https://ilostat.ilo.org/topics/unemployment-and-labour-underutilization/" target="_blank" rel="noopener">ILOSTAT</a>. Job changes respond to the difference in take-home pay per task. The first workers to enter a field tend to be better suited to it. Shorter schedules and time outside the labor force use separate assumptions informed by a <a target="_blank" rel="noopener" href="https://doi.org/10.1093/qje/qjag042">US cash experiment</a>. Large transfers extend beyond what it tested. A common UBI payment changes the incentive to work and leaves the relative offer unchanged.</p>
+          <p>Annual pay estimates use gross employee earnings at local purchasing power, expressed in 2026 US dollars. Office and hands-on jobs respond differently to automation. Their changing mix and hours affect average pay. Basic income is separate. Pay data &amp; assumptions identifies each benchmark. The historical pay comparison tests ordinary growth using matched surveys from 2015–19 and 2020–24. The salary breakdown shows what changed between two years in the scenario.</p>
+          <p>In Scenario, the setting for replacing one kind of work with another starts at 0.5. Below 1 the two kinds of work complement each other. When AI makes office work plentiful, scarce hands-on tasks can command more of the value. At 1 their shares of the task bill stay fixed. Above 1 the more abundant kind can take a larger share.</p>
+          <p>Household income adds take-home pay, UBI per resident and optional cash dividends from the all-world fund. Employee deductions follow <a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/effective-tax-rates-on-labour-income-in-2025_b7bb1854.html" target="_blank" rel="noopener">OECD rates</a> for single earners without children in 33 countries. The others use a blended ordinary tax estimate. Each earner is assessed separately.</p>
+          <h3>Exchange-traded funds</h3>
+          <p>In Salaries, use <b>Median</b> to see what the middle employee earns and the pay range of the middle 80%. These estimates use reported pay distributions by occupation where available. Employees moving across fields change the mix. In countries with detailed tax schedules, the model taxes 100 pay levels within each field to estimate average take-home pay.</p>
+          <p>Each hypothetical fund starts at $100 in 2026. Its share price reflects profits after taxes, equipment wear, new investment and changes in ownership. It compares replacing worn equipment with collecting cash as existing equipment wears out. The all-world fund starts from the countries represented in an ACWI portfolio. Single-country funds are simulated even outside that basket. Starting prices are calibrated to company earnings and dividends in 62 local markets. Other countries use the global reference.</p>
+          <p>Returns are in constant 2026 US dollars with fixed exchange rates. Adjust the purchase date, annual deposits and fund fee in the ETF or household view. The model excludes investor taxes and speculative bubbles. In <b>Scenario settings → Markets</b>, replay four years of borrowing conditions to see how rates can affect project financing, government debt and share prices. These scenarios cannot predict tradable prices.</p>
+          <p>Use <b>Explore</b> to open a report section and copy its link from the address bar. In ETFs, <b>How far could this fund fall?</b> applies actual monthly swings from a world fund after removing average growth. This lets you see declines between annual balances. The overlapping historical examples do not give probabilities for future losses.</p>
+          <p>The historical comparison uses US nonfinancial companies. Even with their actual earnings, the model with fixed rates missed 15 of 17 years with losses after inflation. The interest rate replay uses information that only becomes available later.</p>
+          <h3>What the comparison means</h3>
+          <p>Temperature change combines cumulative CO₂, heat released by energy use and changes in sunlight reflected by solar farms. Heat alters household electricity demand, crop yields and human productivity. The model holds climate migration and heat deaths outside the calculation. Extreme heat scenarios can overstate how much of the economy survives.</p>
+          <p>The three automation speeds change technical capability, learning and research. Work on robots, power plants, mines and factories speeds up as machines take over more of it. Production competes for electricity, materials, land and funding. Their range shows sensitivity to those choices. It has no probability attached. Late-century outcomes depend heavily on assumptions about future inventions and policy.</p>
+          <h3>Coverage and limits</h3>
+          <p>The 102 economies trade as a closed group. The median weights each economy by population. Power trade uses simulated contracts. Food sales can move in both directions. Other trade lines estimate partners for net sales in each sector. Historical migration is reflected in population projections. The model omits migration in response to UBI, conflict and differences between households.</p>
+          <p>Key sources include <a href="https://population.un.org/wpp" target="_blank" rel="noopener">UN population projections</a>, <a href="https://data.imf.org/Datasets/IMTS" target="_blank" rel="noopener">IMF trade data</a>, <a href="https://ourworldindata.org/energy" target="_blank" rel="noopener">Our World in Data</a> and the <a href="https://data.worldbank.org/" target="_blank" rel="noopener">World Bank</a>. Select a country to inspect its inputs.</p>
+          <p>Opening assets and wear use <a href="https://www.rug.nl/ggdc/productivity/pwt/?lang=en" target="_blank" rel="noopener">Penn World Table 11.0</a> by Feenstra, Inklaar and Timmer, adapted under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Building footprints and volume are national aggregates of <a href="https://human-settlement.emergency.copernicus.eu/" target="_blank" rel="noopener">GHSL R2023A</a> by Pesaresi and Politis, European Commission Joint Research Centre.</p>
+          <p>Land screening and monthly sunlight use <a target="_blank" rel="noopener" href="https://datacatalog.worldbank.org/search/dataset/0038379/global-photovoltaic-power-potential-by-country">World Bank / ESMAP and Solargis (2020)</a>, adapted under <a target="_blank" rel="noopener" href="https://globalsolaratlas.info/support/terms-of-use">CC BY 4.0 with additional terms</a>. Other inputs include <a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.11085013">Joshi et al. rooftop estimates</a> and <a target="_blank" rel="noopener" href="https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en">EU PVGIS</a>.</p>
+          <p>Wind estimates adapt <a href="https://data.openei.org/submissions/273" target="_blank" rel="noopener">NREL's 2013 wind supply curves</a> under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Their seasonal patterns use 2001–2020 wind speeds from <a href="https://power.larc.nasa.gov/" target="_blank" rel="noopener">NASA POWER</a>.</p>
+          <p>Solar and wind bills use plant designs from <a target="_blank" rel="noopener" href="https://apps.openei.org/EMPD/resources">NLR, Energy Materials Properties Database, US Department of Energy</a> (v1.0 CSV, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>). The model combines metal masses by equipment type and uses <a href="https://www.spglobal.com/en/research-insights/special-reports/copper-in-the-age-of-ai" target="_blank" rel="noopener">S&amp;P Global</a> estimates for solar and data center copper. Engineers can substitute materials when prices change.</p>
+          <p>Power projects already under construction are aggregated from <a href="https://globalenergymonitor.org/projects/global-integrated-power-tracker/" target="_blank" rel="noopener">Global Energy Monitor, Global Integrated Power Tracker</a>, August 2026 release, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Metal quantities come from <a href="https://www.world-mining-data.info/?World_Mining_Data___Data_Section" target="_blank" rel="noopener">World Mining Data 2026</a>, Austrian Federal Ministry of Finance. Salary benchmarks use <a href="https://ilostat.ilo.org/data/" target="_blank" rel="noopener">ILOSTAT</a>.</p>
+        </div>
+      </form>
+    </dialog>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>

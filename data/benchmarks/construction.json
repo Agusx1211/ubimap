@@ -1,0 +1,3175 @@
+{
+ "source": "https://raw.githubusercontent.com/GlobalEnergyMonitor/gipt-dashboard/ce7a02742c4026a5b116b24dac10cc3253dda943/Global%20Integrated%20Power%20August%202026%20III.xlsx",
+ "sha256": "432757ffdcae7ffd204258b064a46a0483f10b07dbf66c5ae0b2434d83fabe87",
+ "attribution": "Global Energy Monitor, Global Integrated Power Tracker, August 2026 release",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "country": {
+  "AFG": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.08
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.1
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.043
+   }
+  ],
+  "AGO": [
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 2.172
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.025
+   }
+  ],
+  "ARE": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.06
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 2.7
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 6.2
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.58
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.375
+   }
+  ],
+  "ARG": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.062
+   },
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 0.36
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.228
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.227
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.2915
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.063
+   }
+  ],
+  "AUS": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.035
+   },
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.038
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.6925
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 2.318
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.3888
+   },
+   {
+    "source": "solar",
+    "start": 2028,
+    "gw": 0.15
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.835
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.3
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.915
+   },
+   {
+    "source": "wind",
+    "start": 2028,
+    "gw": 0.414
+   }
+  ],
+  "AUT": [
+   {
+    "source": "hydro",
+    "start": 2028,
+    "gw": 0.03
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.068
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.016
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.1146
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.025
+   }
+  ],
+  "BEL": [
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.0392
+   },
+   {
+    "source": "solar",
+    "start": 2029,
+    "gw": 0.031
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.87
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.035
+   }
+  ],
+  "BGD": [
+   {
+    "source": "nuclear",
+    "start": 2026,
+    "gw": 1.2
+   },
+   {
+    "source": "nuclear",
+    "start": 2027,
+    "gw": 1.2
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.0522
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.516
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.8
+   }
+  ],
+  "BOL": [
+   {
+    "source": "geothermal",
+    "start": 2026,
+    "gw": 0.1
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.292
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.1
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.198
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.045
+   }
+  ],
+  "BRA": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.3665
+   },
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.057
+   },
+   {
+    "source": "nuclear",
+    "start": 2031,
+    "gw": 1.405
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 4.7734
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 2.7229
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.59
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 1.2993
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 1.1993
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 1.5008
+   }
+  ],
+  "BWA": [
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 0.175
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 0.35
+   },
+   {
+    "source": "coalPlant",
+    "start": 2028,
+    "gw": 0.175
+   }
+  ],
+  "CAN": [
+   {
+    "source": "geothermal",
+    "start": 2027,
+    "gw": 0.007
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 0.3
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.2637
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.051
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.6
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.1
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.37
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.48
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.5284
+   }
+  ],
+  "CHE": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.025
+   }
+  ],
+  "CHL": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.052
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.136
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.343
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 1.3851
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.1097
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.581
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.7695
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.342
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.109
+   }
+  ],
+  "CHN": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 2.444
+   },
+   {
+    "source": "bio",
+    "start": 2024,
+    "gw": 0.06
+   },
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.234
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.07
+   },
+   {
+    "source": "coalPlant",
+    "start": 0,
+    "gw": 73.702
+   },
+   {
+    "source": "coalPlant",
+    "start": 2024,
+    "gw": 4.32
+   },
+   {
+    "source": "coalPlant",
+    "start": 2025,
+    "gw": 32.212
+   },
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 49.111
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 37.866
+   },
+   {
+    "source": "coalPlant",
+    "start": 2028,
+    "gw": 6.96
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 6.292
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 6.412
+   },
+   {
+    "source": "hydro",
+    "start": 2028,
+    "gw": 0.3
+   },
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 3.677
+   },
+   {
+    "source": "hydro",
+    "start": 2032,
+    "gw": 2.4
+   },
+   {
+    "source": "hydro",
+    "start": 2045,
+    "gw": 60.0
+   },
+   {
+    "source": "nuclear",
+    "start": 0,
+    "gw": 18.542
+   },
+   {
+    "source": "nuclear",
+    "start": 2026,
+    "gw": 3.798
+   },
+   {
+    "source": "nuclear",
+    "start": 2027,
+    "gw": 6.245
+   },
+   {
+    "source": "nuclear",
+    "start": 2028,
+    "gw": 6.187
+   },
+   {
+    "source": "nuclear",
+    "start": 2029,
+    "gw": 4.954
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 2.487
+   },
+   {
+    "source": "nuclear",
+    "start": 2031,
+    "gw": 1.2
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 221.6297
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 16.3721
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 1.35
+   },
+   {
+    "source": "solar",
+    "start": 2028,
+    "gw": 9.6
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 2.925
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 11.0112
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 6.9
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 2.745
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 158.153
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 41.3722
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 7.27
+   },
+   {
+    "source": "wind",
+    "start": 2028,
+    "gw": 6.0
+   }
+  ],
+  "CIV": [],
+  "COD": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.15
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.048
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.2
+   }
+  ],
+  "COL": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.025
+   },
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 1.2
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.6284
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.099
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.1994
+   },
+   {
+    "source": "solar",
+    "start": 2028,
+    "gw": 0.1
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.0099
+   }
+  ],
+  "CRI": [
+   {
+    "source": "geothermal",
+    "start": 2027,
+    "gw": 0.055
+   }
+  ],
+  "CUB": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.044
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.0218
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.133
+   }
+  ],
+  "CZE": [
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.08
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.05
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.07
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.024
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.085
+   }
+  ],
+  "DEU": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.02
+   },
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.008
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.181
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.3352
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.34
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.013
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 2.05
+   }
+  ],
+  "DNK": [],
+  "DOM": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.204
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.2336
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.31
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.05
+   }
+  ],
+  "DZA": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 1.29
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 1.142
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.08
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 1.694
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 2.4
+   }
+  ],
+  "ECU": [
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.11
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.0912
+   }
+  ],
+  "EGY": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.123
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.03
+   },
+   {
+    "source": "nuclear",
+    "start": 2028,
+    "gw": 1.2
+   },
+   {
+    "source": "nuclear",
+    "start": 2029,
+    "gw": 2.4
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 1.2
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 2.3276
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 1.561
+   },
+   {
+    "source": "solar",
+    "start": 2028,
+    "gw": 2.1
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 2.25
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.3
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 13.22
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.2
+   }
+  ],
+  "ESP": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.05
+   },
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.05
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 4.5888
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 2.3181
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.671
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.8778
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.5272
+   }
+  ],
+  "EST": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.1
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.244
+   }
+  ],
+  "ETH": [
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.07
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 2.16
+   }
+  ],
+  "FIN": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.0433
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.3692
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.103
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.586
+   }
+  ],
+  "FRA": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.3313
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.1304
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.5022
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.56
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.448
+   }
+  ],
+  "GBR": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.376
+   },
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.183
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.158
+   },
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.114
+   },
+   {
+    "source": "bio",
+    "start": 2028,
+    "gw": 0.044
+   },
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.002
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 1.72
+   },
+   {
+    "source": "nuclear",
+    "start": 2031,
+    "gw": 1.72
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 2.5357
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.044
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.898
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 5.9715
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 2.4979
+   }
+  ],
+  "GHA": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.2
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.1
+   }
+  ],
+  "GRC": [
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 0.162
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 5.4005
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.718
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.0765
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.84
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.762
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.3294
+   }
+  ],
+  "GTM": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.066
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.1001
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.065
+   }
+  ],
+  "GUY": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.008
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.3
+   }
+  ],
+  "HTI": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.012
+   }
+  ],
+  "HUN": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.05
+   },
+   {
+    "source": "bio",
+    "start": 1961,
+    "gw": 0.05
+   },
+   {
+    "source": "nuclear",
+    "start": 2032,
+    "gw": 2.53
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.02
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 1.04
+   },
+   {
+    "source": "thermal",
+    "start": 2030,
+    "gw": 0.5
+   }
+  ],
+  "IDN": [
+   {
+    "source": "coalPlant",
+    "start": 0,
+    "gw": 2.2
+   },
+   {
+    "source": "coalPlant",
+    "start": 2025,
+    "gw": 1.57
+   },
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 0.95
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 0.45
+   },
+   {
+    "source": "coalPlant",
+    "start": 2033,
+    "gw": 0.1
+   },
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.33
+   },
+   {
+    "source": "geothermal",
+    "start": 2026,
+    "gw": 0.1
+   },
+   {
+    "source": "geothermal",
+    "start": 2027,
+    "gw": 0.135
+   },
+   {
+    "source": "geothermal",
+    "start": 2028,
+    "gw": 0.165
+   },
+   {
+    "source": "geothermal",
+    "start": 2029,
+    "gw": 0.055
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.088
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.93
+   },
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 1.375
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.096
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.97
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.597
+   }
+  ],
+  "IND": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.014
+   },
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.025
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.024
+   },
+   {
+    "source": "coalPlant",
+    "start": 0,
+    "gw": 0.66
+   },
+   {
+    "source": "coalPlant",
+    "start": 2024,
+    "gw": 0.12
+   },
+   {
+    "source": "coalPlant",
+    "start": 2025,
+    "gw": 0.8
+   },
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 5.29
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 4.04
+   },
+   {
+    "source": "coalPlant",
+    "start": 2028,
+    "gw": 7.86
+   },
+   {
+    "source": "coalPlant",
+    "start": 2029,
+    "gw": 14.7
+   },
+   {
+    "source": "coalPlant",
+    "start": 2030,
+    "gw": 5.46
+   },
+   {
+    "source": "coalPlant",
+    "start": 2031,
+    "gw": 1.6
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 4.744
+   },
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 2.332
+   },
+   {
+    "source": "hydro",
+    "start": 2028,
+    "gw": 1.39
+   },
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 1.868
+   },
+   {
+    "source": "hydro",
+    "start": 2032,
+    "gw": 2.88
+   },
+   {
+    "source": "nuclear",
+    "start": 2026,
+    "gw": 1.2
+   },
+   {
+    "source": "nuclear",
+    "start": 2027,
+    "gw": 2.0
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 2.0
+   },
+   {
+    "source": "nuclear",
+    "start": 2031,
+    "gw": 1.4
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 32.297
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 38.3945
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 18.926
+   },
+   {
+    "source": "solar",
+    "start": 2028,
+    "gw": 4.225
+   },
+   {
+    "source": "solar",
+    "start": 2029,
+    "gw": 2.817
+   },
+   {
+    "source": "solar",
+    "start": 2030,
+    "gw": 6.254
+   },
+   {
+    "source": "solar",
+    "start": 2031,
+    "gw": 0.7
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 9.4435
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 10.5312
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 5.5026
+   },
+   {
+    "source": "wind",
+    "start": 2028,
+    "gw": 0.2818
+   },
+   {
+    "source": "wind",
+    "start": 2029,
+    "gw": 0.6
+   }
+  ],
+  "IRL": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.435
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.1786
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.3672
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.5984
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.3926
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.2066
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.0504
+   }
+  ],
+  "IRN": [
+   {
+    "source": "coalPlant",
+    "start": 2029,
+    "gw": 0.65
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.018
+   },
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 0.4
+   },
+   {
+    "source": "nuclear",
+    "start": 2029,
+    "gw": 1.057
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.1
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 7.8118
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 2.4842
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.81
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.05
+   }
+  ],
+  "IRQ": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 1.72
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.475
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.05
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 3.205
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 3.178
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.738
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 6.701
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 0.921
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.015
+   }
+  ],
+  "ISL": [
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.045
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.093
+   }
+  ],
+  "ISR": [
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 3.0165
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 2.825
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.575
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 2.18
+   }
+  ],
+  "ITA": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 1.0635
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.038
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.75
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.0132
+   }
+  ],
+  "JOR": [],
+  "JPN": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.452
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.112
+   },
+   {
+    "source": "geothermal",
+    "start": 2026,
+    "gw": 0.0403
+   },
+   {
+    "source": "geothermal",
+    "start": 2027,
+    "gw": 0.015
+   },
+   {
+    "source": "nuclear",
+    "start": 0,
+    "gw": 1.373
+   },
+   {
+    "source": "nuclear",
+    "start": 2026,
+    "gw": 1.1
+   },
+   {
+    "source": "nuclear",
+    "start": 2027,
+    "gw": 0.912
+   },
+   {
+    "source": "nuclear",
+    "start": 2029,
+    "gw": 1.383
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 1.356
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.487
+   },
+   {
+    "source": "thermal",
+    "start": 2030,
+    "gw": 0.58
+   },
+   {
+    "source": "thermal",
+    "start": 2033,
+    "gw": 0.58
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 1.051
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.3
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.043
+   },
+   {
+    "source": "wind",
+    "start": 2028,
+    "gw": 0.0325
+   }
+  ],
+  "KAZ": [
+   {
+    "source": "coalPlant",
+    "start": 2028,
+    "gw": 0.14
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.62
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.373
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.0865
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.05
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.077
+   }
+  ],
+  "KEN": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.01
+   },
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.165
+   },
+   {
+    "source": "geothermal",
+    "start": 2026,
+    "gw": 0.098
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.04
+   }
+  ],
+  "KHM": [
+   {
+    "source": "coalPlant",
+    "start": 2023,
+    "gw": 0.265
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.23
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.45
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.45
+   }
+  ],
+  "KOR": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.22
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.025
+   },
+   {
+    "source": "nuclear",
+    "start": 2026,
+    "gw": 2.8
+   },
+   {
+    "source": "nuclear",
+    "start": 2032,
+    "gw": 1.4
+   },
+   {
+    "source": "nuclear",
+    "start": 2033,
+    "gw": 1.4
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.043
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.498
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.167
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.012
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.897
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 2.057
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.4956
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.5365
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.207
+   },
+   {
+    "source": "wind",
+    "start": 2030,
+    "gw": 0.2
+   },
+   {
+    "source": "wind",
+    "start": 2031,
+    "gw": 0.36
+   }
+  ],
+  "KWT": [
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 1.6
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.9
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 1.35
+   }
+  ],
+  "LKA": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.031
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.1
+   }
+  ],
+  "MAR": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.318
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.99
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.358
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.1
+   }
+  ],
+  "MDG": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.105
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.015
+   }
+  ],
+  "MEX": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.229
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.4
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 1.0912
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.113
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.115
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.4923
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 2.1433
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.93
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.535
+   }
+  ],
+  "MLI": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.2
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.1
+   }
+  ],
+  "MMR": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.481
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.263
+   },
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 0.1
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.04
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.126
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.39
+   }
+  ],
+  "MNG": [
+   {
+    "source": "coalPlant",
+    "start": 2025,
+    "gw": 0.035
+   },
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 0.035
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 0.33
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.09
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.0197
+   }
+  ],
+  "MOZ": [
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.324
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.05
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.45
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.12
+   }
+  ],
+  "MYS": [
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 0.3
+   },
+   {
+    "source": "hydro",
+    "start": 2030,
+    "gw": 1.285
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 2.5
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.1002
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.5
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.1204
+   },
+   {
+    "source": "thermal",
+    "start": 2031,
+    "gw": 2.1
+   }
+  ],
+  "NAM": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.04
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 3.633
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.2
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 3.544
+   }
+  ],
+  "NGA": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.182
+   },
+   {
+    "source": "hydro",
+    "start": 2032,
+    "gw": 1.65
+   },
+   {
+    "source": "hydro",
+    "start": 2033,
+    "gw": 0.75
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.3807
+   },
+   {
+    "source": "thermal",
+    "start": 2037,
+    "gw": 0.9
+   }
+  ],
+  "NLD": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.1665
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.189
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.175
+   }
+  ],
+  "NOR": [
+   {
+    "source": "wind",
+    "start": 2029,
+    "gw": 0.3
+   }
+  ],
+  "NPL": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 1.067
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 1.111
+   },
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 1.593
+   },
+   {
+    "source": "hydro",
+    "start": 2028,
+    "gw": 0.567
+   },
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 0.1
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.0786
+   }
+  ],
+  "NZL": [
+   {
+    "source": "geothermal",
+    "start": 2026,
+    "gw": 0.049
+   },
+   {
+    "source": "geothermal",
+    "start": 2027,
+    "gw": 0.101
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.372
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.23
+   }
+  ],
+  "PAK": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.032
+   },
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.04
+   },
+   {
+    "source": "coalPlant",
+    "start": 2025,
+    "gw": 0.0315
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.28
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 2.378
+   },
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 2.494
+   },
+   {
+    "source": "hydro",
+    "start": 2028,
+    "gw": 4.5
+   },
+   {
+    "source": "hydro",
+    "start": 2030,
+    "gw": 0.3
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 1.2
+   }
+  ],
+  "PAN": [
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.063
+   },
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 0.224
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.0479
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.105
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.08
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.022
+   },
+   {
+    "source": "wind",
+    "start": 2032,
+    "gw": 0.022
+   }
+  ],
+  "PER": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.04
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.7792
+   }
+  ],
+  "PHL": [
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 0.35
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 0.485
+   },
+   {
+    "source": "coalPlant",
+    "start": 2030,
+    "gw": 0.135
+   },
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.034
+   },
+   {
+    "source": "geothermal",
+    "start": 2026,
+    "gw": 0.0056
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.104
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.46
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 3.1922
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 2.3884
+   },
+   {
+    "source": "solar",
+    "start": 2028,
+    "gw": 0.0175
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.056
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.0132
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.1904
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.1008
+   }
+  ],
+  "PNG": [],
+  "POL": [
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.0684
+   },
+   {
+    "source": "coalPlant",
+    "start": 2025,
+    "gw": 0.1
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.357
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.39
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.5
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.1
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 1.961
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.313
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 1.2
+   }
+  ],
+  "PRT": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.389
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.325
+   }
+  ],
+  "PRY": [
+   {
+    "source": "bio",
+    "start": 2027,
+    "gw": 0.22
+   }
+  ],
+  "QAT": [
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.5
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 0.836
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 1.58
+   }
+  ],
+  "ROU": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.626
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.5653
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 2.648
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.2392
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.192
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.269
+   }
+  ],
+  "RUS": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.265
+   },
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 0.095
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 0.73
+   },
+   {
+    "source": "coalPlant",
+    "start": 2028,
+    "gw": 0.46
+   },
+   {
+    "source": "coalPlant",
+    "start": 2029,
+    "gw": 0.69
+   },
+   {
+    "source": "nuclear",
+    "start": 0,
+    "gw": 1.255
+   },
+   {
+    "source": "nuclear",
+    "start": 2028,
+    "gw": 0.532
+   },
+   {
+    "source": "nuclear",
+    "start": 2030,
+    "gw": 1.199
+   },
+   {
+    "source": "nuclear",
+    "start": 2032,
+    "gw": 1.199
+   },
+   {
+    "source": "nuclear",
+    "start": 2034,
+    "gw": 1.255
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.06
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.1
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.45
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.7252
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 1.739
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 2.8314
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 0.45
+   },
+   {
+    "source": "thermal",
+    "start": 2030,
+    "gw": 0.404
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.1
+   }
+  ],
+  "RWA": [
+   {
+    "source": "hydro",
+    "start": 2027,
+    "gw": 0.044
+   }
+  ],
+  "SAU": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.32
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 2.2
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 5.58
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 3.913
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 8.875
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 14.91
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 1.67
+   }
+  ],
+  "SDN": [
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.17
+   }
+  ],
+  "SEN": [
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.128
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.097
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.366
+   }
+  ],
+  "SGP": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.08
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 0.6
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.6
+   }
+  ],
+  "SOM": [],
+  "SRB": [
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.066
+   }
+  ],
+  "SWE": [
+   {
+    "source": "bio",
+    "start": 2025,
+    "gw": 0.301
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.022
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.9116
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.205
+   }
+  ],
+  "THA": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.07
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.01
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.08
+   }
+  ],
+  "TUR": [
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.0245
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.336
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.16
+   },
+   {
+    "source": "nuclear",
+    "start": 2026,
+    "gw": 1.2
+   },
+   {
+    "source": "nuclear",
+    "start": 2027,
+    "gw": 1.2
+   },
+   {
+    "source": "nuclear",
+    "start": 2028,
+    "gw": 2.4
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.525
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.02
+   }
+  ],
+  "TWN": [
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.004
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.7205
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.15
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.034
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.945
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 3.9
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 3.5
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.2945
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 1.432
+   }
+  ],
+  "TZA": [
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.03
+   },
+   {
+    "source": "hydro",
+    "start": 2028,
+    "gw": 0.088
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.05
+   }
+  ],
+  "UGA": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.024
+   }
+  ],
+  "UKR": [],
+  "URY": [],
+  "USA": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.02
+   },
+   {
+    "source": "bio",
+    "start": 2026,
+    "gw": 0.02
+   },
+   {
+    "source": "bio",
+    "start": 2039,
+    "gw": 0.012
+   },
+   {
+    "source": "geothermal",
+    "start": 0,
+    "gw": 0.05
+   },
+   {
+    "source": "geothermal",
+    "start": 2026,
+    "gw": 0.13
+   },
+   {
+    "source": "geothermal",
+    "start": 2027,
+    "gw": 0.02
+   },
+   {
+    "source": "nuclear",
+    "start": 2026,
+    "gw": 0.8
+   },
+   {
+    "source": "nuclear",
+    "start": 2027,
+    "gw": 0.05
+   },
+   {
+    "source": "nuclear",
+    "start": 2028,
+    "gw": 0.0015
+   },
+   {
+    "source": "nuclear",
+    "start": 2031,
+    "gw": 0.345
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 7.2925
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 13.009
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 2.4379
+   },
+   {
+    "source": "solar",
+    "start": 2028,
+    "gw": 0.2
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 1.0706
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 9.5652
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 9.9983
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 17.9611
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 7.5627
+   },
+   {
+    "source": "thermal",
+    "start": 2030,
+    "gw": 5.5121
+   },
+   {
+    "source": "thermal",
+    "start": 2032,
+    "gw": 0.5788
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 3.6395
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 5.2359
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 4.63
+   },
+   {
+    "source": "wind",
+    "start": 2029,
+    "gw": 1.6938
+   },
+   {
+    "source": "wind",
+    "start": 2030,
+    "gw": 1.3032
+   },
+   {
+    "source": "wind",
+    "start": 2031,
+    "gw": 0.5535
+   }
+  ],
+  "UZB": [
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.17
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.4
+   },
+   {
+    "source": "hydro",
+    "start": 2029,
+    "gw": 0.0675
+   },
+   {
+    "source": "nuclear",
+    "start": 0,
+    "gw": 0.055
+   },
+   {
+    "source": "nuclear",
+    "start": 2029,
+    "gw": 0.055
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.457
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.3
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 2.323
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 2.11
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.02
+   }
+  ],
+  "VEN": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.0528
+   }
+  ],
+  "VNM": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.04
+   },
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 1.513
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 1.2
+   },
+   {
+    "source": "hydro",
+    "start": 0,
+    "gw": 0.153
+   },
+   {
+    "source": "hydro",
+    "start": 2026,
+    "gw": 0.04
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.0392
+   },
+   {
+    "source": "thermal",
+    "start": 2026,
+    "gw": 1.5
+   },
+   {
+    "source": "thermal",
+    "start": 2028,
+    "gw": 2.685
+   },
+   {
+    "source": "thermal",
+    "start": 2029,
+    "gw": 0.75
+   },
+   {
+    "source": "thermal",
+    "start": 2030,
+    "gw": 3.1
+   },
+   {
+    "source": "thermal",
+    "start": 2035,
+    "gw": 3.2
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.923
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.306
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.038
+   }
+  ],
+  "YEM": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.02
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.12
+   },
+   {
+    "source": "thermal",
+    "start": 0,
+    "gw": 0.236
+   },
+   {
+    "source": "thermal",
+    "start": 2027,
+    "gw": 0.06
+   }
+  ],
+  "ZAF": [
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 1.741
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.498
+   },
+   {
+    "source": "solar",
+    "start": 2027,
+    "gw": 0.11
+   },
+   {
+    "source": "wind",
+    "start": 0,
+    "gw": 0.8265
+   },
+   {
+    "source": "wind",
+    "start": 2026,
+    "gw": 0.982
+   },
+   {
+    "source": "wind",
+    "start": 2027,
+    "gw": 0.194
+   }
+  ],
+  "ZMB": [
+   {
+    "source": "bio",
+    "start": 0,
+    "gw": 0.02
+   },
+   {
+    "source": "coalPlant",
+    "start": 2026,
+    "gw": 0.735
+   },
+   {
+    "source": "coalPlant",
+    "start": 2027,
+    "gw": 0.635
+   },
+   {
+    "source": "solar",
+    "start": 0,
+    "gw": 0.41
+   },
+   {
+    "source": "solar",
+    "start": 2026,
+    "gw": 0.16
+   }
+  ]
+ }
+}

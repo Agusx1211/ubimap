@@ -1,0 +1,2193 @@
+{
+ "fitted": {
+  "scale": 32000,
+  "calories": {
+   "elasticity": 0.15796768462975183,
+   "observations": 364,
+   "error": 3.0007393753080027,
+   "unchanged": 3.5446561730267603
+  },
+  "protein": {
+   "elasticity": 0.2345021082228773,
+   "observations": 364,
+   "error": 4.342113005658897,
+   "unchanged": 5.034883663599891
+  },
+  "loss": 7.3428523809668995,
+  "volume": 0.5970955033057347,
+  "quantity": {
+   "observations": 21,
+   "error": 2.9497437841392986,
+   "unchanged": 5.553790964827863
+  }
+ },
+ "validation": {
+  "shorter": {
+   "calories": {
+    "observations": 175,
+    "error": 2.834200578708703,
+    "unchanged": 3.2247785859527998
+   },
+   "protein": {
+    "observations": 175,
+    "error": 4.339746341777283,
+    "unchanged": 4.684564964910558
+   }
+  },
+  "full": {
+   "calories": {
+    "observations": 86,
+    "error": 4.55666240877102,
+    "unchanged": 5.7231440912960645
+   },
+   "protein": {
+    "observations": 86,
+    "error": 5.693877440491802,
+    "unchanged": 7.263095594366799
+   }
+  },
+  "fiveYears": {
+   "observations": 5,
+   "error": 1.358786808718165,
+   "unchanged": 3.4461801626082407,
+   "prior": 5.337910243239441
+  },
+  "nineYears": {
+   "observations": 1,
+   "error": 1.8596915996257977,
+   "unchanged": 5.7585745483468616,
+   "prior": 1.9118553944949732
+  }
+ },
+ "imputation": {
+  "slope": -0.9410953906262555,
+  "intercept": 7.817422763935693,
+  "cases": 56,
+  "error": 6.980537632068275,
+  "constant": 11.91588048214286,
+  "sameYear": {
+   "cases": 35,
+   "error": 4.950847314285714,
+   "constant": 8.504894914285716
+  }
+ },
+ "country": {
+  "AFG": {
+   "calories": {
+    "year": 2024,
+    "value": 2309.5393
+   },
+   "protein": {
+    "year": 2024,
+    "value": 60.829983
+   },
+   "spending": {
+    "year": 2024,
+    "value": 1992.357
+   },
+   "basket": null,
+   "margin": null
+  },
+  "AGO": {
+   "calories": {
+    "year": 2024,
+    "value": 2365.4597
+   },
+   "protein": {
+    "year": 2024,
+    "value": 44.959995
+   },
+   "spending": {
+    "year": 2024,
+    "value": 4610.126
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5
+   },
+   "margin": null
+  },
+  "ARE": {
+   "calories": {
+    "year": 2024,
+    "value": 3100.5786
+   },
+   "protein": {
+    "year": 2024,
+    "value": 99.04996
+   },
+   "spending": {
+    "year": 2023,
+    "value": 29689.1839
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.22
+   },
+   "margin": null
+  },
+  "ARG": {
+   "calories": {
+    "year": 2024,
+    "value": 3380.6304
+   },
+   "protein": {
+    "year": 2024,
+    "value": 121.45001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 15893.9098
+   },
+   "basket": {
+    "year": 2017,
+    "value": 3.26
+   },
+   "margin": {
+    "farm": 0.41012076,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "AUS": {
+   "calories": {
+    "year": 2024,
+    "value": 3563.0308
+   },
+   "protein": {
+    "year": 2024,
+    "value": 124.07002
+   },
+   "spending": {
+    "year": 2024,
+    "value": 29251.9688
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.2
+   },
+   "margin": {
+    "farm": 0.18867649,
+    "source": "home",
+    "year": 2015
+   }
+  },
+  "AUT": {
+   "calories": {
+    "year": 2024,
+    "value": 3751.4377
+   },
+   "protein": {
+    "year": 2024,
+    "value": 113.13993
+   },
+   "spending": {
+    "year": 2024,
+    "value": 31035.7218
+   },
+   "basket": {
+    "year": 2024,
+    "value": 2.99
+   },
+   "margin": {
+    "farm": 0.11932263,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "BEL": {
+   "calories": {
+    "year": 2024,
+    "value": 3936.3994
+   },
+   "protein": {
+    "year": 2024,
+    "value": 114.11999
+   },
+   "spending": {
+    "year": 2024,
+    "value": 28471.7135
+   },
+   "basket": {
+    "year": 2024,
+    "value": 2.81
+   },
+   "margin": {
+    "farm": 0.13951168,
+    "source": "home",
+    "year": 2015
+   }
+  },
+  "BGD": {
+   "calories": {
+    "year": 2024,
+    "value": 2633.47
+   },
+   "protein": {
+    "year": 2024,
+    "value": 70.11
+   },
+   "spending": {
+    "year": 2024,
+    "value": 5562.7673
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.49
+   },
+   "margin": {
+    "farm": 0.60211462,
+    "source": "adjusted",
+    "year": 2021
+   }
+  },
+  "BOL": {
+   "calories": {
+    "year": 2024,
+    "value": 2339.6304
+   },
+   "protein": {
+    "year": 2024,
+    "value": 80.34001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 7912.6609
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.82
+   },
+   "margin": null
+  },
+  "BRA": {
+   "calories": {
+    "year": 2024,
+    "value": 3395.82
+   },
+   "protein": {
+    "year": 2024,
+    "value": 100.14
+   },
+   "spending": {
+    "year": 2024,
+    "value": 12033.5578
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.69
+   },
+   "margin": {
+    "farm": 0.28264108,
+    "source": "home",
+    "year": 2010
+   }
+  },
+  "BWA": {
+   "calories": {
+    "year": 2024,
+    "value": 2740.6343
+   },
+   "protein": {
+    "year": 2024,
+    "value": 73.22986
+   },
+   "spending": {
+    "year": 2024,
+    "value": 7762.976
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.21
+   },
+   "margin": null
+  },
+  "CAN": {
+   "calories": {
+    "year": 2024,
+    "value": 3652.39
+   },
+   "protein": {
+    "year": 2024,
+    "value": 114.62
+   },
+   "spending": {
+    "year": 2024,
+    "value": 29843.6262
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.39
+   },
+   "margin": {
+    "farm": 0.1995664,
+    "source": "home",
+    "year": 2013
+   }
+  },
+  "CHE": {
+   "calories": {
+    "year": 2024,
+    "value": 3337.8804
+   },
+   "protein": {
+    "year": 2024,
+    "value": 101.16002
+   },
+   "spending": {
+    "year": 2024,
+    "value": 35792.3311
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.07
+   },
+   "margin": {
+    "farm": 0.11363649,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "CHL": {
+   "calories": {
+    "year": 2024,
+    "value": 3063.0293
+   },
+   "protein": {
+    "year": 2024,
+    "value": 104.90998
+   },
+   "spending": {
+    "year": 2024,
+    "value": 15288.3917
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.22
+   },
+   "margin": {
+    "farm": 0.21444401,
+    "source": "home",
+    "year": 2015
+   }
+  },
+  "CHN": {
+   "calories": {
+    "year": 2024,
+    "value": 3495.89
+   },
+   "protein": {
+    "year": 2024,
+    "value": 130.87
+   },
+   "spending": {
+    "year": 2024,
+    "value": 9311.1642
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.6
+   },
+   "margin": {
+    "farm": 0.37134252,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "CIV": {
+   "calories": {
+    "year": 2024,
+    "value": 2930.7402
+   },
+   "protein": {
+    "year": 2024,
+    "value": 67.87
+   },
+   "spending": {
+    "year": 2024,
+    "value": 4193.6997
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.59
+   },
+   "margin": null
+  },
+  "COD": {
+   "calories": {
+    "year": 2024,
+    "value": 2076.69
+   },
+   "protein": {
+    "year": 2024,
+    "value": 29.409998
+   },
+   "spending": {
+    "year": 2024,
+    "value": 682.1632
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.46
+   },
+   "margin": null
+  },
+  "COL": {
+   "calories": {
+    "year": 2024,
+    "value": 3095.67
+   },
+   "protein": {
+    "year": 2024,
+    "value": 82.5
+   },
+   "spending": {
+    "year": 2024,
+    "value": 11997.7864
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.67
+   },
+   "margin": {
+    "farm": 0.34345958000000004,
+    "source": "home",
+    "year": 2015
+   }
+  },
+  "CRI": {
+   "calories": {
+    "year": 2024,
+    "value": 3087.1506
+   },
+   "protein": {
+    "year": 2024,
+    "value": 90.42002
+   },
+   "spending": {
+    "year": 2024,
+    "value": 15747.7416
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.62
+   },
+   "margin": {
+    "farm": 0.10613952,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "CUB": {
+   "calories": {
+    "year": 2019,
+    "value": 3389.9507
+   },
+   "protein": {
+    "year": 2019,
+    "value": 95.620026
+   },
+   "spending": null,
+   "basket": null,
+   "margin": null
+  },
+  "CZE": {
+   "calories": {
+    "year": 2024,
+    "value": 3359.731
+   },
+   "protein": {
+    "year": 2024,
+    "value": 97.58003
+   },
+   "spending": {
+    "year": 2024,
+    "value": 18520.9049
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.58
+   },
+   "margin": {
+    "farm": 0.20220678,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "DEU": {
+   "calories": {
+    "year": 2024,
+    "value": 3632.0002
+   },
+   "protein": {
+    "year": 2024,
+    "value": 111.86001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 31591.2823
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4
+   },
+   "margin": {
+    "farm": 0.11142594,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "DNK": {
+   "calories": {
+    "year": 2024,
+    "value": 3660.556
+   },
+   "protein": {
+    "year": 2024,
+    "value": 123.64986
+   },
+   "spending": {
+    "year": 2024,
+    "value": 26023.9652
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.03
+   },
+   "margin": {
+    "farm": 0.08581225,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "DOM": {
+   "calories": {
+    "year": 2024,
+    "value": 3417.2205
+   },
+   "protein": {
+    "year": 2024,
+    "value": 92.73002
+   },
+   "spending": {
+    "year": 2024,
+    "value": 15832.8779
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.4
+   },
+   "margin": null
+  },
+  "DZA": {
+   "calories": {
+    "year": 2024,
+    "value": 3405.1604
+   },
+   "protein": {
+    "year": 2024,
+    "value": 94.63001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 6474.3517
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.53
+   },
+   "margin": null
+  },
+  "ECU": {
+   "calories": {
+    "year": 2024,
+    "value": 2662.7502
+   },
+   "protein": {
+    "year": 2024,
+    "value": 70.560005
+   },
+   "spending": {
+    "year": 2024,
+    "value": 8411.3625
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.56
+   },
+   "margin": {
+    "farm": 0.24371884,
+    "source": "adjusted",
+    "year": 2020
+   }
+  },
+  "EGY": {
+   "calories": {
+    "year": 2024,
+    "value": 3193.72
+   },
+   "protein": {
+    "year": 2024,
+    "value": 92.15
+   },
+   "spending": {
+    "year": 2024,
+    "value": 13256.3645
+   },
+   "basket": {
+    "year": 2024,
+    "value": 6.38
+   },
+   "margin": null
+  },
+  "ESP": {
+   "calories": {
+    "year": 2024,
+    "value": 3394.3499
+   },
+   "protein": {
+    "year": 2024,
+    "value": 119.31999
+   },
+   "spending": {
+    "year": 2024,
+    "value": 23874.0652
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.98
+   },
+   "margin": {
+    "farm": 0.15506813,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "EST": {
+   "calories": {
+    "year": 2024,
+    "value": 3324.975
+   },
+   "protein": {
+    "year": 2024,
+    "value": 110.91017
+   },
+   "spending": {
+    "year": 2024,
+    "value": 18598.8526
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.32
+   },
+   "margin": {
+    "farm": 0.15343839,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "ETH": {
+   "calories": {
+    "year": 2024,
+    "value": 2537.53
+   },
+   "protein": {
+    "year": 2024,
+    "value": 79.41
+   },
+   "spending": {
+    "year": 2024,
+    "value": 2202.9899
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.78
+   },
+   "margin": null
+  },
+  "FIN": {
+   "calories": {
+    "year": 2024,
+    "value": 3324.0696
+   },
+   "protein": {
+    "year": 2024,
+    "value": 124.20998
+   },
+   "spending": {
+    "year": 2024,
+    "value": 25669.5018
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.57
+   },
+   "margin": {
+    "farm": 0.12328238,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "FRA": {
+   "calories": {
+    "year": 2024,
+    "value": 3420.53
+   },
+   "protein": {
+    "year": 2024,
+    "value": 114.81
+   },
+   "spending": {
+    "year": 2024,
+    "value": 25651.0163
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.75
+   },
+   "margin": {
+    "farm": 0.13938823,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "GBR": {
+   "calories": {
+    "year": 2024,
+    "value": 3466.3801
+   },
+   "protein": {
+    "year": 2024,
+    "value": 112.310005
+   },
+   "spending": {
+    "year": 2024,
+    "value": 28850.7657
+   },
+   "basket": {
+    "year": 2024,
+    "value": 2.56
+   },
+   "margin": {
+    "farm": 0.06755097,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "GHA": {
+   "calories": {
+    "year": 2024,
+    "value": 3119.4993
+   },
+   "protein": {
+    "year": 2024,
+    "value": 69.23998
+   },
+   "spending": {
+    "year": 2024,
+    "value": 5151.0454
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.49
+   },
+   "margin": null
+  },
+  "GRC": {
+   "calories": {
+    "year": 2024,
+    "value": 3397.0825
+   },
+   "protein": {
+    "year": 2024,
+    "value": 111.010086
+   },
+   "spending": {
+    "year": 2024,
+    "value": 22986.4798
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.31
+   },
+   "margin": {
+    "farm": 0.26384825,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "GTM": {
+   "calories": {
+    "year": 2024,
+    "value": 2858.889
+   },
+   "protein": {
+    "year": 2024,
+    "value": 77.77997
+   },
+   "spending": {
+    "year": 2024,
+    "value": 10443.9758
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.03
+   },
+   "margin": {
+    "farm": 0.2905726,
+    "source": "adjusted",
+    "year": 2013
+   }
+  },
+  "GUY": {
+   "calories": {
+    "year": 2024,
+    "value": 3329.8022
+   },
+   "protein": {
+    "year": 2024,
+    "value": 117.95972
+   },
+   "spending": null,
+   "basket": {
+    "year": 2024,
+    "value": 6.83
+   },
+   "margin": null
+  },
+  "HTI": {
+   "calories": {
+    "year": 2024,
+    "value": 2001.2196
+   },
+   "protein": {
+    "year": 2024,
+    "value": 44.569992
+   },
+   "spending": {
+    "year": 2024,
+    "value": 2519.5323
+   },
+   "basket": {
+    "year": 2024,
+    "value": 6.21
+   },
+   "margin": null
+  },
+  "HUN": {
+   "calories": {
+    "year": 2024,
+    "value": 3572.318
+   },
+   "protein": {
+    "year": 2024,
+    "value": 95.72995
+   },
+   "spending": {
+    "year": 2024,
+    "value": 18685.8335
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.08
+   },
+   "margin": {
+    "farm": 0.25120295,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "IDN": {
+   "calories": {
+    "year": 2024,
+    "value": 2904.16
+   },
+   "protein": {
+    "year": 2024,
+    "value": 78.87
+   },
+   "spending": {
+    "year": 2024,
+    "value": 7204.1749
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.75
+   },
+   "margin": {
+    "farm": 0.39873796,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "IND": {
+   "calories": {
+    "year": 2024,
+    "value": 2716.85
+   },
+   "protein": {
+    "year": 2024,
+    "value": 74.83
+   },
+   "spending": {
+    "year": 2024,
+    "value": 5947.5203
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.07
+   },
+   "margin": {
+    "farm": 0.52921909,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "IRL": {
+   "calories": {
+    "year": 2024,
+    "value": 4011.3733
+   },
+   "protein": {
+    "year": 2024,
+    "value": 142.3901
+   },
+   "spending": {
+    "year": 2024,
+    "value": 24482.6249
+   },
+   "basket": {
+    "year": 2024,
+    "value": 2.83
+   },
+   "margin": {
+    "farm": 0.03880078,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "IRN": {
+   "calories": {
+    "year": 2024,
+    "value": 2863.8604
+   },
+   "protein": {
+    "year": 2024,
+    "value": 82.05001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 7421.238
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.39
+   },
+   "margin": null
+  },
+  "IRQ": {
+   "calories": {
+    "year": 2024,
+    "value": 2353.3848
+   },
+   "protein": {
+    "year": 2024,
+    "value": 60.374866
+   },
+   "spending": {
+    "year": 2024,
+    "value": 5661.469
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.1
+   },
+   "margin": null
+  },
+  "ISL": {
+   "calories": {
+    "year": 2024,
+    "value": 3722.7522
+   },
+   "protein": {
+    "year": 2024,
+    "value": 153.08844
+   },
+   "spending": {
+    "year": 2024,
+    "value": 30897.7686
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.29
+   },
+   "margin": {
+    "farm": 0.30160735,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "ISR": {
+   "calories": {
+    "year": 2024,
+    "value": 3862.012
+   },
+   "protein": {
+    "year": 2024,
+    "value": 135.06006
+   },
+   "spending": {
+    "year": 2024,
+    "value": 21132.2386
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.41
+   },
+   "margin": {
+    "farm": 0.16056104,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "ITA": {
+   "calories": {
+    "year": 2024,
+    "value": 3815.99
+   },
+   "protein": {
+    "year": 2024,
+    "value": 118.12
+   },
+   "spending": {
+    "year": 2024,
+    "value": 26941.3046
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.14
+   },
+   "margin": {
+    "farm": 0.13286915,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "JOR": {
+   "calories": {
+    "year": 2024,
+    "value": 2697.7888
+   },
+   "protein": {
+    "year": 2024,
+    "value": 76.17997
+   },
+   "spending": null,
+   "basket": {
+    "year": 2024,
+    "value": 3.37
+   },
+   "margin": null
+  },
+  "JPN": {
+   "calories": {
+    "year": 2024,
+    "value": 2932.73
+   },
+   "protein": {
+    "year": 2024,
+    "value": 95.84
+   },
+   "spending": {
+    "year": 2024,
+    "value": 22639.1201
+   },
+   "basket": {
+    "year": 2024,
+    "value": 7.63
+   },
+   "margin": {
+    "farm": 0.12437999,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "KAZ": {
+   "calories": {
+    "year": 2024,
+    "value": 3208.2395
+   },
+   "protein": {
+    "year": 2024,
+    "value": 109.43998
+   },
+   "spending": {
+    "year": 2024,
+    "value": 17632.3075
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.06
+   },
+   "margin": {
+    "farm": 0.13367563,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "KEN": {
+   "calories": {
+    "year": 2024,
+    "value": 2190.1497
+   },
+   "protein": {
+    "year": 2024,
+    "value": 56.299995
+   },
+   "spending": {
+    "year": 2024,
+    "value": 4430.3073
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.26
+   },
+   "margin": null
+  },
+  "KHM": {
+   "calories": {
+    "year": 2024,
+    "value": 2671.6294
+   },
+   "protein": {
+    "year": 2024,
+    "value": 60.12999
+   },
+   "spending": {
+    "year": 2024,
+    "value": 3835.3654
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.6
+   },
+   "margin": {
+    "farm": 0.28282359,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "KOR": {
+   "calories": {
+    "year": 2024,
+    "value": 3424.9502
+   },
+   "protein": {
+    "year": 2024,
+    "value": 111.36001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 22618.3907
+   },
+   "basket": {
+    "year": 2024,
+    "value": 6.68
+   },
+   "margin": {
+    "farm": 0.28073902,
+    "source": "home",
+    "year": 2014
+   }
+  },
+  "KWT": {
+   "calories": {
+    "year": 2024,
+    "value": 3266.5813
+   },
+   "protein": {
+    "year": 2024,
+    "value": 107.17004
+   },
+   "spending": {
+    "year": 2024,
+    "value": 19705.3931
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.09
+   },
+   "margin": null
+  },
+  "LKA": {
+   "calories": {
+    "year": 2024,
+    "value": 2750.65
+   },
+   "protein": {
+    "year": 2024,
+    "value": 70.39
+   },
+   "spending": {
+    "year": 2024,
+    "value": 8854.023
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.16
+   },
+   "margin": null
+  },
+  "MAR": {
+   "calories": {
+    "year": 2024,
+    "value": 3320.7598
+   },
+   "protein": {
+    "year": 2024,
+    "value": 97.42999
+   },
+   "spending": {
+    "year": 2024,
+    "value": 5301.3134
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.54
+   },
+   "margin": {
+    "farm": 0.41120683,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "MDG": {
+   "calories": {
+    "year": 2024,
+    "value": 1952.14
+   },
+   "protein": {
+    "year": 2024,
+    "value": 38.31
+   },
+   "spending": {
+    "year": 2024,
+    "value": 1250.353
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.96
+   },
+   "margin": null
+  },
+  "MEX": {
+   "calories": {
+    "year": 2024,
+    "value": 3308.5803
+   },
+   "protein": {
+    "year": 2024,
+    "value": 102.490005
+   },
+   "spending": {
+    "year": 2024,
+    "value": 13924.9652
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.41
+   },
+   "margin": {
+    "farm": 0.17185274,
+    "source": "home",
+    "year": 2013
+   }
+  },
+  "MLI": {
+   "calories": {
+    "year": 2024,
+    "value": 2801.1902
+   },
+   "protein": {
+    "year": 2024,
+    "value": 76.520004
+   },
+   "spending": {
+    "year": 2024,
+    "value": 2231.0925
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.86
+   },
+   "margin": null
+  },
+  "MMR": {
+   "calories": {
+    "year": 2024,
+    "value": 2863.6204
+   },
+   "protein": {
+    "year": 2024,
+    "value": 81.08001
+   },
+   "spending": null,
+   "basket": {
+    "year": 2024,
+    "value": 3.49
+   },
+   "margin": {
+    "farm": 0.66392139,
+    "source": "adjusted",
+    "year": 2018
+   }
+  },
+  "MNG": {
+   "calories": {
+    "year": 2024,
+    "value": 2891.8792
+   },
+   "protein": {
+    "year": 2024,
+    "value": 118.79997
+   },
+   "spending": {
+    "year": 2024,
+    "value": 9174.5232
+   },
+   "basket": {
+    "year": 2024,
+    "value": 7.02
+   },
+   "margin": null
+  },
+  "MOZ": {
+   "calories": {
+    "year": 2024,
+    "value": 2216.6204
+   },
+   "protein": {
+    "year": 2024,
+    "value": 46.150005
+   },
+   "spending": {
+    "year": 2024,
+    "value": 1091.91
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.14
+   },
+   "margin": null
+  },
+  "MYS": {
+   "calories": {
+    "year": 2024,
+    "value": 2983.1003
+   },
+   "protein": {
+    "year": 2024,
+    "value": 93.36001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 19904.9099
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.27
+   },
+   "margin": {
+    "farm": 0.35756814,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "NAM": {
+   "calories": {
+    "year": 2024,
+    "value": 2500.1226
+   },
+   "protein": {
+    "year": 2024,
+    "value": 63.740063
+   },
+   "spending": {
+    "year": 2024,
+    "value": 8432.4205
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.67
+   },
+   "margin": null
+  },
+  "NGA": {
+   "calories": {
+    "year": 2024,
+    "value": 2442.76
+   },
+   "protein": {
+    "year": 2024,
+    "value": 56.13
+   },
+   "spending": null,
+   "basket": {
+    "year": 2024,
+    "value": 4.72
+   },
+   "margin": null
+  },
+  "NLD": {
+   "calories": {
+    "year": 2024,
+    "value": 3490.01
+   },
+   "protein": {
+    "year": 2024,
+    "value": 116.84
+   },
+   "spending": {
+    "year": 2024,
+    "value": 28787.8615
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.17
+   },
+   "margin": {
+    "farm": 0.12175498,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "NOR": {
+   "calories": {
+    "year": 2024,
+    "value": 3460.2026
+   },
+   "protein": {
+    "year": 2024,
+    "value": 125.49009
+   },
+   "spending": {
+    "year": 2024,
+    "value": 34977.2686
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.55
+   },
+   "margin": {
+    "farm": 0.18996868,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "NPL": {
+   "calories": {
+    "year": 2024,
+    "value": 2927.0898
+   },
+   "protein": {
+    "year": 2024,
+    "value": 81.67999
+   },
+   "spending": {
+    "year": 2024,
+    "value": 4028.1659
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.2
+   },
+   "margin": {
+    "farm": 0.58969166,
+    "source": "adjusted",
+    "year": 2011
+   }
+  },
+  "NZL": {
+   "calories": {
+    "year": 2024,
+    "value": 3111.2888
+   },
+   "protein": {
+    "year": 2024,
+    "value": 102.99996
+   },
+   "spending": {
+    "year": 2024,
+    "value": 26137.3919
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.56
+   },
+   "margin": {
+    "farm": 0.25914277,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "PAK": {
+   "calories": {
+    "year": 2024,
+    "value": 2517.19
+   },
+   "protein": {
+    "year": 2024,
+    "value": 75.29
+   },
+   "spending": {
+    "year": 2024,
+    "value": 5051.5123
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.95
+   },
+   "margin": null
+  },
+  "PAN": {
+   "calories": {
+    "year": 2024,
+    "value": 3064.8127
+   },
+   "protein": {
+    "year": 2024,
+    "value": 91.040085
+   },
+   "spending": {
+    "year": 2024,
+    "value": 15976.6924
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.34
+   },
+   "margin": null
+  },
+  "PER": {
+   "calories": {
+    "year": 2024,
+    "value": 2876.2102
+   },
+   "protein": {
+    "year": 2024,
+    "value": 91.19001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 8671.9204
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.34
+   },
+   "margin": {
+    "farm": 0.24195344,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "PHL": {
+   "calories": {
+    "year": 2024,
+    "value": 2964.9302
+   },
+   "protein": {
+    "year": 2024,
+    "value": 78.61001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 7285.8118
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.38
+   },
+   "margin": {
+    "farm": 0.31383205,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "PNG": {
+   "calories": {
+    "year": 2024,
+    "value": 2163.388
+   },
+   "protein": {
+    "year": 2024,
+    "value": 61.819946
+   },
+   "spending": null,
+   "basket": null,
+   "margin": null
+  },
+  "POL": {
+   "calories": {
+    "year": 2024,
+    "value": 3711.029
+   },
+   "protein": {
+    "year": 2024,
+    "value": 121.87997
+   },
+   "spending": {
+    "year": 2024,
+    "value": 23216.9601
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.14
+   },
+   "margin": {
+    "farm": 0.13155166,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "PRT": {
+   "calories": {
+    "year": 2024,
+    "value": 3603.2197
+   },
+   "protein": {
+    "year": 2024,
+    "value": 130.38998
+   },
+   "spending": {
+    "year": 2024,
+    "value": 23294.5096
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.93
+   },
+   "margin": {
+    "farm": 0.14539139,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "PRY": {
+   "calories": {
+    "year": 2024,
+    "value": 3090.529
+   },
+   "protein": {
+    "year": 2024,
+    "value": 68.78998
+   },
+   "spending": {
+    "year": 2024,
+    "value": 9940.5549
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.04
+   },
+   "margin": null
+  },
+  "QAT": {
+   "calories": {
+    "year": 2024,
+    "value": 3245.9702
+   },
+   "protein": {
+    "year": 2024,
+    "value": 109.31967
+   },
+   "spending": {
+    "year": 2021,
+    "value": 19621.4554
+   },
+   "basket": {
+    "year": 2024,
+    "value": 2.66
+   },
+   "margin": null
+  },
+  "ROU": {
+   "calories": {
+    "year": 2024,
+    "value": 3601.3289
+   },
+   "protein": {
+    "year": 2024,
+    "value": 112.409966
+   },
+   "spending": {
+    "year": 2024,
+    "value": 22904.8928
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.39
+   },
+   "margin": {
+    "farm": 0.12490058,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "RUS": {
+   "calories": {
+    "year": 2024,
+    "value": 3530.21
+   },
+   "protein": {
+    "year": 2024,
+    "value": 118.19
+   },
+   "spending": {
+    "year": 2024,
+    "value": 20823.8385
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.29
+   },
+   "margin": {
+    "farm": 0.25176663,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "RWA": {
+   "calories": {
+    "year": 2024,
+    "value": 2419.6196
+   },
+   "protein": {
+    "year": 2024,
+    "value": 58.42999
+   },
+   "spending": {
+    "year": 2024,
+    "value": 2014.6505
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.52
+   },
+   "margin": null
+  },
+  "SAU": {
+   "calories": {
+    "year": 2024,
+    "value": 3618.5613
+   },
+   "protein": {
+    "year": 2024,
+    "value": 108.56003
+   },
+   "spending": {
+    "year": 2024,
+    "value": 26930.7399
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.02
+   },
+   "margin": {
+    "farm": 0.14436299,
+    "source": "adjusted",
+    "year": 2014
+   }
+  },
+  "SDN": {
+   "calories": {
+    "year": 2024,
+    "value": 2321.41
+   },
+   "protein": {
+    "year": 2024,
+    "value": 68.4
+   },
+   "spending": {
+    "year": 2024,
+    "value": 1327.1642
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.32
+   },
+   "margin": null
+  },
+  "SEN": {
+   "calories": {
+    "year": 2024,
+    "value": 2871.1987
+   },
+   "protein": {
+    "year": 2024,
+    "value": 71.57997
+   },
+   "spending": {
+    "year": 2024,
+    "value": 2730.6293
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.73
+   },
+   "margin": null
+  },
+  "SGP": {
+   "calories": null,
+   "protein": null,
+   "spending": {
+    "year": 2024,
+    "value": 32238.6827
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.52
+   },
+   "margin": {
+    "farm": 0.02957278,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "SOM": {
+   "calories": {
+    "year": 2022,
+    "value": 1812.4296
+   },
+   "protein": {
+    "year": 2022,
+    "value": 39.8472
+   },
+   "spending": {
+    "year": 2024,
+    "value": 1829.6588
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.47
+   },
+   "margin": null
+  },
+  "SRB": {
+   "calories": {
+    "year": 2024,
+    "value": 3822.7317
+   },
+   "protein": {
+    "year": 2024,
+    "value": 133.95006
+   },
+   "spending": {
+    "year": 2024,
+    "value": 14387.5092
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.28
+   },
+   "margin": null
+  },
+  "SWE": {
+   "calories": {
+    "year": 2024,
+    "value": 3444.0823
+   },
+   "protein": {
+    "year": 2024,
+    "value": 117.22008
+   },
+   "spending": {
+    "year": 2024,
+    "value": 25901.195
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.89
+   },
+   "margin": {
+    "farm": 0.09936429,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "THA": {
+   "calories": {
+    "year": 2024,
+    "value": 2805.67
+   },
+   "protein": {
+    "year": 2024,
+    "value": 68.11
+   },
+   "spending": {
+    "year": 2024,
+    "value": 11929.0877
+   },
+   "basket": {
+    "year": 2024,
+    "value": 5.65
+   },
+   "margin": {
+    "farm": 0.31731504,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "TUR": {
+   "calories": {
+    "year": 2024,
+    "value": 3872.1199
+   },
+   "protein": {
+    "year": 2024,
+    "value": 118.08999
+   },
+   "spending": {
+    "year": 2024,
+    "value": 19700.5455
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.77
+   },
+   "margin": {
+    "farm": 0.28810064,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "TWN": {
+   "calories": {
+    "year": 2024,
+    "value": 2983.8794
+   },
+   "protein": {
+    "year": 2024,
+    "value": 99.75999
+   },
+   "spending": null,
+   "basket": {
+    "year": 2021,
+    "value": 4.95
+   },
+   "margin": {
+    "farm": 0.16206371,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "TZA": {
+   "calories": {
+    "year": 2024,
+    "value": 2533.0598
+   },
+   "protein": {
+    "year": 2024,
+    "value": 62.969997
+   },
+   "spending": {
+    "year": 2024,
+    "value": 2068.3657
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.37
+   },
+   "margin": {
+    "farm": 0.74632353,
+    "source": "home",
+    "year": 2015
+   }
+  },
+  "UGA": {
+   "calories": {
+    "year": 2024,
+    "value": 2441.78
+   },
+   "protein": {
+    "year": 2024,
+    "value": 58.28
+   },
+   "spending": {
+    "year": 2024,
+    "value": 1772.0549
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.65
+   },
+   "margin": null
+  },
+  "UKR": {
+   "calories": {
+    "year": 2024,
+    "value": 2714.5898
+   },
+   "protein": {
+    "year": 2024,
+    "value": 88.579994
+   },
+   "spending": {
+    "year": 2024,
+    "value": 9428.1628
+   },
+   "basket": null,
+   "margin": null
+  },
+  "URY": {
+   "calories": {
+    "year": 2024,
+    "value": 3261.377
+   },
+   "protein": {
+    "year": 2024,
+    "value": 98.740204
+   },
+   "spending": null,
+   "basket": {
+    "year": 2024,
+    "value": 4.41
+   },
+   "margin": null
+  },
+  "USA": {
+   "calories": {
+    "year": 2024,
+    "value": 3949.73
+   },
+   "protein": {
+    "year": 2024,
+    "value": 124.25
+   },
+   "spending": {
+    "year": 2024,
+    "value": 51564.2396
+   },
+   "basket": {
+    "year": 2024,
+    "value": 2.79
+   },
+   "margin": {
+    "farm": 0.17105626000000002,
+    "source": "home",
+    "year": 2015
+   }
+  },
+  "UZB": {
+   "calories": {
+    "year": 2024,
+    "value": 3382.86
+   },
+   "protein": {
+    "year": 2024,
+    "value": 115.5
+   },
+   "spending": {
+    "year": 2024,
+    "value": 6786.2433
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.67
+   },
+   "margin": null
+  },
+  "VEN": {
+   "calories": {
+    "year": 2024,
+    "value": 2798.6995
+   },
+   "protein": {
+    "year": 2024,
+    "value": 77.26998
+   },
+   "spending": null,
+   "basket": null,
+   "margin": null
+  },
+  "VNM": {
+   "calories": {
+    "year": 2024,
+    "value": 3020.6
+   },
+   "protein": {
+    "year": 2024,
+    "value": 101.35
+   },
+   "spending": {
+    "year": 2024,
+    "value": 7370.6312
+   },
+   "basket": {
+    "year": 2024,
+    "value": 4.49
+   },
+   "margin": {
+    "farm": 0.41794845,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "YEM": {
+   "calories": {
+    "year": 2024,
+    "value": 1700.6495
+   },
+   "protein": {
+    "year": 2024,
+    "value": 43.639984
+   },
+   "spending": null,
+   "basket": null,
+   "margin": null
+  },
+  "ZAF": {
+   "calories": {
+    "year": 2024,
+    "value": 2649.9102
+   },
+   "protein": {
+    "year": 2024,
+    "value": 78.72001
+   },
+   "spending": {
+    "year": 2024,
+    "value": 8277.2228
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.89
+   },
+   "margin": {
+    "farm": 0.17130533,
+    "source": "adjusted",
+    "year": 2015
+   }
+  },
+  "ZMB": {
+   "calories": {
+    "year": 2024,
+    "value": 1985.0099
+   },
+   "protein": {
+    "year": 2024,
+    "value": 44.219997
+   },
+   "spending": {
+    "year": 2021,
+    "value": 1312.2645
+   },
+   "basket": {
+    "year": 2024,
+    "value": 3.99
+   },
+   "margin": null
+  }
+ },
+ "cpi": 1.1959047089204606
+}

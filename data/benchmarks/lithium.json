@@ -1,0 +1,190 @@
+{
+  "source": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+  "sha256": "53f92ea45c367c36f05919151f7784feda5776095afaf3a25aec795a27be106f",
+  "worldMine": 290000,
+  "worldUse": 263000,
+  "batteryShare": 0.88,
+  "otherReserve": 2400000,
+  "tLcePerTonne": 5.323487031700288,
+  "referenceUsd": 49566.85095400701,
+  "gridGwh": 307,
+  "capitalBrine": 134907.25551322044,
+  "capitalRock": 244749.65759082965,
+  "country": {
+    "USA": {
+      "production2024": null,
+      "production": null,
+      "reserve": 4400000,
+      "allocated": false,
+      "resource": 30000000
+    },
+    "ARG": {
+      "production2024": 13800,
+      "production": 23000,
+      "reserve": 4400000,
+      "allocated": false,
+      "resource": 28000000
+    },
+    "BOL": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 0,
+      "allocated": false,
+      "resource": 23000000
+    },
+    "CHL": {
+      "production2024": 48900,
+      "production": 56000,
+      "reserve": 9200000,
+      "allocated": false,
+      "resource": 13000000
+    },
+    "AUS": {
+      "production2024": 82700,
+      "production": 92000,
+      "reserve": 8400000,
+      "allocated": false,
+      "resource": 10000000
+    },
+    "CHN": {
+      "production2024": 41400,
+      "production": 62000,
+      "reserve": 4600000,
+      "allocated": false,
+      "resource": 10000000
+    },
+    "DEU": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 1259062.7763041556,
+      "allocated": true,
+      "resource": 8900000
+    },
+    "CAN": {
+      "production2024": 4820,
+      "production": 5600,
+      "reserve": 1600000,
+      "allocated": false,
+      "resource": 8100000
+    },
+    "COD": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 424403.18302387267,
+      "allocated": true,
+      "resource": 3000000
+    },
+    "MEX": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 240495.13704686117,
+      "allocated": true,
+      "resource": 1700000
+    },
+    "BRA": {
+      "production2024": 10200,
+      "production": 12000,
+      "reserve": 540000,
+      "allocated": false,
+      "resource": 1400000
+    },
+    "CZE": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 183908.0459770115,
+      "allocated": true,
+      "resource": 1300000
+    },
+    "MLI": {
+      "production2024": 770,
+      "production": 9400,
+      "reserve": 370000,
+      "allocated": false,
+      "resource": 1200000
+    },
+    "SRB": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 169761.27320954908,
+      "allocated": true,
+      "resource": 1200000
+    },
+    "FRA": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 0,
+      "allocated": false,
+      "resource": 1000000
+    },
+    "PER": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 0,
+      "allocated": false,
+      "resource": 1000000
+    },
+    "RUS": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 0,
+      "allocated": false,
+      "resource": 1000000
+    },
+    "ESP": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 45269.672855879755,
+      "allocated": true,
+      "resource": 320000
+    },
+    "PRT": {
+      "production2024": 380,
+      "production": 380,
+      "reserve": 60000,
+      "allocated": false,
+      "resource": 260000
+    },
+    "NAM": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 32537.57736516357,
+      "allocated": true,
+      "resource": 230000
+    },
+    "GHA": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 28293.545534924844,
+      "allocated": true,
+      "resource": 200000
+    },
+    "GBR": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 0,
+      "allocated": false,
+      "resource": 61000
+    },
+    "AUT": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 8488.063660477454,
+      "allocated": true,
+      "resource": 60000
+    },
+    "FIN": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 7780.725022104332,
+      "allocated": true,
+      "resource": 55000
+    },
+    "KAZ": {
+      "production2024": 0,
+      "production": 0,
+      "reserve": 0,
+      "allocated": false,
+      "resource": 45000
+    }
+  }
+}

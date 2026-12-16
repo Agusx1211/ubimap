@@ -1,0 +1,423 @@
+{
+  "id": "tourism_receipts_usd",
+  "unit": "current US$ per year",
+  "source": {
+    "name": "UN Tourism Statistics Database, inbound tourism expenditure, travel item (balance of payments), bulk download 05/2026",
+    "url": "https://www.untourism.int/tourism-statistics/tourism-data-inbound-tourism",
+    "retrieved": "2026-12-15"
+  },
+  "values": {
+    "AFG": {
+      "v": 72000000,
+      "y": 2019,
+      "est": true,
+      "note": "UN Tourism 2019 value (before 2021 collapse); last resort, fragile state"
+    },
+    "AGO": {
+      "v": 17451503,
+      "y": 2024
+    },
+    "ARE": {
+      "v": 57000000000,
+      "y": 2024,
+      "src": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+      "note": "UN Tourism international tourism receipts as tabulated on the Wikipedia \"World Tourism rankings\" page; not in the UN Tourism bulk file"
+    },
+    "ARG": {
+      "v": 4959480767,
+      "y": 2024
+    },
+    "AUS": {
+      "v": 51980168324,
+      "y": 2024
+    },
+    "AUT": {
+      "v": 26319305207,
+      "y": 2024
+    },
+    "BEL": {
+      "v": 8771463654,
+      "y": 2024
+    },
+    "BGD": {
+      "v": 440470317,
+      "y": 2024
+    },
+    "BOL": {
+      "v": 739944610,
+      "y": 2024
+    },
+    "BRA": {
+      "v": 7341039514,
+      "y": 2024
+    },
+    "BWA": {
+      "v": 393398115,
+      "y": 2023
+    },
+    "CAN": {
+      "v": 49886032445,
+      "y": 2024
+    },
+    "CHE": {
+      "v": 22001402668,
+      "y": 2024
+    },
+    "CHL": {
+      "v": 3230608722,
+      "y": 2024
+    },
+    "CHN": {
+      "v": 39746641217,
+      "y": 2024
+    },
+    "CIV": {
+      "v": 335034421,
+      "y": 2022,
+      "est": true,
+      "note": "UN Tourism 2022 value; no 2023/2024 figure in UN Tourism data"
+    },
+    "COD": {
+      "v": 244702534,
+      "y": 2024
+    },
+    "COL": {
+      "v": 8586725375,
+      "y": 2024
+    },
+    "CRI": {
+      "v": 5452865107,
+      "y": 2024
+    },
+    "CUB": {
+      "v": 1037000000,
+      "y": 2022,
+      "est": true,
+      "note": "UN Tourism 2022 value; no 2023/2024 figure in UN Tourism data"
+    },
+    "CZE": {
+      "v": 9132793095,
+      "y": 2024
+    },
+    "DEU": {
+      "v": 40129447684,
+      "y": 2024
+    },
+    "DNK": {
+      "v": 11292992654,
+      "y": 2024
+    },
+    "DOM": {
+      "v": 10972400000,
+      "y": 2024
+    },
+    "DZA": {
+      "v": 179344979,
+      "y": 2023
+    },
+    "ECU": {
+      "v": 1777995589,
+      "y": 2024
+    },
+    "EGY": {
+      "v": 15335900000,
+      "y": 2024
+    },
+    "ESP": {
+      "v": 106656535197,
+      "y": 2024
+    },
+    "EST": {
+      "v": 1633873763,
+      "y": 2024
+    },
+    "ETH": {
+      "v": 1103942333,
+      "y": 2023
+    },
+    "FIN": {
+      "v": 4157507540,
+      "y": 2024
+    },
+    "FRA": {
+      "v": 77056393409,
+      "y": 2024
+    },
+    "GBR": {
+      "v": 84546894224,
+      "y": 2024
+    },
+    "GHA": {
+      "v": 1210869000,
+      "y": 2024
+    },
+    "GRC": {
+      "v": 23481687068,
+      "y": 2024
+    },
+    "GTM": {
+      "v": 1655629120,
+      "y": 2024
+    },
+    "GUY": {
+      "v": 398820000,
+      "y": 2023
+    },
+    "HTI": {
+      "v": 88927894,
+      "y": 2023
+    },
+    "HUN": {
+      "v": 8075484678,
+      "y": 2024
+    },
+    "IDN": {
+      "v": 16705662241,
+      "y": 2024
+    },
+    "IND": {
+      "v": 35016802110,
+      "y": 2024
+    },
+    "IRL": {
+      "v": 7556190845,
+      "y": 2023
+    },
+    "IRQ": {
+      "v": 4570300000,
+      "y": 2023
+    },
+    "ISL": {
+      "v": 3223722426,
+      "y": 2024
+    },
+    "ISR": {
+      "v": 2222700000,
+      "y": 2024
+    },
+    "ITA": {
+      "v": 58809441509,
+      "y": 2024
+    },
+    "JOR": {
+      "v": 7399295775,
+      "y": 2023
+    },
+    "JPN": {
+      "v": 54622486247,
+      "y": 2024
+    },
+    "KAZ": {
+      "v": 2570944321,
+      "y": 2024
+    },
+    "KEN": {
+      "v": 1005340752,
+      "y": 2023
+    },
+    "KHM": {
+      "v": 3639481475,
+      "y": 2024
+    },
+    "KOR": {
+      "v": 16716600000,
+      "y": 2024
+    },
+    "KWT": {
+      "v": 2258231489,
+      "y": 2024
+    },
+    "LKA": {
+      "v": 2067955970,
+      "y": 2023
+    },
+    "MAR": {
+      "v": 10345158281,
+      "y": 2023
+    },
+    "MDG": {
+      "v": 367024421,
+      "y": 2022,
+      "est": true,
+      "note": "UN Tourism 2022 value; no 2023/2024 figure in UN Tourism data"
+    },
+    "MEX": {
+      "v": 32956275740,
+      "y": 2024
+    },
+    "MLI": {
+      "v": 161786835,
+      "y": 2023
+    },
+    "MMR": {
+      "v": 2501000000,
+      "y": 2019,
+      "src": "https://api.worldbank.org/v2/country/all/indicator/ST.INT.RCPT.CD",
+      "est": true,
+      "note": "World Bank 2019 international tourism receipts; no 2022-2024 figure in UN Tourism data; last resort"
+    },
+    "MNG": {
+      "v": 636000000,
+      "y": 2024
+    },
+    "MOZ": {
+      "v": 207102258,
+      "y": 2024
+    },
+    "MYS": {
+      "v": 20986913210,
+      "y": 2024
+    },
+    "NAM": {
+      "v": 435815432,
+      "y": 2024
+    },
+    "NGA": {
+      "v": 336049200,
+      "y": 2024
+    },
+    "NLD": {
+      "v": 22556176308,
+      "y": 2024
+    },
+    "NOR": {
+      "v": 7816009510,
+      "y": 2024
+    },
+    "NPL": {
+      "v": 762352648,
+      "y": 2024
+    },
+    "NZL": {
+      "v": 9569601063,
+      "y": 2024
+    },
+    "PAK": {
+      "v": 752000000,
+      "y": 2024
+    },
+    "PAN": {
+      "v": 6004876905,
+      "y": 2024
+    },
+    "PER": {
+      "v": 3675723474,
+      "y": 2024
+    },
+    "PHL": {
+      "v": 9708639876,
+      "y": 2024
+    },
+    "PNG": {
+      "v": 799188,
+      "y": 2024
+    },
+    "POL": {
+      "v": 14269000000,
+      "y": 2024
+    },
+    "PRT": {
+      "v": 30000712917,
+      "y": 2024
+    },
+    "PRY": {
+      "v": 757713122,
+      "y": 2024
+    },
+    "QAT": {
+      "v": 8424450549,
+      "y": 2024
+    },
+    "ROU": {
+      "v": 5764370474,
+      "y": 2024
+    },
+    "RUS": {
+      "v": 7596540000,
+      "y": 2024
+    },
+    "RWA": {
+      "v": 563876191,
+      "y": 2023
+    },
+    "SAU": {
+      "v": 40962894235,
+      "y": 2024
+    },
+    "SDN": {
+      "v": 1064873651,
+      "y": 2022,
+      "est": true,
+      "note": "UN Tourism 2022 value; no 2023/2024 figure in UN Tourism data; fragile state, conflict since 2023"
+    },
+    "SEN": {
+      "v": 589330121,
+      "y": 2023
+    },
+    "SGP": {
+      "v": 23848604286,
+      "y": 2024
+    },
+    "SRB": {
+      "v": 2750698142,
+      "y": 2023
+    },
+    "SWE": {
+      "v": 10714955252,
+      "y": 2024
+    },
+    "THA": {
+      "v": 42691166237,
+      "y": 2024
+    },
+    "TUR": {
+      "v": 56311000000,
+      "y": 2024
+    },
+    "TWN": {
+      "v": 10028000000,
+      "y": 2024,
+      "src": "https://admin.taiwan.net.tw/upload/contentFile/auser/b/annual_2024_htm/en/01_Tourism_Revenue.html",
+      "note": "Taiwan Tourism Administration annual survey, inbound visitor expenditure 2024 (excludes airfares)"
+    },
+    "TZA": {
+      "v": 3373825239,
+      "y": 2023
+    },
+    "UGA": {
+      "v": 1302710000,
+      "y": 2023
+    },
+    "UKR": {
+      "v": 1047000000,
+      "y": 2024
+    },
+    "URY": {
+      "v": 2189462840,
+      "y": 2024
+    },
+    "USA": {
+      "v": 213779000000,
+      "y": 2024
+    },
+    "UZB": {
+      "v": 3203132912,
+      "y": 2024
+    },
+    "VNM": {
+      "v": 11830000000,
+      "y": 2019,
+      "src": "https://api.worldbank.org/v2/country/all/indicator/ST.INT.RCPT.CD",
+      "est": true,
+      "note": "World Bank 2019 international tourism receipts; no 2022-2024 figure in UN Tourism data; last resort"
+    },
+    "ZAF": {
+      "v": 6373219232,
+      "y": 2024
+    },
+    "ZMB": {
+      "v": 800662209,
+      "y": 2023
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+ "sources": {
+  "IPO-Statistics.pdf": [
+   "https://site.warrington.ufl.edu/ritter/files/IPO-Statistics.pdf",
+   "bbb9e4151c607335bc03240ff6a232abb769f7dd79c52c03b482e40a879bffc6"
+  ],
+  "historical/CM.MKT.LCAP.CD.zip": [
+   "https://api.worldbank.org/v2/en/indicator/CM.MKT.LCAP.CD?downloadformat=csv",
+   "e5383a8dad1dcc270568897df914b667a304dbc400cfba1ee0911e5d95379391"
+  ]
+ },
+ "rows": [
+  {
+   "year": 1980,
+   "deals": 71,
+   "market": 993590900000,
+   "value": 5880000000,
+   "proceeds": 910000000
+  },
+  {
+   "year": 1981,
+   "deals": 192,
+   "market": 1359797800000,
+   "value": 10710000000,
+   "proceeds": 2310000000
+  },
+  {
+   "year": 1982,
+   "deals": 77,
+   "market": 1263560700000,
+   "value": 5100000000,
+   "proceeds": 1000000000
+  },
+  {
+   "year": 1983,
+   "deals": 451,
+   "market": 1456865200000,
+   "value": 41010000000,
+   "proceeds": 8890000000
+  },
+  {
+   "year": 1984,
+   "deals": 171,
+   "market": 1809034400000,
+   "value": 8730000000,
+   "proceeds": 2020000000
+  },
+  {
+   "year": 1985,
+   "deals": 186,
+   "market": 1602159700000,
+   "value": 15160000000,
+   "proceeds": 4090000000
+  },
+  {
+   "year": 1986,
+   "deals": 393,
+   "market": 2300857900000,
+   "value": 45610000000,
+   "proceeds": 13400000000
+  },
+  {
+   "year": 1987,
+   "deals": 285,
+   "market": 2537942200000,
+   "value": 45590000000,
+   "proceeds": 11680000000
+  },
+  {
+   "year": 1988,
+   "deals": 105,
+   "market": 2531767700000,
+   "value": 21750000000,
+   "proceeds": 3880000000
+  },
+  {
+   "year": 1989,
+   "deals": 116,
+   "market": 2779940700000,
+   "value": 22370000000,
+   "proceeds": 5810000000
+  },
+  {
+   "year": 1990,
+   "deals": 110,
+   "market": 3382233600000,
+   "value": 17790000000,
+   "proceeds": 4240000000
+  },
+  {
+   "year": 1991,
+   "deals": 286,
+   "market": 3093448500000,
+   "value": 54430000000,
+   "proceeds": 15350000000
+  },
+  {
+   "year": 1992,
+   "deals": 412,
+   "market": 4159595200000,
+   "value": 74440000000,
+   "proceeds": 22690000000
+  },
+  {
+   "year": 1993,
+   "deals": 510,
+   "market": 4545844000000,
+   "value": 126000000000,
+   "proceeds": 31440000000
+  },
+  {
+   "year": 1994,
+   "deals": 402,
+   "market": 5251079630000,
+   "value": 64000000000,
+   "proceeds": 17180000000
+  },
+  {
+   "year": 1995,
+   "deals": 462,
+   "market": 5137739860000,
+   "value": 127000000000,
+   "proceeds": 27930000000
+  },
+  {
+   "year": 1996,
+   "deals": 677,
+   "market": 6952026000000,
+   "value": 215000000000,
+   "proceeds": 42050000000
+  },
+  {
+   "year": 1997,
+   "deals": 474,
+   "market": 8480497000000,
+   "value": 141000000000,
+   "proceeds": 31760000000
+  },
+  {
+   "year": 1998,
+   "deals": 283,
+   "market": 10770143000000,
+   "value": 164000000000,
+   "proceeds": 33660000000
+  },
+  {
+   "year": 1999,
+   "deals": 476,
+   "market": 12922580000000,
+   "value": 652000000000,
+   "proceeds": 64670000000
+  },
+  {
+   "year": 2000,
+   "deals": 380,
+   "market": 14777387400000,
+   "value": 643000000000,
+   "proceeds": 64800000000
+  },
+  {
+   "year": 2001,
+   "deals": 80,
+   "market": 15107751000000,
+   "value": 177000000000,
+   "proceeds": 35290000000
+  },
+  {
+   "year": 2002,
+   "deals": 66,
+   "market": 13983666000000,
+   "value": 83000000000,
+   "proceeds": 22030000000
+  },
+  {
+   "year": 2003,
+   "deals": 63,
+   "market": 11054430000000,
+   "value": 40000000000,
+   "proceeds": 9540000000
+  },
+  {
+   "year": 2004,
+   "deals": 173,
+   "market": 14266265650000,
+   "value": 148000000000,
+   "proceeds": 31190000000
+  },
+  {
+   "year": 2005,
+   "deals": 159,
+   "market": 16323726330000,
+   "value": 103000000000,
+   "proceeds": 28230000000
+  },
+  {
+   "year": 2006,
+   "deals": 157,
+   "market": 17000864470000,
+   "value": 135000000000,
+   "proceeds": 30480000000
+  },
+  {
+   "year": 2007,
+   "deals": 159,
+   "market": 19568972500000,
+   "value": 211000000000,
+   "proceeds": 35660000000
+  },
+  {
+   "year": 2008,
+   "deals": 21,
+   "market": 19922279820000,
+   "value": 63000000000,
+   "proceeds": 22760000000
+  },
+  {
+   "year": 2009,
+   "deals": 41,
+   "market": 11590277780000,
+   "value": 59000000000,
+   "proceeds": 13170000000
+  },
+  {
+   "year": 2010,
+   "deals": 91,
+   "market": 15077285740000,
+   "value": 116000000000,
+   "proceeds": 29820000000
+  },
+  {
+   "year": 2011,
+   "deals": 81,
+   "market": 17283451680000,
+   "value": 178000000000,
+   "proceeds": 26970000000
+  },
+  {
+   "year": 2012,
+   "deals": 93,
+   "market": 15640707040000,
+   "value": 181000000000,
+   "proceeds": 31110000000
+  },
+  {
+   "year": 2013,
+   "deals": 158,
+   "market": 18668333210000,
+   "value": 270000000000,
+   "proceeds": 41560000000
+  },
+  {
+   "year": 2014,
+   "deals": 206,
+   "market": 24034853520000,
+   "value": 238000000000,
+   "proceeds": 42200000000
+  },
+  {
+   "year": 2015,
+   "deals": 118,
+   "market": 26330589190000,
+   "value": 150000000000,
+   "proceeds": 22000000000
+  },
+  {
+   "year": 2016,
+   "deals": 75,
+   "market": 25067539600000,
+   "value": 78000000000,
+   "proceeds": 12520000000
+  },
+  {
+   "year": 2017,
+   "deals": 107,
+   "market": 27352200720000,
+   "value": 162000000000,
+   "proceeds": 22980000000
+  },
+  {
+   "year": 2018,
+   "deals": 134,
+   "market": 32120702650000,
+   "value": 225000000000,
+   "proceeds": 33470000000
+  },
+  {
+   "year": 2019,
+   "deals": 113,
+   "market": 30436313050000,
+   "value": 333000000000,
+   "proceeds": 39280000000
+  },
+  {
+   "year": 2020,
+   "deals": 165,
+   "market": 34085727370000,
+   "value": 686000000000,
+   "proceeds": 61860000000
+  },
+  {
+   "year": 2021,
+   "deals": 311,
+   "market": 41569861770000,
+   "value": 1206000000000,
+   "proceeds": 119360000000
+  },
+  {
+   "year": 2022,
+   "deals": 38,
+   "market": 48548538120000,
+   "value": 73000000000,
+   "proceeds": 6990000000
+  },
+  {
+   "year": 2023,
+   "deals": 54,
+   "market": 40297980320000,
+   "value": 115000000000,
+   "proceeds": 11920000000
+  },
+  {
+   "year": 2024,
+   "deals": 73,
+   "market": 48979397700000,
+   "value": 141000000000,
+   "proceeds": 20900000000
+  },
+  {
+   "year": 2025,
+   "deals": 90,
+   "market": 62185685320000,
+   "value": 441000000000,
+   "proceeds": 38970000000
+  }
+ ]
+}

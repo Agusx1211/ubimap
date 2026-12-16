@@ -1,0 +1,110 @@
+{
+  "AUS": {
+    "year": 2025,
+    "agency": "ABS",
+    "scope": "Mean weekly earnings of all employees in May and November 2025, annualized over 52 weeks.",
+    "weekly": [
+      1542.3,
+      1562.4
+    ],
+    "links": [
+      "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/may-2025",
+      "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/nov-2025"
+    ]
+  },
+  "CHN": {
+    "year": 2025,
+    "agency": "NBS",
+    "scope": "Urban private employers only. This series omits higher-paid non-private employers and rural work.",
+    "annual": 71590,
+    "links": [
+      "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html"
+    ]
+  },
+  "IRQ": {
+    "year": 2021,
+    "agency": "Iraq LFS",
+    "scope": "Monthly employee earnings from the national labor force survey, table T16.",
+    "monthly": 671177,
+    "links": [
+      "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40arabstates/%40ro-beirut/documents/publication/wcms_850359.pdf"
+    ]
+  },
+  "JPN": {
+    "year": 2025,
+    "agency": "MHLW",
+    "scope": "Monthly cash earnings at establishments with at least five regular employees, including part-time workers.",
+    "monthly": 355941,
+    "links": [
+      "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r07/25cr/dl/pdf25cr.pdf#page=1"
+    ]
+  },
+  "MDG": {
+    "year": 2022,
+    "agency": "INSTAT",
+    "scope": "Gross monthly cash wages in the 2021–22 household survey, section 4.10. Noncash benefits are excluded.",
+    "monthly": 196359,
+    "links": [
+      "https://instat.mg/documents/upload/main/INSTAT_Epm21-22_06-2024.pdf#page=149"
+    ]
+  },
+  "MYS": {
+    "year": 2025,
+    "agency": "DOSM",
+    "scope": "Monthly salaries and wages of employees including citizens and noncitizens.",
+    "monthly": 3577,
+    "links": [
+      "https://www.dosm.gov.my/uploads/release-content/file_20260922154346.pdf#page=11"
+    ]
+  },
+  "QAT": {
+    "year": 2024,
+    "agency": "NPC",
+    "scope": "Paid employees aged 15 and older. The occupational rows imply a lower mean, so only their relative pay and counts set the split.",
+    "monthly": 12656,
+    "employees": [
+      57424,
+      337938,
+      217661,
+      195640,
+      226387,
+      32126,
+      560707,
+      300774,
+      302430
+    ],
+    "wages": [
+      43975,
+      26581,
+      19114,
+      19046,
+      7393,
+      3468,
+      4535,
+      4055,
+      3293
+    ],
+    "links": [
+      "https://beta.npc.qa/EN/statistics/Publications/Labor%20Report%202024%20-%202.pdf#page=42",
+      "https://beta.npc.qa/EN/statistics/Publications/Labor_Force_Sample_Survey_2024_AE.pdf#page=45"
+    ]
+  },
+  "SGP": {
+    "year": 2025,
+    "agency": "SingStat",
+    "scope": "Gross pay including bonuses for full- and part-time employees with Central Provident Fund contributions. Other workers are outside the sample.",
+    "monthly": 7198,
+    "links": [
+      "https://data.gov.sg/datasets/d_5d2a513a20f58239f8c449ea6c9b6ecd/view"
+    ]
+  },
+  "UZB": {
+    "year": 2025,
+    "agency": "SIAT",
+    "scope": "National annual series for nominal wages. Coverage differs from quarterly employer releases.",
+    "monthly": 5179326,
+    "links": [
+      "https://siat.stat.uz/data/500/?lang=en"
+    ]
+  }
+}
